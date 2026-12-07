@@ -8,9 +8,11 @@
 ## Giai đoạn 0: Chuẩn bị (làm tay, trước khi code)
 - [ ] Đọc robots.txt + điều khoản: oto.com.vn, bonbanh.com, xe.chotot.com
   - [x] robots.txt (07/12/2026): cả 3 cho phép trang cần dùng. Chợ tốt cấm query lọc (`carbrand=`, `condition_ad=`, `price=`…) → chỉ dùng URL dạng path. Điều khoản sử dụng: chưa đọc.
-- [ ] Tạo repo GitHub, thêm CLAUDE.md + ROADMAP.md
+- [x] Tạo repo GitHub, thêm CLAUDE.md + ROADMAP.md (github.com/dangviethieu/car, push qua SSH alias `github-dangviethieu`)
 - [ ] Chọn nhà cung cấp LLM, tạo API key, đặt ngưỡng chi phí/tháng
-- [ ] Cài skill UI trong repo:
+  - [x] Chọn: Claude API (dự kiến Haiku 5.5, so thử với Opus 5.5 ở bước 3). Gói Pro không dùng cho crawler; bỏ reviewer PR.
+  - [ ] Tạo API key trên Console, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` (cần trước bước 3)
+- [ ] Cài skill UI trong repo (chờ cài Node 20+, máy chưa có `node`/`npm`):
   ```bash
   npx skills add https://github.com/pbakaus/impeccable --skill impeccable
   npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend
@@ -28,7 +30,7 @@
 
 **Xong khi:** "VF8", "VF 8", "Vinfast VF 8" → cùng một id; test chạy qua.
 
-### Bước 2: Crawler giá oto.com.vn ✅ (VinFast)
+### Bước 2: Crawler giá oto.com.vn ✅ (VinFast, Toyota, Hyundai, Honda)
 > Prompt: *"Làm mục 16 bước 2: `crawler/sources/prices/oto_com_vn.py` cho VinFast, xuất `data/prices.json` theo schema mục 5. Có `fetch()`, `parse()`, test với HTML mẫu trong `tests/fixtures/`, rate limit, fail rõ ràng khi trang đổi cấu trúc."*
 
 **Xong khi:** chạy `python crawler/main.py` ra `prices.json` đúng schema.
@@ -36,8 +38,8 @@
 ### Bước 2.5: Kiểm tra chất lượng ⚠️ BẮT BUỘC
 > Prompt: *"Viết `crawler/qa.py` kiểm tra `prices.json`: đếm phiên bản theo hãng, tìm id trùng/gần giống, giá bất thường (< 100 triệu hoặc > 20 tỷ), trường thiếu. In báo cáo."*
 
-- [ ] Kiểm tra ngẫu nhiên 5 phiên bản khớp với trang nguồn (VinFast: đã khớp bảng HTML thô; cần người mở trình duyệt xem lại)
-- [x] Không có id trùng (VinFast, `qa.py` ĐẠT)
+- [ ] Kiểm tra ngẫu nhiên 5 phiên bản khớp với trang nguồn (đã khớp bảng HTML thô cả 4 hãng; cần người mở trình duyệt xem lại: `python crawler/qa.py --sample 5`)
+- [x] Không có id trùng (VinFast, Toyota, Hyundai, Honda: `qa.py` ĐẠT)
 - [x] Sửa file HTML mẫu → crawler báo lỗi, KHÔNG ghi đè dữ liệu cũ (test `test_main_keeps_old_data_on_failure`)
 
 Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bước 2.5).
@@ -126,6 +128,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 2 + 2.5 (Toyota, Hyundai, Honda) | Parser viết lại: trải rowspan thành lưới, tự nhận đơn vị giá (VNĐ / triệu, dấu `.` hoặc `,`). 164 phiên bản / 52 mẫu, 0 tên chưa khớp. QA ĐẠT, 2 cảnh báo cùng giá (đúng theo nguồn). Còn mở: màu sơn đang tách thành phiên bản riêng; 'Land Cruiser Cửa sổ trời đơn' có thể là Prado. 42 test pass. |
 | 2026-12-07 | Bước 2.5 (VinFast) | `crawler/qa.py`: id trùng/gần giống, giá ngoài 100tr–20 tỷ, trường thiếu, dữ liệu cũ >2 ngày, so snapshot trước (`--compare`), mẫu đối chiếu tay (`--sample`). VinFast: 0 lỗi, 0 cảnh báo. 34 test pass. |
 | 2026-12-07 | Bước 2 (VinFast) | `oto_com_vn.py`, `fetcher.py`, `schema.py`, `main.py`: 24 phiên bản VinFast, 27 test pass. Ưu đãi lưu thô ở `promo_raw` (có đợt đã hết hạn) → bước 3 tách + lọc. fuel/body/seats/segment để null, chờ nguồn thông số. |
 | 2026-12-07 | Khởi tạo + Bước 1 | git init, khung thư mục, `normalize.py` + `aliases.json` (VinFast/Toyota/Hyundai/Honda), 17 test pass. Node chưa cài. |

@@ -24,6 +24,48 @@
     }
   },
   "models": {
+    "vinfast-ec-van": {
+      "brand": "vinfast",
+      "name": "EC Van",
+      "aliases": []
+    },
+    "vinfast-herio-green": {
+      "brand": "vinfast",
+      "name": "Herio Green",
+      "aliases": []
+    },
+    "vinfast-limo-green": {
+      "brand": "vinfast",
+      "name": "Limo Green",
+      "aliases": []
+    },
+    "vinfast-minio-green": {
+      "brand": "vinfast",
+      "name": "Minio Green",
+      "aliases": []
+    },
+    "vinfast-nerio-green": {
+      "brand": "vinfast",
+      "name": "Nerio Green",
+      "aliases": []
+    },
+    "vinfast-vf-mpv7": {
+      "brand": "vinfast",
+      "name": "VF MPV 7",
+      "aliases": [
+        "MPV 7"
+      ]
+    },
+    "vinfast-vf-wild": {
+      "brand": "vinfast",
+      "name": "VF Wild",
+      "aliases": []
+    },
+    "vinfast-vf2": {
+      "brand": "vinfast",
+      "name": "VF 2",
+      "aliases": []
+    },
     "vinfast-vf3": {
       "brand": "vinfast",
       "name": "VF 3",
@@ -59,66 +101,85 @@
       "name": "VF e34",
       "aliases": []
     },
-    "vinfast-vf2": {
-      "brand": "vinfast",
-      "name": "VF 2",
-      "aliases": []
-    },
-    "vinfast-vf-mpv7": {
-      "brand": "vinfast",
-      "name": "VF MPV 7",
-      "aliases": [
-        "MPV 7"
-      ]
-    },
-    "vinfast-vf-wild": {
-      "brand": "vinfast",
-      "name": "VF Wild",
-      "aliases": []
-    },
-    "vinfast-minio-green": {
-      "brand": "vinfast",
-      "name": "Minio Green",
-      "aliases": []
-    },
-    "vinfast-herio-green": {
-      "brand": "vinfast",
-      "name": "Herio Green",
-      "aliases": []
-    },
-    "vinfast-nerio-green": {
-      "brand": "vinfast",
-      "name": "Nerio Green",
-      "aliases": []
-    },
-    "vinfast-limo-green": {
-      "brand": "vinfast",
-      "name": "Limo Green",
-      "aliases": []
-    },
-    "vinfast-ec-van": {
-      "brand": "vinfast",
-      "name": "EC Van",
-      "aliases": []
-    },
-    "toyota-vios": {
+    "toyota-alphard": {
       "brand": "toyota",
-      "name": "Vios",
+      "name": "Alphard",
       "aliases": []
+    },
+    "toyota-avanza-premio": {
+      "brand": "toyota",
+      "name": "Avanza Premio",
+      "aliases": [
+        "Avanza"
+      ]
     },
     "toyota-camry": {
       "brand": "toyota",
       "name": "Camry",
       "aliases": []
     },
+    "toyota-corolla-altis": {
+      "brand": "toyota",
+      "name": "Corolla Altis",
+      "aliases": [
+        "Altis"
+      ]
+    },
     "toyota-corolla-cross": {
       "brand": "toyota",
       "name": "Corolla Cross",
       "aliases": []
     },
-    "toyota-yaris-cross": {
+    "toyota-fortuner": {
       "brand": "toyota",
-      "name": "Yaris Cross",
+      "name": "Fortuner",
+      "aliases": []
+    },
+    "toyota-granvia": {
+      "brand": "toyota",
+      "name": "Granvia",
+      "aliases": []
+    },
+    "toyota-hiace": {
+      "brand": "toyota",
+      "name": "Hiace",
+      "aliases": []
+    },
+    "toyota-hilux": {
+      "brand": "toyota",
+      "name": "Hilux",
+      "aliases": []
+    },
+    "toyota-innova": {
+      "brand": "toyota",
+      "name": "Innova",
+      "aliases": []
+    },
+    "toyota-innova-cross": {
+      "brand": "toyota",
+      "name": "Innova Cross",
+      "aliases": []
+    },
+    "toyota-land-cruiser": {
+      "brand": "toyota",
+      "name": "Land Cruiser",
+      "aliases": []
+    },
+    "toyota-land-cruiser-prado": {
+      "brand": "toyota",
+      "name": "Land Cruiser Prado",
+      "aliases": [
+        "Prado"
+      ]
+    },
+    "toyota-raize": {
+      "brand": "toyota",
+      "name": "Raize",
+      "aliases": []
+    },
+    "toyota-rush": {
+      "brand": "toyota",
+      "name": "Rush",
       "aliases": []
     },
     "toyota-veloz-cross": {
@@ -128,19 +189,19 @@
         "Veloz"
       ]
     },
-    "toyota-innova-cross": {
+    "toyota-vios": {
       "brand": "toyota",
-      "name": "Innova Cross",
+      "name": "Vios",
       "aliases": []
     },
-    "toyota-fortuner": {
+    "toyota-wigo": {
       "brand": "toyota",
-      "name": "Fortuner",
+      "name": "Wigo",
       "aliases": []
     },
-    "toyota-raize": {
+    "toyota-yaris-cross": {
       "brand": "toyota",
-      "name": "Raize",
+      "name": "Yaris Cross",
       "aliases": []
     },
     "hyundai-accent": {
@@ -153,9 +214,36 @@
       "name": "Creta",
       "aliases": []
     },
-    "hyundai-tucson": {
+    "hyundai-custin": {
       "brand": "hyundai",
-      "name": "Tucson",
+      "name": "Custin",
+      "aliases": []
+    },
+    "hyundai-elantra": {
+      "brand": "hyundai",
+      "name": "Elantra",
+      "aliases": []
+    },
+    "hyundai-grand-i10": {
+      "brand": "hyundai",
+      "name": "Grand i10",
+      "aliases": [
+        "i10"
+      ]
+    },
+    "hyundai-i30": {
+      "brand": "hyundai",
+      "name": "i30",
+      "aliases": []
+    },
+    "hyundai-ioniq-5": {
+      "brand": "hyundai",
+      "name": "IONIQ 5",
+      "aliases": []
+    },
+    "hyundai-palisade": {
+      "brand": "hyundai",
+      "name": "Palisade",
       "aliases": []
     },
     "hyundai-santa-fe": {
@@ -165,6 +253,13 @@
         "SantaFe"
       ]
     },
+    "hyundai-starex": {
+      "brand": "hyundai",
+      "name": "Starex",
+      "aliases": [
+        "Grand Starex"
+      ]
+    },
     "hyundai-stargazer": {
       "brand": "hyundai",
       "name": "Stargazer",
@@ -172,12 +267,25 @@
         "Stargazer X"
       ]
     },
-    "hyundai-grand-i10": {
+    "hyundai-tucson": {
       "brand": "hyundai",
-      "name": "Grand i10",
-      "aliases": [
-        "i10"
-      ]
+      "name": "Tucson",
+      "aliases": []
+    },
+    "hyundai-venue": {
+      "brand": "hyundai",
+      "name": "Venue",
+      "aliases": []
+    },
+    "honda-accord": {
+      "brand": "honda",
+      "name": "Accord",
+      "aliases": []
+    },
+    "honda-br-v": {
+      "brand": "honda",
+      "name": "BR-V",
+      "aliases": []
     },
     "honda-city": {
       "brand": "honda",
@@ -192,16 +300,13 @@
     "honda-cr-v": {
       "brand": "honda",
       "name": "CR-V",
-      "aliases": []
+      "aliases": [
+        "New CR-V"
+      ]
     },
     "honda-hr-v": {
       "brand": "honda",
       "name": "HR-V",
-      "aliases": []
-    },
-    "honda-br-v": {
-      "brand": "honda",
-      "name": "BR-V",
       "aliases": []
     }
   }

@@ -57,7 +57,7 @@ def test_missing_table_fails():
 
 def test_changed_header_fails(vinfast_html):
     with pytest.raises(ParseError):
-        run_parse(vinfast_html.replace("Dòng xe/Phiên bản", "Mẫu xe"))
+        run_parse(vinfast_html.replace("Giá bán lẻ (VNĐ)", "Niêm yết"))
 
 
 def test_price_format_change_fails(vinfast_html):
@@ -103,3 +103,44 @@ def test_main_first_run_failure_writes_nothing(tmp_path):
 
 def test_url_for():
     assert oto_com_vn.url_for("vinfast") == "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+
+
+def parse_brand(brand_id: str):
+    html = (FIXTURES / f"{brand_id}.html").read_text(encoding="utf-8")
+    return parse(html, brand_id=brand_id, normalizer=normalize.default(), source_url="https://x", fetched_at=TS)
+
+
+@pytest.mark.parametrize("brand_id,count", [("toyota", 75), ("hyundai", 47), ("honda", 18)])
+def test_other_brands_all_matched(brand_id, count):
+    result = parse_brand(brand_id)
+    assert result.unmatched == []
+    assert len(result.variants) == count
+
+
+def test_million_unit_prices():
+    toyota = {v.id: v for v in parse_brand("toyota").variants}
+    assert toyota["toyota-camry-hev-premium"].msrp_vnd == 1_320_000_000  # "1.320" triệu
+    assert toyota["toyota-vios-1-5e-mt"].msrp_vnd == 458_000_000          # "458" triệu
+    hyundai = {v.id: v for v in parse_brand("hyundai").variants}
+    assert hyundai["hyundai-santa-fe-exclusive"].msrp_vnd == 1_069_000_000  # "1,069" dấu phẩy
+
+
+def test_rowspan_name_cell_yaris_cross():
+    toyota = {v.id: v for v in parse_brand("toyota").variants}
+    assert toyota["toyota-yaris-cross-xang-den"].msrp_vnd == 650_000_000
+    assert toyota["toyota-yaris-cross-hybrid-trang-ngoc-trai"].msrp_vnd == 741_000_000
+    assert toyota["toyota-yaris-cross-hybrid-den"].promo_raw[0].startswith("- Hỗ trợ 100% lệ phí trước bạ")
+
+
+def test_inline_break_not_glued_and_group_fallback():
+    toyota = {v.id for v in parse_brand("toyota").variants}
+    assert "toyota-raize-trang-ngoc-trai" in toyota  # "Raize<br>Trắng ngọc trai"
+    hyundai = {v.id for v in parse_brand("hyundai").variants}
+    assert "hyundai-santa-fe-hybrid" in hyundai      # dòng chỉ ghi "Hybrid", lấy mẫu từ tiêu đề nhóm
+    honda = {v.id for v in parse_brand("honda").variants}
+    assert {"honda-cr-v-g", "honda-accord-base"} <= honda  # "New CR-V G", "Accord"
+
+
+def test_unknown_price_unit_fails(vinfast_html):
+    with pytest.raises(ParseError, match="đơn vị giá"):
+        run_parse(vinfast_html.replace("Giá bán lẻ (VNĐ)", "Giá bán lẻ (USD)"))

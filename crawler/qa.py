@@ -77,18 +77,17 @@ def check(prices: PricesFile, *, normalizer: normalize.Normalizer, previous: Pri
         elif not v.id.startswith(v.model_id + "-"):
             r.errors.append(f"{v.id}: id không bắt đầu bằng model_id {v.model_id!r}")
 
-    # Id gần giống trong cùng mẫu (dấu hiệu cùng một xe bị đặt 2 tên)
+    # Cùng mẫu + cùng giá: có thể là một xe bị ghi 2 tên. Tên càng giống càng đáng nghi.
+    # (Không cảnh báo chỉ vì id giống nhau: "G"/"L", "AT"/"MT" là phiên bản khác nhau thật.)
     for model_id, vs in by_model.items():
-        ids = sorted(v.id for v in vs)
-        for i, a in enumerate(ids):
-            for b in ids[i + 1:]:
-                if SequenceMatcher(None, a, b).ratio() >= NEAR_DUP_RATIO:
-                    r.warnings.append(f"id gần giống: {a} ~ {b}")
         prices_in_model = Counter(v.msrp_vnd for v in vs if v.msrp_vnd)
         for price, n in prices_in_model.items():
             if n > 1:
-                same = [v.id for v in vs if v.msrp_vnd == price]
-                r.warnings.append(f"cùng giá {_vnd(price)} trong {model_id}: {', '.join(same)}")
+                same = sorted(v.id for v in vs if v.msrp_vnd == price)
+                sim = max(SequenceMatcher(None, a, b).ratio() for i, a in enumerate(same) for b in same[i + 1:])
+                tag = "RẤT GIỐNG, " if sim >= NEAR_DUP_RATIO else ""
+                r.warnings.append(f"cùng giá {_vnd(price)} trong {model_id} ({tag}tên giống {sim:.0%}): "
+                                  + ", ".join(same))
 
     # Giá
     for v in variants:

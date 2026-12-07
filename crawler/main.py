@@ -31,7 +31,7 @@ log = logging.getLogger("crawler")
 
 VN_TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-ENABLED_BRANDS = ["vinfast"]  # mở rộng dần: toyota, hyundai, honda (sau khi qua QA bước 2.5)
+ENABLED_BRANDS = ["vinfast", "toyota", "hyundai", "honda"]
 
 
 def write_json_atomic(path: Path, payload: str) -> None:

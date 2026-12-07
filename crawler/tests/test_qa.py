@@ -41,8 +41,12 @@ def test_abnormal_price_warns():
 
 def test_near_duplicate_and_same_price_warn():
     r = run([v("vinfast-vf8-plus", "vinfast-vf8", 1_079_000_000), v("vinfast-vf8-pluss", "vinfast-vf8", 1_079_000_000)])
-    assert any("gần giống" in w for w in r.warnings)
-    assert any("cùng giá" in w for w in r.warnings)
+    assert any("cùng giá" in w and "RẤT GIỐNG" in w for w in r.warnings)
+
+
+def test_distinct_variants_same_name_shape_not_warned():
+    r = run([v("vinfast-vf8-eco", "vinfast-vf8", 898_000_000), v("vinfast-vf8-ecp", "vinfast-vf8", 899_000_000)])
+    assert not r.warnings
 
 
 def test_stale_data_warns():
