@@ -12,7 +12,7 @@
 - [ ] Chọn nhà cung cấp LLM, tạo API key, đặt ngưỡng chi phí/tháng
   - [x] Chọn: Claude API (dự kiến Haiku 5.5, so thử với Opus 5.5 ở bước 3). Gói Pro không dùng cho crawler; bỏ reviewer PR.
   - [ ] Tạo API key trên Console, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` (cần trước bước 3)
-- [ ] Cài skill UI trong repo (chờ cài Node 20+, máy chưa có `node`/`npm`):
+- [x] Cài skill UI trong repo (07/12/2026: impeccable 4.13.1 bản Claude Code, design-taste-frontend 2.5.1; đã đọc code trước khi cài; Node 22 qua `fnm`, chạy `eval "$(fnm env)"` trước khi dùng npx):
   ```bash
   npx skills add https://github.com/pbakaus/impeccable --skill impeccable
   npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend
@@ -53,7 +53,11 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 
 ## Giai đoạn 2: Web chạy được
 
-### Bước 4: Thiết kế + khung Next.js
+### Bước 4: Thiết kế + khung Next.js (đang làm)
+- [x] `PRODUCT.md` (impeccable init): người dùng chính = người đang chọn xe; chưa có tên thương hiệu; giọng tư vấn, gần gũi
+- [x] Shape vòng 1 (khám phá): crawl thông số TRƯỚC khi dựng web; KM hiển thị văn bản thô + nhãn "Chưa xác minh thời hạn" (chừa chỗ cho dữ liệu bước 3); so sánh = công cụ tự chọn 2–3 xe (noindex) + trang cặp soạn sẵn cho SEO
+- [ ] Crawler thông số bonbanh → điền fuel/body/seats/segment
+- [ ] Shape vòng 2: chọn hướng thiết kế (impeccable new-work), viết brief
 > Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
 
 > Prompt 2 (sau khi duyệt plan): *"Dựng Next.js static export theo plan: trang hãng, trang mẫu xe, trang so sánh 2–3 xe, bộ lọc. URL theo mục 10.1."*
@@ -128,6 +132,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 4 (bắt đầu) | Cài 2 skill UI, viết PRODUCT.md, shape vòng 1. Lưu ý: bước 3 (LLM khuyến mãi) chưa làm, đi trước sang giai đoạn 2 theo yêu cầu. |
 | 2026-12-07 | Bước 2 + 2.5 (Toyota, Hyundai, Honda) | Parser viết lại: trải rowspan thành lưới, tự nhận đơn vị giá (VNĐ / triệu, dấu `.` hoặc `,`). 164 phiên bản / 52 mẫu, 0 tên chưa khớp. QA ĐẠT, 2 cảnh báo cùng giá (đúng theo nguồn). Còn mở: màu sơn đang tách thành phiên bản riêng; 'Land Cruiser Cửa sổ trời đơn' có thể là Prado. 42 test pass. |
 | 2026-12-07 | Bước 2.5 (VinFast) | `crawler/qa.py`: id trùng/gần giống, giá ngoài 100tr–20 tỷ, trường thiếu, dữ liệu cũ >2 ngày, so snapshot trước (`--compare`), mẫu đối chiếu tay (`--sample`). VinFast: 0 lỗi, 0 cảnh báo. 34 test pass. |
 | 2026-12-07 | Bước 2 (VinFast) | `oto_com_vn.py`, `fetcher.py`, `schema.py`, `main.py`: 24 phiên bản VinFast, 27 test pass. Ưu đãi lưu thô ở `promo_raw` (có đợt đã hết hạn) → bước 3 tách + lọc. fuel/body/seats/segment để null, chờ nguồn thông số. |

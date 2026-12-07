@@ -18,3 +18,8 @@ web/out/
 
 # OS
 .DS_Store
+
+# Claude skills: restore with `npx skills install` (versions pinned in skills-lock.json)
+.claude/skills/
+# Impeccable runtime dirs
+.impeccable/config.local.json
