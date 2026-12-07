@@ -31,14 +31,14 @@ export function VariantList({ variants }: { variants: Variant[] }) {
               <p className="text-base leading-snug font-semibold">{v.variant}</p>
               {details.length > 0 && <p className="text-[13px] text-muted-foreground">{details.join(" · ")}</p>}
             </div>
-            <p className="text-right font-sign text-lg font-semibold whitespace-nowrap">{vnd(v.msrp_vnd)}</p>
+            <p className="text-right font-sign text-lg font-semibold whitespace-nowrap">{vnd(v.msrp_vnd, { fixed: true })}</p>
             <button
               type="button"
               onClick={() => shortlist.toggle(v.id)}
               aria-pressed={picked}
               aria-label={`${picked ? "Bỏ khoanh" : "Khoanh để so sánh"}: ${v.model} ${v.variant}`}
               className={cn(
-                "grid size-10 flex-none place-items-center rounded-full border-2 transition-colors",
+                "grid size-11 flex-none place-items-center rounded-full border-2 transition-colors active:scale-95",
                 picked ? "border-sign bg-sign text-white" : "border-line text-sign hover:border-sign",
               )}
             >

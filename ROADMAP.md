@@ -61,7 +61,7 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 - [ ] (Sau) Thông số chi tiết cho bảng so sánh: kích thước, động cơ, công suất, hộp số
 - [x] Shape vòng 2: chọn hướng **Biển chỉ dẫn đường bộ** (seed:7440d69b7b13bc52, code-led, phác: `.impeccable/mocks/decision/assigned.html`)
 - [x] Duyệt brief thiết kế → dựng Next.js (Prompt 2): `web/` Next 16.5 static export, 61 trang (trang chủ, 52 trang mẫu xe, `/so-sanh`, 4 trang cặp). Lint sạch, `impeccable detect` 0 lỗi.
-- [ ] Finish review (impeccable) + `/impeccable document` → DESIGN.md (Prompt 3)
+- [x] Finish review (impeccable, 3 vòng: fix → fix → **ship**) + DESIGN.md + `.impeccable/design.json` (Prompt 3). Đã soát thêm bằng taste-skill (chỉ các mục a11y/nhất quán; luật trang marketing không áp cho công cụ)
 > Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
 
 > Prompt 2 (sau khi duyệt plan): *"Dựng Next.js static export theo plan: trang hãng, trang mẫu xe, trang so sánh 2–3 xe, bộ lọc. URL theo mục 10.1."*
@@ -133,9 +133,26 @@ Chỉ đi tiếp khi các mục trên ổn.
 
 ---
 
+## Trạng thái hiện tại (cập nhật 07/12/2026, cuối ngày)
+
+**Đang ở:** Giai đoạn 2, Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
+
+**Việc tiếp theo, theo thứ tự đề xuất:**
+1. Sửa nhỏ còn mở từ DESIGN.md (khoảng 10 phút): thống nhất viền focus của shadcn Button/Input về viền xanh đặc; hover nút chính đậm lên `sign-deep`; xóa `web/src/components/ui/{select,tabs,label}.tsx` không dùng.
+2. **Làm tay:** xác minh `data/config/models.json` (52 mẫu đang `verified: false`), đối chiếu 5 phiên bản ngẫu nhiên (`python crawler/qa.py --sample 5`), đọc điều khoản sử dụng oto.com.vn / bonbanh / chợ tốt.
+3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
+4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
+5. Bước 6: `crawl.yml` + `deploy.yml`, GitHub Pages (đặt `NEXT_PUBLIC_BASE_PATH=/car` nếu chưa có tên miền; `NEXT_PUBLIC_SITE_URL` cho og meta).
+
+**Cách chạy lại trên máy:**
+- Crawler: `.venv/bin/python crawler/main.py` rồi `.venv/bin/python crawler/qa.py`; test: `.venv/bin/pytest -q`.
+- Web: `eval "$(fnm env)" && fnm use 22`, rồi trong `web/`: `npm run build` (ra `web/out`), xem thử: `cd web/out && python3 -m http.server 4173`.
+- Skill UI (bị gitignore): khôi phục bằng `npx skills install` (theo `skills-lock.json`); impeccable dùng bản `.claude/skills/impeccable` của repo gốc.
+
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 4: review + DESIGN.md | taste: sửa viền focus trên nền xanh, vùng chạm 44px, tương phản ≥7:1, skip link, og meta. Finish review: 7 điểm (thứ tự mobile, bộ chọn tỉnh thành radiogroup, 'CÒN' không dấu trừ, CTA thẳng cột, tỷ bỏ số 0 thừa / cột giữ 3 số lẻ, ưu đãi trong bảng so sánh, breadcrumb) + sửa crawler bỏ ô ưu đãi chỉ có '-'. Verdict: ship. |
 | 2026-12-07 | Bước 4: dựng web | Next.js 16.5 (static export, tắt cacheComponents), Tailwind 4, shadcn (base-nova). Hướng 'biển chỉ dẫn': cột cây số chênh ngân sách, bộ chọn tỉnh dạng biển (lăn bánh 'Chưa tính' tới khi có fees.json), so sánh 2 xe đối xứng / 3 xe cột nhãn cố định, trục giá chung có vạch ngân sách. Ngân sách + xe khoanh lưu localStorage; `?ngan-sach=600` trên URL. |
 | 2026-12-07 | Bước 4: thông số mẫu | `models.json` 52 mẫu: 30 mẫu có bằng chứng bonbanh, 22 mẫu nháp; tất cả chưa xác minh. Gắn vào prices.json; QA thêm kiểm tra thông số. 57 test pass. |
 | 2026-12-07 | Bước 4 (bắt đầu) | Cài 2 skill UI, viết PRODUCT.md, shape vòng 1. Lưu ý: bước 3 (LLM khuyến mãi) chưa làm, đi trước sang giai đoạn 2 theo yêu cầu. |

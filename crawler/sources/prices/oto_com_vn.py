@@ -76,7 +76,8 @@ def _cell_lines(node: LexborNode) -> list[str]:
     html = _LINE_BREAK.sub("\n", node.html or "")
     text = LexborHTMLParser(html).body.text(deep=True) if html else ""
     lines = (_SPACES.sub(" ", ln).strip() for ln in text.split("\n"))
-    return [ln for ln in lines if ln]
+    # Ô chỉ có "-" hay "–" nghĩa là không có ưu đãi: bỏ các dòng không có chữ/số.
+    return [ln for ln in lines if re.search(r"\w", ln)]
 
 
 def _span(node: LexborNode, attr: str) -> int:

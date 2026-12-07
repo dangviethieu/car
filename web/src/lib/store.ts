@@ -9,7 +9,7 @@ import { MAX_COMPARE } from "./site";
  * localStorage có thể bị chặn (chế độ riêng tư): mọi truy cập bọc try/catch,
  * trang vẫn chạy bình thường khi không lưu được.
  */
-const KEYS = { budget: "gx:budget", shortlist: "gx:shortlist" } as const;
+const KEYS = { budget: "gx:budget", shortlist: "gx:shortlist", province: "gx:province" } as const;
 const listeners = new Set<() => void>();
 
 function read(key: string): string | null {
@@ -36,7 +36,7 @@ function write(key: string, value: string | null) {
 function subscribe(cb: () => void) {
   listeners.add(cb);
   const onStorage = (e: StorageEvent) => {
-    if (e.key === KEYS.budget || e.key === KEYS.shortlist) cb();
+    if (Object.values(KEYS).includes(e.key as (typeof KEYS)[keyof typeof KEYS])) cb();
   };
   window.addEventListener("storage", onStorage);
   return () => {
@@ -80,4 +80,15 @@ export function useShortlist() {
   }, []);
   const setAll = useCallback((ids: string[]) => write(KEYS.shortlist, JSON.stringify(ids.slice(0, MAX_COMPARE))), []);
   return { list, toggle, setAll, has: (id: string) => list.includes(id) };
+}
+
+export const PROVINCES = ["ha-noi", "tp-hcm", "khac"] as const;
+export type Province = (typeof PROVINCES)[number];
+
+/** Nơi đăng ký xe đang chọn (mặc định Hà Nội). */
+export function useProvince(): [Province, (p: Province) => void] {
+  const raw = useSyncExternalStore(subscribe, () => read(KEYS.province), () => null);
+  const value = (PROVINCES as readonly string[]).includes(raw ?? "") ? (raw as Province) : "ha-noi";
+  const set = useCallback((p: Province) => write(KEYS.province, p), []);
+  return [value, set];
 }

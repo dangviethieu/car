@@ -23,3 +23,5 @@ web/out/
 .claude/skills/
 # Impeccable runtime dirs
 .impeccable/config.local.json
+# taste-skill working dir (Chrome profile, check output)
+.taste-skill/

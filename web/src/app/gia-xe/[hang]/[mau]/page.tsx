@@ -48,11 +48,14 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
 
   return (
     <>
-      <main className="flex-1">
+      <main id="noi-dung" className="flex-1">
         <ModelSign model={model} />
         <div className="mx-auto grid max-w-5xl gap-6 px-4 py-5 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] md:gap-8">
           <div className="space-y-6">
             <BudgetBar />
+            <div className="md:hidden">
+              <ProvinceSigns idPrefix="lb-m" />
+            </div>
             <section aria-labelledby="phien-ban">
               <h2 id="phien-ban" className="mb-2 font-sign text-[17px] font-semibold">
                 {model.variants.length} phiên bản · giá niêm yết
@@ -63,7 +66,9 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
             <PromoBlock variants={model.variants} />
           </div>
           <div className="space-y-6">
-            <ProvinceSigns />
+            <div className="hidden md:block">
+              <ProvinceSigns idPrefix="lb-d" />
+            </div>
             <section aria-labelledby="thong-so">
               <h2 id="thong-so" className="mb-2 font-sign text-[17px] font-semibold">Thông số cơ bản</h2>
               <dl className="divide-y divide-line-soft rounded-md border border-line bg-white text-[15px]">

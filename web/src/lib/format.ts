@@ -4,11 +4,11 @@ const TRIEU = 1_000_000;
 const TY = 1_000_000_000;
 
 /** 458000000 → "458 triệu"; 1079000000 → "1,079 tỷ" (dấu phẩy thập phân kiểu Việt). */
-export function vnd(value: number | null | undefined, { short = false } = {}): string {
+/** fixed: luôn 3 chữ số thập phân cho tỷ, dùng trong cột giá để số thẳng hàng. */
+export function vnd(value: number | null | undefined, { short = false, fixed = false } = {}): string {
   if (value == null) return "—";
   if (value >= TY) {
-    if (value % TY === 0) return `${(value / TY).toLocaleString("vi-VN")} tỷ`;
-    const s = (value / TY).toLocaleString("vi-VN", { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+    const s = (value / TY).toLocaleString("vi-VN", { minimumFractionDigits: fixed ? 3 : 0, maximumFractionDigits: 3 });
     return `${s} tỷ`;
   }
   const s = Math.round(value / TRIEU).toLocaleString("vi-VN");
@@ -19,7 +19,7 @@ export function vnd(value: number | null | undefined, { short = false } = {}): s
 export function vndRange(min: number, max: number): string {
   if (min === max) return vnd(min);
   if (max < TY) return `${Math.round(min / TRIEU).toLocaleString("vi-VN")} – ${vnd(max)}`;
-  if (min >= TY) return `${(min / TY).toLocaleString("vi-VN", { minimumFractionDigits: 3, maximumFractionDigits: 3 })} – ${vnd(max)}`;
+  if (min >= TY) return `${(min / TY).toLocaleString("vi-VN", { maximumFractionDigits: 3 })} – ${vnd(max)}`;
   return `${vnd(min)} – ${vnd(max)}`;
 }
 

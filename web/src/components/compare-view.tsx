@@ -38,7 +38,7 @@ export function CompareView({ all, ids, onChange }: Props) {
                 type="button"
                 onClick={() => onChange(ids.filter((x) => x !== c.id))}
                 aria-label={`Bỏ ${c.brand} ${c.model} ${c.variant}`}
-                className="grid size-9 flex-none place-items-center rounded-full text-muted-foreground hover:bg-accent hover:text-sign"
+                className="grid size-11 flex-none place-items-center rounded-full text-muted-foreground hover:bg-accent hover:text-sign"
               >
                 <X className="size-5" aria-hidden />
               </button>
@@ -128,7 +128,7 @@ function PriceAxis({ cars, budget }: { cars: VariantLite[]; budget: number | nul
             <div key={c.id}>
               <div className="flex justify-between text-[14px]">
                 <span className="truncate font-medium">{c.model} {c.variant}</span>
-                <span className="font-sign font-semibold">{vnd(c.msrp)}</span>
+                <span className="font-sign font-semibold">{vnd(c.msrp, { fixed: true })}</span>
               </div>
               <div className="relative mt-1 flex h-3 rounded-sm bg-line-soft">
                 {budget != null && (
@@ -160,7 +160,7 @@ function CompareTable({ cars, budget }: { cars: VariantLite[]; budget: number | 
       label: "Giá niêm yết",
       values: (c) => (
         <>
-          <span className="font-sign text-lg font-semibold">{vnd(c.msrp)}</span>
+          <span className="font-sign text-lg font-semibold">{vnd(c.msrp, { fixed: true })}</span>
           {c.msrp != null && c.msrp > cheapest && (
             <span className="block text-[13px] text-muted-foreground">đắt hơn {deltaTrieu(c.msrp - cheapest).slice(1)} tr</span>
           )}
@@ -183,7 +183,21 @@ function CompareTable({ cars, budget }: { cars: VariantLite[]; budget: number | 
     { label: "Phân khúc", values: (c) => (c.segment ? `Hạng ${c.segment}` : "—") },
     { label: "Số chỗ", values: (c) => c.seats ?? "—" },
     { label: "Nhiên liệu", values: (c) => (c.fuel ? FUEL_LABEL[c.fuel] : "—") },
-    { label: "Ưu đãi", values: (c) => (c.promoCount ? `${c.promoCount} mục` : "Không ghi") },
+    {
+      label: "Ưu đãi",
+      values: (c) =>
+        c.promoFirst ? (
+          <span className="text-[14px] leading-snug">
+            {c.promoFirst}
+            {c.promoCount > 1 && (
+              <Link href={`${c.href}#uu-dai`} className="block text-sign underline">+{c.promoCount - 1} ưu đãi khác</Link>
+            )}
+            <span className="mt-1 block text-[12px] font-semibold text-amber-ink">Chưa xác minh thời hạn</span>
+          </span>
+        ) : (
+          <span className="text-muted-foreground">Nguồn không ghi</span>
+        ),
+    },
   ];
   const unverified = cars.some((c) => !c.specsVerified);
 
@@ -202,9 +216,9 @@ function MirrorTable({ cars: [a, b], rows }: { cars: VariantLite[]; rows: Row[] 
     <table className="w-full table-fixed border-separate border-spacing-0 overflow-hidden rounded-md border border-line bg-white text-[15px]">
       <thead>
         <tr className="bg-sign text-white">
-          <th scope="col" className="px-3 py-2.5 text-right font-sign font-semibold">{a.model}<span className="block text-[13px] font-medium text-white/85">{a.variant}</span></th>
-          <th scope="col" className="w-[7.5rem] px-1 text-center text-[12px] font-medium text-white/80 uppercase">vs</th>
-          <th scope="col" className="px-3 py-2.5 text-left font-sign font-semibold">{b.model}<span className="block text-[13px] font-medium text-white/85">{b.variant}</span></th>
+          <th scope="col" className="px-3 py-2.5 text-right font-sign font-semibold">{a.model}<span className="block text-[13px] font-medium text-white">{a.variant}</span></th>
+          <th scope="col" className="w-[7.5rem] px-1 text-center text-[12px] font-medium text-white uppercase">vs</th>
+          <th scope="col" className="px-3 py-2.5 text-left font-sign font-semibold">{b.model}<span className="block text-[13px] font-medium text-white">{b.variant}</span></th>
         </tr>
       </thead>
       <tbody>
@@ -227,10 +241,10 @@ function GridTable({ cars, rows }: { cars: VariantLite[]; rows: Row[] }) {
       <table className="w-full min-w-[34rem] border-separate border-spacing-0 text-[15px]">
         <thead>
           <tr className="bg-sign text-white">
-            <th scope="col" className="sticky left-0 w-28 bg-sign px-3 py-2.5 text-left text-[12px] font-medium text-white/80 uppercase">Xe</th>
+            <th scope="col" className="sticky left-0 w-28 bg-sign px-3 py-2.5 text-left text-[12px] font-medium text-white uppercase">Xe</th>
             {cars.map((c) => (
               <th key={c.id} scope="col" className="px-3 py-2.5 text-right font-sign font-semibold">
-                {c.model}<span className="block text-[13px] font-medium text-white/85">{c.variant}</span>
+                {c.model}<span className="block text-[13px] font-medium text-white">{c.variant}</span>
               </th>
             ))}
           </tr>

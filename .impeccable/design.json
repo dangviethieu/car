@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T16:33:24.245565+00:00",
+  "title": "Design System: Giá xe",
+  "extensions": {
+    "colorMeta": {
+      "sign": {
+        "role": "primary",
+        "displayName": "Xanh biển chỉ dẫn",
+        "canonical": "#0b4ea2",
+        "tonalRamp": [
+          "#13243a",
+          "#193f6e",
+          "#1958a9",
+          "#1171ea",
+          "#4f92e7",
+          "#8ab3e5",
+          "#bfd3eb",
+          "#edf2f7"
+        ]
+      },
+      "sign-deep": {
+        "role": "primary",
+        "displayName": "Xanh biển đậm",
+        "canonical": "#083d80",
+        "tonalRamp": [
+          "#13243a",
+          "#193e6e",
+          "#1858a9",
+          "#1071ec",
+          "#4e92e8",
+          "#8ab3e6",
+          "#bfd3eb",
+          "#edf2f7"
+        ]
+      },
+      "sign-ink": {
+        "role": "primary",
+        "displayName": "Chữ trên biển",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "post": {
+        "role": "secondary",
+        "displayName": "Đỏ mũ cột cây số",
+        "canonical": "#d7261e",
+        "tonalRamp": [
+          "#371715",
+          "#68221f",
+          "#9f2822",
+          "#dc2820",
+          "#dd5f59",
+          "#df9491",
+          "#e8c4c2",
+          "#f7eeee"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Vàng vượt ngân sách",
+        "canonical": "#f2b705",
+        "tonalRamp": [
+          "#3c3111",
+          "#725b15",
+          "#b08811",
+          "#f5ba06",
+          "#efc547",
+          "#ead186",
+          "#ede1bd",
+          "#f8f5ed"
+        ]
+      },
+      "amber-ink": {
+        "role": "secondary",
+        "displayName": "Chữ trên vàng",
+        "canonical": "#3a2c00",
+        "tonalRamp": [
+          "#3c3210",
+          "#745c13",
+          "#b38b0e",
+          "#fabe01",
+          "#f2c844",
+          "#ecd384",
+          "#eee2bc",
+          "#f8f5ec"
+        ]
+      },
+      "asphalt": {
+        "role": "neutral",
+        "displayName": "Nhựa đường",
+        "canonical": "#1f2328",
+        "tonalRamp": [
+          "#232629",
+          "#3d434a",
+          "#565f6b",
+          "#6e7c8d",
+          "#909aa6",
+          "#b1b7bf",
+          "#d2d5d8",
+          "#f2f2f3"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Nền xám lạnh",
+        "canonical": "#eef1f5",
+        "tonalRamp": [
+          "#20252c",
+          "#374250",
+          "#4b5d76",
+          "#5d799e",
+          "#8498b1",
+          "#aab6c5",
+          "#cfd4dc",
+          "#f1f2f4"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Trắng thẻ",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "accent": {
+        "role": "neutral",
+        "displayName": "Xanh nhạt tương tác",
+        "canonical": "#e4ecf7",
+        "tonalRamp": [
+          "#1a2432",
+          "#293f5e",
+          "#34598d",
+          "#3a73c1",
+          "#6b93ca",
+          "#9cb3d4",
+          "#c8d3e3",
+          "#eff2f5"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Viền",
+        "canonical": "#c9d2de",
+        "tonalRamp": [
+          "#21252c",
+          "#38424f",
+          "#4d5e74",
+          "#60799c",
+          "#8698b0",
+          "#abb6c5",
+          "#cfd4db",
+          "#f1f2f4"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Viền mảnh",
+        "canonical": "#e3e8ef",
+        "tonalRamp": [
+          "#20252c",
+          "#364151",
+          "#4a5d77",
+          "#5c78a0",
+          "#8397b3",
+          "#aab6c6",
+          "#ced4dc",
+          "#f1f2f4"
+        ]
+      },
+      "muted-ink": {
+        "role": "neutral",
+        "displayName": "Chữ phụ",
+        "canonical": "#424a55",
+        "tonalRamp": [
+          "#232629",
+          "#3d4249",
+          "#565f6b",
+          "#6e7b8d",
+          "#9099a6",
+          "#b1b7bf",
+          "#d2d5d8",
+          "#f2f2f3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Tên mẫu xe trong dải biển."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Khoảng giá dưới tên mẫu."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tiêu đề mục (h2)."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Giá, ngân sách, tên tỉnh; căn phải."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Văn bản ưu đãi, ô bảng."
+      },
+      "body-strong": {
+        "displayName": "Body strong",
+        "purpose": "Tên phiên bản."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Ghi chú nguồn, cập nhật, thuộc tính phụ."
+      },
+      "legend": {
+        "displayName": "Legend",
+        "purpose": "Chỉ mũ Còn/Vượt của cột cây số, in hoa."
+      }
+    },
+    "shadows": [],
+    "borders": [
+      {
+        "name": "sign-edge",
+        "value": "border: 2px solid #fff; outline: 2px solid var(--sign); outline-offset: 0",
+        "purpose": "Viền phản quang của bề mặt đóng vai biển báo."
+      }
+    ],
+    "motion": [
+      {
+        "name": "color-transition",
+        "value": "transition-colors (150ms, Tailwind mặc định)",
+        "purpose": "Hover/chọn trên hàng, nút."
+      },
+      {
+        "name": "press-scale",
+        "value": "active: scale(0.95)",
+        "purpose": "Nút khoanh xe khi nhấn."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation/transition-duration: 0.01ms !important",
+        "purpose": "Khi prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "container",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Nút chính",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Nút hành động đặc màu (vd. Lưu ngân sách).",
+      "html": "<button class=\"ds-btn-primary\">Lưu</button>",
+      "css": ".ds-btn-primary{background:var(--sign,#0b4ea2);color:#fff;height:44px;padding:0 20px;border:1px solid transparent;border-radius:.375rem;font:500 15px Barlow,sans-serif;transition:background .15s}.ds-btn-primary:hover{background:color-mix(in srgb,#0b4ea2 80%,transparent)}.ds-btn-primary:focus-visible{outline:3px solid #0b4ea2;outline-offset:2px}"
+    },
+    {
+      "name": "Nút So sánh dính đáy",
+      "kind": "button",
+      "refersTo": "compare-cta",
+      "description": "Hành động chính của trang mẫu xe, cố định đáy màn hình.",
+      "html": "<div class=\"ds-cta-bar\"><a href=\"#\" class=\"ds-cta\">So sánh với xe cùng tầm giá</a></div>",
+      "css": ".ds-cta-bar{background:rgb(238 241 245/.95);border-top:1px solid #c9d2de;padding:12px 16px;backdrop-filter:blur(4px)}.ds-cta{display:flex;height:48px;align-items:center;justify-content:center;border-radius:.3rem;background:#0b4ea2;color:#fff;font:600 18px 'Barlow Semi Condensed',sans-serif;text-decoration:none;transition:background .15s}.ds-cta:hover{background:#083d80}.ds-cta:focus-visible{outline:3px solid #0b4ea2;outline-offset:2px}"
+    },
+    {
+      "name": "Thanh ngân sách",
+      "kind": "input",
+      "refersTo": "budget-input",
+      "description": "Ô nhập ngân sách theo triệu, hậu tố trong ô.",
+      "html": "<form class=\"ds-budget\"><label class=\"ds-budget-l\" for=\"ds-b\">Ngân sách của bạn là bao nhiêu?</label><div class=\"ds-budget-row\"><span class=\"ds-budget-f\"><input id=\"ds-b\" inputmode=\"numeric\" placeholder=\"vd. 600\"><span>triệu</span></span><button class=\"ds-btn-primary\" style=\"background:#0b4ea2;color:#fff;height:44px;padding:0 20px;border:0;border-radius:.375rem\">Lưu</button></div></form>",
+      "css": ".ds-budget{background:#fff;border:1px solid #c9d2de;border-radius:.3rem;padding:12px;font-family:Barlow,sans-serif;color:#1f2328}.ds-budget-l{display:block;font-size:15px;font-weight:500}.ds-budget-row{display:flex;gap:8px;margin-top:8px}.ds-budget-f{position:relative;flex:1}.ds-budget-f input{width:100%;height:44px;box-sizing:border-box;padding:0 64px 0 10px;border:1px solid #c9d2de;border-radius:.375rem;font:600 18px 'Barlow Semi Condensed',sans-serif;outline:none}.ds-budget-f input:focus-visible{border-color:#0b4ea2;box-shadow:0 0 0 3px rgb(11 78 162/.5)}.ds-budget-f span{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:15px;color:#424a55}"
+    },
+    {
+      "name": "Thanh điều hướng",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Thanh trên cùng nền xanh đậm, huy hiệu đếm xe đã khoanh.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\">Giá xe</a><a href=\"#\">Mẫu xe</a><a class=\"ds-nav-end\" href=\"#\">So sánh <span class=\"ds-nav-count\">3</span></a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:20px;height:44px;padding:0 16px;background:#083d80;color:#fff;font:400 15px Barlow,sans-serif}.ds-nav a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px;height:44px}.ds-nav a:hover{text-decoration:underline;text-underline-offset:3px}.ds-nav a:focus-visible{outline:3px solid #fff;outline-offset:2px}.ds-nav-brand{font:700 18px 'Barlow Semi Condensed',sans-serif}.ds-nav-end{margin-left:auto}.ds-nav-count{display:grid;place-items:center;width:20px;height:20px;border-radius:9999px;background:#fff;color:#083d80;font:700 14px 'Barlow Semi Condensed',sans-serif}"
+    },
+    {
+      "name": "Thẻ dữ liệu",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Thẻ trắng phẳng, hàng ngăn bằng viền mảnh.",
+      "html": "<dl class=\"ds-card\"><div><dt>Kiểu dáng</dt><dd>SUV</dd></div><div><dt>Phân khúc</dt><dd>Hạng D</dd></div><div><dt>Số chỗ</dt><dd>7</dd></div></dl>",
+      "css": ".ds-card{margin:0;background:#fff;border:1px solid #c9d2de;border-radius:.3rem;font:400 15px Barlow,sans-serif;color:#1f2328;font-variant-numeric:tabular-nums}.ds-card div{display:flex;justify-content:space-between;padding:10px 12px}.ds-card div+div{border-top:1px solid #e3e8ef}.ds-card dt{color:#424a55}.ds-card dd{margin:0;font-weight:500}"
+    },
+    {
+      "name": "Cột cây số",
+      "kind": "custom",
+      "refersTo": "km-post-under",
+      "description": "Chênh lệch giá so với ngân sách: mũ đỏ Còn, mũ vàng Vượt.",
+      "html": "<div class=\"ds-km-row\"><div class=\"ds-km\" aria-label=\"Còn cách ngân sách 145 triệu\"><span class=\"ds-km-cap\">Còn</span><span class=\"ds-km-n\">145</span></div><div class=\"ds-km\" aria-label=\"Vượt ngân sách 90 triệu\"><span class=\"ds-km-cap ds-km-over\">Vượt</span><span class=\"ds-km-n\">+90</span></div></div>",
+      "css": ".ds-km-row{display:flex;gap:12px}.ds-km{width:60px;overflow:hidden;border:1.5px solid #1f2328;border-radius:12px 12px 3px 3px;background:#fff;text-align:center;font-family:'Barlow Semi Condensed',sans-serif;color:#1f2328;font-variant-numeric:tabular-nums}.ds-km-cap{display:block;padding:1px 0;background:#d7261e;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.ds-km-over{background:#f2b705;color:#3a2c00}.ds-km-n{display:block;padding:4px 0;font-size:17px;font-weight:700;line-height:1}"
+    },
+    {
+      "name": "Khối biển chọn nơi đăng ký",
+      "kind": "custom",
+      "refersTo": "province-panel",
+      "description": "Radiogroup dạng biển chỉ dẫn, hàng đang chọn đảo trắng, viền phản quang.",
+      "html": "<div class=\"ds-prov\" role=\"radiogroup\" aria-label=\"Nơi đăng ký\"><button role=\"radio\" aria-checked=\"true\" class=\"ds-prov-row\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m5 12 7-7 7 7\"/><path d=\"M12 19V5\"/></svg><span class=\"ds-prov-n\">Hà Nội</span><span class=\"ds-prov-v\">Chưa tính</span></button><button role=\"radio\" aria-checked=\"false\" tabindex=\"-1\" class=\"ds-prov-row\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg><span class=\"ds-prov-n\">TP. Hồ Chí Minh</span><span class=\"ds-prov-v\">Chưa tính</span></button></div>",
+      "css": ".ds-prov{background:#0b4ea2;border:2px solid #fff;outline:2px solid #0b4ea2;border-radius:.3rem;padding:4px;color:#fff;font-family:'Barlow Semi Condensed',sans-serif}.ds-prov-row{display:flex;width:100%;min-height:48px;align-items:center;gap:10px;padding:10px;border:0;border-radius:3px;background:transparent;color:inherit;text-align:left;cursor:pointer;transition:background-color .15s}.ds-prov-row:hover{background:rgb(255 255 255/.1)}.ds-prov-row[aria-checked=true]{background:#fff;color:#0b4ea2}.ds-prov-row:focus-visible{outline:3px solid #fff;outline-offset:2px}.ds-prov-n{font-size:18px;font-weight:600}.ds-prov-v{margin-left:auto;font-size:15px;font-weight:500}"
+    },
+    {
+      "name": "Nhãn chưa xác minh thời hạn",
+      "kind": "chip",
+      "refersTo": "honesty-badge",
+      "description": "Trạng thái trung thực dưới mỗi nhóm ưu đãi.",
+      "html": "<span class=\"ds-honest\">Chưa xác minh thời hạn</span>",
+      "css": ".ds-honest{display:inline-block;padding:2px 6px;border:1px solid #f2b705;border-radius:.225rem;background:rgb(242 183 5/.15);color:#3a2c00;font:600 12px Barlow,sans-serif}"
+    },
+    {
+      "name": "Trục giá chung",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Thanh giá cùng một trục, vạch ngân sách đỏ, phần vượt vàng có sọc.",
+      "html": "<div class=\"ds-axis\"><div class=\"ds-axis-h\"><span>CR-V G</span><b>1,039 tỷ</b></div><div class=\"ds-axis-t\"><span class=\"ds-axis-b\" style=\"left:91%\"></span><span class=\"ds-axis-in\" style=\"width:91%\"></span><span class=\"ds-axis-over\" style=\"width:3.5%\"></span></div></div>",
+      "css": ".ds-axis{background:#fff;border:1px solid #c9d2de;border-radius:.3rem;padding:12px;font:400 14px Barlow,sans-serif;color:#1f2328}.ds-axis-h{display:flex;justify-content:space-between}.ds-axis-h b{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600}.ds-axis-t{position:relative;display:flex;height:12px;margin-top:4px;border-radius:.225rem;background:#e3e8ef}.ds-axis-b{position:absolute;top:-4px;bottom:-4px;width:2px;transform:translateX(-50%);background:#d7261e;z-index:1}.ds-axis-in{height:100%;background:#0b4ea2;border-radius:.225rem 0 0 .225rem}.ds-axis-over{height:100%;background:#f2b705 repeating-linear-gradient(135deg,transparent 0 4px,rgb(0 0 0/.18) 4px 6px)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Biển chỉ dẫn đường bộ",
+    "overview": "Ngân sách là điểm xuất phát; mỗi phiên bản xe là một đích đến, và khoảng cách tiền tới đích được ghi rõ như trên biển chỉ dẫn và cột cây số ven quốc lộ Việt Nam. Hệ thống mượn trọn vật liệu của biển báo: mảng xanh đặc chữ trắng, viền phản quang trắng trong xanh, chữ hẹp đậm đọc nhanh từ xa, mũ đỏ của cột cây số, vàng cảnh báo. Đây là công cụ ở chế độ thao tác (Operate), ưu tiên điện thoại: người dùng đứng ở đại lý hoặc ngồi bàn với gia đình, cần đọc số trong một cái liếc.\n\nMật độ trung bình, nhịp đều: dải biển xanh đầu trang mang tên mẫu và khoảng giá, phía dưới là các khối thẻ trắng phẳng trên nền xám lạnh, mỗi hàng dữ liệu có số căn phải bằng chữ số đều bề rộng (tabular numerals). Không có ảnh xe, không đổ bóng, không trang trí ngoài chính các ký hiệu của biển báo. Hệ thống từ chối kiểu mặc định của ngành: ảnh xe to, thẻ trắng nổi bóng và nút xanh \"Xem lăn bánh\".\n\nSự trung thực về dữ liệu là một phần của ngôn ngữ thị giác: chỗ nào chưa có số thì hiện trạng thái \"Chưa tính\", \"chưa xác minh\", \"Chưa xác minh thời hạn\" bằng chính kiểu chữ và vị trí mà con số lẽ ra đứng.",
+    "keyCharacteristics": [
+      "Dải biển xanh `sign` với viền phản quang `sign-edge` ở đầu mỗi trang.",
+      "Cột cây số chênh lệch ngân sách (KmPost) ở đầu mỗi hàng phiên bản.",
+      "Bộ chọn nơi đăng ký là một khối biển chỉ dẫn gồm các hàng có mũi tên hướng.",
+      "Số liệu luôn dùng Barlow Semi Condensed, chữ số đều bề rộng, căn phải.",
+      "Phẳng hoàn toàn: chiều sâu đến từ màu và viền, không từ bóng đổ.",
+      "Trạng thái thiếu dữ liệu được thiết kế như một thành phần, không bị giấu."
+    ],
+    "rules": [
+      {
+        "name": "The Budget Colors Rule",
+        "body": "Đỏ `post` và vàng `amber` chỉ mang nghĩa ngân sách (vạch ngân sách, \"Còn\", \"Vượt\") hoặc cảnh báo dữ liệu chưa xác minh. Không dùng chúng cho nút, liên kết hay trang trí.",
+        "section": "colors"
+      },
+      {
+        "name": "The White-on-Blue Rule",
+        "body": "Trên nền `sign`/`sign-deep`, mọi chữ đều trắng đặc 100%, kể cả chữ phụ và breadcrumb; không làm mờ chữ trắng bằng độ trong suốt. Viền focus trên nền xanh đổi sang trắng.",
+        "section": "colors"
+      },
+      {
+        "name": "The Number-in-Sign-Type Rule",
+        "body": "Mọi con số tiền đứng một mình (giá, ngân sách, chênh lệch) dùng Barlow Semi Condensed 600–700, chữ số đều bề rộng, căn phải trong cột của nó.",
+        "section": "typography"
+      },
+      {
+        "name": "The Vietnamese Money Rule",
+        "body": "Tiền viết theo `lib/format.ts`, không tự định dạng:\n- Dưới 1 tỷ: làm tròn đến triệu, phân cách nghìn bằng dấu chấm, hậu tố \" triệu\" (bản rút gọn \" tr\"): \"458 triệu\", \"898 triệu\". Từ 1 tỷ trở lên thì đổi đơn vị.\n- Từ 1 tỷ: chia cho tỷ, dấu phẩy thập phân kiểu Việt, tối đa 3 chữ số lẻ, không thêm số 0 thừa: \"1,079 tỷ\", \"1,2 tỷ\", \"1,35 tỷ\".\n- Khoảng giá dùng gạch nối có khoảng trắng và chỉ ghi đơn vị một lần khi hai đầu cùng đơn vị: \"458 – 545 triệu\", \"1,055 – 1,407 tỷ\", \"898 triệu – 1,079 tỷ\".\n- Chênh lệch tính theo triệu, có dấu: \"+12\", dùng dấu trừ thật \"−42\" (U+2212), không dùng gạch ngang.\n- Thiếu giá thì hiện \"—\".\n- Ngày giờ theo `vi-VN`, múi giờ Asia/Ho_Chi_Minh, dạng \"23:03 07/12/2026\".",
+        "section": "typography"
+      },
+      {
+        "name": "The Reflective Edge Rule",
+        "body": "Chỉ bề mặt đóng vai biển báo (dải đầu trang, khối chọn nơi đăng ký) mang `sign-edge`. Thẻ dữ liệu trắng chỉ có viền `line`, không bóng.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** đặt mọi giá kèm \"Giá tham khảo\", \"Cập nhật …\" (giờ Việt Nam) và tên miền nguồn có liên kết.",
+      "**Do** định dạng tiền chỉ qua `vnd()`, `vndRange()`, `deltaTrieu()` trong `lib/format.ts`.",
+      "**Do** dùng Barlow Semi Condensed và chữ số đều bề rộng cho mọi con số, căn phải trong cột.",
+      "**Do** hiện \"Chưa tính\" / \"chưa xác minh\" / \"Chưa xác minh thời hạn\" đúng chỗ con số lẽ ra đứng khi dữ liệu chưa đủ.",
+      "**Do** giữ vùng chạm tối thiểu 44px và focus nhìn thấy được (3px `sign`, trắng trên nền xanh).",
+      "**Do** để chuyển động chỉ là đổi màu và thu nhỏ khi nhấn; `prefers-reduced-motion` tắt mọi chuyển động.",
+      "**Do** dùng `sign-edge` cho bề mặt đóng vai biển báo, và mũi tên hướng như ký hiệu của biển chỉ dẫn."
+    ],
+    "donts": [
+      "**Don't** hiển thị số lăn bánh, phí hay thời hạn ưu đãi khi chưa có nguồn chính thức; không điền số ước đoán.",
+      "**Don't** dùng `post` hay `amber` ngoài ý nghĩa ngân sách và cảnh báo xác minh.",
+      "**Don't** thêm bóng đổ, thẻ nổi hay ảnh xe lớn kiểu trang bán xe thông thường.",
+      "**Don't** dùng ảnh của báo chí.",
+      "**Don't** làm mờ chữ trắng trên nền xanh bằng độ trong suốt.",
+      "**Don't** viết số tiền kiểu \"1.079.000.000 đ\" hay \"1.079 tỷ\"; dùng \"1,079 tỷ\".",
+      "**Don't** đặt dòng chữ nhỏ in hoa phía trên tiêu đề; thuộc tính mẫu xe nằm dưới tên."
+    ]
+  }
+}

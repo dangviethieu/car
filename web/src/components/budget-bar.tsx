@@ -84,7 +84,7 @@ export function BudgetBar() {
     <div className="flex items-center gap-3 rounded-md border border-line bg-white px-3 py-2.5">
       <span className="text-[13px] text-muted-foreground">Ngân sách</span>
       <span className="font-sign text-xl font-semibold">{vnd(budget)}</span>
-      <Button variant="ghost" onClick={startEdit} className="ml-auto h-9 gap-1.5 text-sign" aria-label="Sửa ngân sách">
+      <Button variant="ghost" onClick={startEdit} className="ml-auto h-11 gap-1.5 px-3 text-sign" aria-label="Sửa ngân sách">
         <Pencil className="size-4" aria-hidden /> Sửa
       </Button>
     </div>

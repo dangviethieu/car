@@ -14,7 +14,7 @@ export function ModelSign({ model }: { model: CarModel }) {
   return (
     <section className="sign-edge bg-sign text-white" aria-labelledby="model-title">
       <div className="mx-auto max-w-5xl px-4 pt-3 pb-5">
-        <nav aria-label="Vị trí" className="text-[13px] text-white/80">
+        <nav aria-label="Vị trí" className="text-[13px] text-white">
           <Link href="/" className="hover:text-white hover:underline">Mẫu xe</Link>
           <span aria-hidden> › </span>
           <span>{model.brand}</span>
@@ -24,12 +24,12 @@ export function ModelSign({ model }: { model: CarModel }) {
         </h1>
         <p className="mt-1 font-sign text-[1.375rem] font-semibold">{vndRange(model.minPrice, model.maxPrice)}</p>
         {facts.length > 0 && (
-          <p className="mt-1 text-[15px] text-white/90">
+          <p className="mt-1 text-[15px] text-white">
             {facts.join(" · ")}
-            {!model.specsVerified && <span className="text-white/75"> (thông số chưa xác minh)</span>}
+            {!model.specsVerified && <span className="text-white"> (thông số chưa xác minh)</span>}
           </p>
         )}
-        <p className="mt-3 text-[13px] text-white/80">
+        <p className="mt-3 text-[13px] text-white">
           Giá tham khảo · Cập nhật {dateTimeVN(model.fetchedAt)} ·{" "}
           <a href={model.source} rel="nofollow noopener" target="_blank" className="underline hover:text-white">
             {sourceHost(model.source)}

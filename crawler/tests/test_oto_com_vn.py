@@ -144,3 +144,8 @@ def test_inline_break_not_glued_and_group_fallback():
 def test_unknown_price_unit_fails(vinfast_html):
     with pytest.raises(ParseError, match="đơn vị giá"):
         run_parse(vinfast_html.replace("Giá bán lẻ (VNĐ)", "Giá bán lẻ (USD)"))
+
+
+def test_dash_only_promo_cell_is_empty():
+    honda = {v.id: v for v in parse_brand("honda").variants}
+    assert honda["honda-cr-v-g"].promo_raw == []

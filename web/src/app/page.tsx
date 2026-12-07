@@ -7,11 +7,11 @@ export default function Home() {
   const models = getModels();
   const brands = [...new Set(models.map((m) => m.brand))];
   return (
-    <main className="flex-1">
+    <main id="noi-dung" className="flex-1">
       <section className="sign-edge bg-sign text-white">
         <div className="mx-auto max-w-5xl px-4 pt-4 pb-5">
           <h1 className="font-sign text-[2.25rem] leading-tight font-bold">Giá xe ô tô</h1>
-          <p className="mt-1 text-[15px] text-white/90">
+          <p className="mt-1 text-[15px] text-white">
             {models.length} mẫu xe, giá niêm yết theo từng phiên bản. Cập nhật {dateTimeVN(getGeneratedAt())}.
           </p>
         </div>

@@ -103,6 +103,7 @@ export function toLite(): import("./types").VariantLite[] {
       segment: v.segment,
       specsVerified: v.specs_verified,
       promoCount: v.promo_raw.filter((l) => l.startsWith("-")).length || v.promo_raw.length,
+      promoFirst: v.promo_raw[0]?.replace(/^[-+]\s*/, "") ?? null,
     })),
   );
 }

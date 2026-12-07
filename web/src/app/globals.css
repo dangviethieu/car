@@ -17,7 +17,7 @@
   --ground: #eef1f5;
   --line: #c9d2de;
   --line-soft: #e3e8ef;
-  --muted-ink: #4f5967;     /* chữ phụ, 7:1 trên trắng */
+  --muted-ink: #424a55;     /* chữ phụ, ≥7:1 trên nền --ground */
 
   --background: var(--ground);
   --foreground: var(--asphalt);
@@ -100,6 +100,14 @@
   :focus-visible {
     outline: 3px solid var(--sign);
     outline-offset: 2px;
+  }
+  /* Trên nền xanh, viền focus xanh không thấy: đổi sang trắng. */
+  .bg-sign :focus-visible,
+  .bg-sign-deep :focus-visible {
+    outline-color: #fff;
+  }
+  html {
+    scroll-padding-bottom: 6rem; /* phần tử được focus không nằm dưới thanh So sánh dính đáy */
   }
   a {
     text-underline-offset: 3px;

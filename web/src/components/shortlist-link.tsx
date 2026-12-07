@@ -8,7 +8,7 @@ export function ShortlistLink() {
   const { list } = useShortlist();
   const href = list.length ? `/so-sanh/?v=${list.join(",")}` : "/so-sanh/";
   return (
-    <Link href={href} className="ml-auto flex items-center gap-2 opacity-85 hover:opacity-100">
+    <Link href={href} className="ml-auto flex h-11 items-center gap-2 hover:underline">
       So sánh
       {list.length > 0 && (
         <span className="grid size-5 place-items-center rounded-full bg-white font-sign text-sm font-bold text-sign-deep">

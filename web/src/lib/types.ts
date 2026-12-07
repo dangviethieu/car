@@ -63,4 +63,5 @@ export interface VariantLite {
   segment: string | null;
   specsVerified: boolean;
   promoCount: number;
+  promoFirst: string | null;
 }

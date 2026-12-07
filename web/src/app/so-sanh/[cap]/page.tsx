@@ -38,16 +38,18 @@ export default async function PairPage({ params }: { params: Promise<Params> }) 
   const { a, b } = r;
   const fetched = [a.fetchedAt, b.fetchedAt].sort().at(-1)!;
   return (
-    <main className="flex-1">
+    <main id="noi-dung" className="flex-1">
       <section className="sign-edge bg-sign text-white">
         <div className="mx-auto max-w-5xl px-4 pt-3 pb-5">
-          <nav aria-label="Vị trí" className="text-[13px] text-white/80">
-            <Link href="/so-sanh/" className="hover:text-white hover:underline">So sánh</Link>
+          <nav aria-label="Vị trí" className="text-[13px] text-white">
+            <Link href="/" className="hover:underline">Giá xe</Link>
+            <span aria-hidden> › </span>
+            <Link href="/so-sanh/" className="hover:underline">So sánh</Link>
           </nav>
           <h1 className="mt-2 font-sign text-[2.25rem] leading-[1.05] font-bold text-balance">
-            {a.brand} {a.name} <span className="font-semibold text-white/80">hay</span> {b.brand} {b.name}
+            {a.brand} {a.name} <span className="font-semibold text-white">hay</span> {b.brand} {b.name}
           </h1>
-          <p className="mt-2 text-[13px] text-white/80">Giá tham khảo · Cập nhật {dateTimeVN(fetched)}</p>
+          <p className="mt-2 text-[13px] text-white">Giá tham khảo · Cập nhật {dateTimeVN(fetched)}</p>
         </div>
       </section>
       <div className="mx-auto max-w-5xl px-4 py-5">
