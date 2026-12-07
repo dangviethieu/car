@@ -40,6 +40,7 @@ class Variant(BaseModel):
     body: str | None = None
     seats: int | None = None
     segment: str | None = None
+    specs_verified: bool = False  # fuel/body/seats/segment đã được người xác minh (data/config/models.json)
     msrp_vnd: int | None = Field(default=None, gt=0)
     promotions: list[Promotion] = []
     # Văn bản ưu đãi gốc từ nguồn, chưa tách. Bước 3 (LLM) đọc trường này để sinh `promotions`.

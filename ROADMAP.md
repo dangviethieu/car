@@ -56,7 +56,9 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 ### Bước 4: Thiết kế + khung Next.js (đang làm)
 - [x] `PRODUCT.md` (impeccable init): người dùng chính = người đang chọn xe; chưa có tên thương hiệu; giọng tư vấn, gần gũi
 - [x] Shape vòng 1 (khám phá): crawl thông số TRƯỚC khi dựng web; KM hiển thị văn bản thô + nhãn "Chưa xác minh thời hạn" (chừa chỗ cho dữ liệu bước 3); so sánh = công cụ tự chọn 2–3 xe (noindex) + trang cặp soạn sẵn cho SEO
-- [ ] Crawler thông số bonbanh → điền fuel/body/seats/segment
+- [x] Thông số cấp mẫu (hướng A): `data/config/models.json` 52 mẫu + `crawler/specs.py` (suy nhiên liệu/số chỗ/kiểu dáng theo tên phiên bản). bonbanh chỉ có 35/52 mẫu, bố cục không đồng nhất nên không crawl tự động.
+- [ ] **Làm tay:** xác minh `models.json` (đang `verified: false` cả 52 mẫu), đổi thành `true` khi đã đối chiếu trang chính hãng
+- [ ] (Sau) Thông số chi tiết cho bảng so sánh: kích thước, động cơ, công suất, hộp số
 - [ ] Shape vòng 2: chọn hướng thiết kế (impeccable new-work), viết brief
 > Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
 
@@ -132,6 +134,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 4: thông số mẫu | `models.json` 52 mẫu: 30 mẫu có bằng chứng bonbanh, 22 mẫu nháp; tất cả chưa xác minh. Gắn vào prices.json; QA thêm kiểm tra thông số. 57 test pass. |
 | 2026-12-07 | Bước 4 (bắt đầu) | Cài 2 skill UI, viết PRODUCT.md, shape vòng 1. Lưu ý: bước 3 (LLM khuyến mãi) chưa làm, đi trước sang giai đoạn 2 theo yêu cầu. |
 | 2026-12-07 | Bước 2 + 2.5 (Toyota, Hyundai, Honda) | Parser viết lại: trải rowspan thành lưới, tự nhận đơn vị giá (VNĐ / triệu, dấu `.` hoặc `,`). 164 phiên bản / 52 mẫu, 0 tên chưa khớp. QA ĐẠT, 2 cảnh báo cùng giá (đúng theo nguồn). Còn mở: màu sơn đang tách thành phiên bản riêng; 'Land Cruiser Cửa sổ trời đơn' có thể là Prado. 42 test pass. |
 | 2026-12-07 | Bước 2.5 (VinFast) | `crawler/qa.py`: id trùng/gần giống, giá ngoài 100tr–20 tỷ, trường thiếu, dữ liệu cũ >2 ngày, so snapshot trước (`--compare`), mẫu đối chiếu tay (`--sample`). VinFast: 0 lỗi, 0 cảnh báo. 34 test pass. |

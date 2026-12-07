@@ -10,7 +10,14 @@ TS = datetime(2026, 12, 7, 6, 0, tzinfo=ZoneInfo("Asia/Ho_Chi_Minh"))
 
 def v(id_: str, model_id: str, price: int | None, **kw) -> Variant:
     return Variant(id=id_, brand="VinFast", model="VF 8", model_id=model_id, variant="x",
-                   msrp_vnd=price, promo_raw=["- Giảm 9%"], sources=["https://x"], fetched_at=kw.get("ts", TS))
+                   msrp_vnd=price, promo_raw=["- Giảm 9%"], sources=["https://x"], fetched_at=kw.get("ts", TS),
+                   fuel="ev", body="suv", seats=5, segment="D")
+
+
+def test_model_without_specs_warns():
+    bare = v("vinfast-vf8-eco", "vinfast-vf8", 898_000_000).model_copy(
+        update={"fuel": None, "body": None, "seats": None, "segment": None})
+    assert any("chưa có thông số" in w for w in run([bare]).warnings)
 
 
 def run(variants, previous=None):

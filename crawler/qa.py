@@ -104,6 +104,12 @@ def check(prices: PricesFile, *, normalizer: normalize.Normalizer, previous: Pri
         n = sum(getattr(v, f) is None for v in variants)
         if n:
             r.info.append(f"trường {f!r} trống ở {n}/{len(variants)} phiên bản")
+    if unverified := sorted({v.model_id for v in variants if not v.specs_verified}):
+        r.info.append(f"thông số chưa xác minh ở {len(unverified)}/{len(by_model)} mẫu "
+                      "(data/config/models.json, verified=false)")
+    if no_spec := sorted({v.model_id for v in variants
+                          if all(getattr(v, f) is None for f in OPTIONAL_SPEC_FIELDS)}):
+        r.warnings.append(f"{len(no_spec)} mẫu chưa có thông số nào: {', '.join(no_spec)}")
     for v in variants:
         if not v.sources:
             r.errors.append(f"{v.id}: thiếu sources")

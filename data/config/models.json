@@ -1,0 +1,498 @@
+{
+  "_doc": "Thuộc tính cấp mẫu xe. body: sedan|hatchback|suv|mpv|pickup|van. segment: A–F theo quy ước kích thước ở VN (F = cỡ lớn/hạng sang), null cho MPV/bán tải/van. fuel: gasoline|diesel|hybrid|ev|reev, null = chưa chắc. Thứ tự áp dụng cho phiên bản: giá trị mẫu → quy tắc theo tên phiên bản (HEV/Hybrid → hybrid, Diesel/Dầu → diesel, Xăng → gasoline, 'N chỗ' → seats, Sedan/Hatchback → body) → variant_overrides (regex trên tên phiên bản). verified=false: chưa được người xác minh, giao diện phải ghi 'chưa xác minh'.",
+  "models": {
+    "vinfast-vf2": {
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: chỉ chắc nhiên liệu (VinFast toàn xe điện); kiểu dáng/số chỗ/phân khúc chưa có nguồn"
+    },
+    "vinfast-vf3": {
+      "body": "suv",
+      "seats": 4,
+      "segment": "A",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-vinfast-vf3",
+      "evidence": "bonbanh: 'thuộc phân khúc xe SUV cỡ nhỏ (Mini car hay Mini SUV)'; số chỗ: nháp"
+    },
+    "vinfast-vf5": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-vinfast-vf5",
+      "evidence": "bonbanh: Số chỗ ngồi = 5; kiểu dáng/phân khúc: nháp"
+    },
+    "vinfast-vf6": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-vinfast-vf6",
+      "evidence": "bonbanh: 'giá của VF 6 ở khoảng giữa trong phân khúc B'; số chỗ: nháp"
+    },
+    "vinfast-vf7": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-vinfast-vf7",
+      "evidence": "bonbanh: 'SUV điện'; số chỗ/phân khúc: nháp"
+    },
+    "vinfast-vf8": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-vf9": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "E",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-vfe34": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-vf-mpv7": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: số chỗ lấy theo tên mẫu 'MPV 7'"
+    },
+    "vinfast-vf-wild": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-minio-green": {
+      "body": null,
+      "seats": null,
+      "segment": "A",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiểu dáng/số chỗ chưa có nguồn"
+    },
+    "vinfast-herio-green": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-nerio-green": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-limo-green": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "vinfast-ec-van": {
+      "body": "van",
+      "seats": 2,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-vinfast-ec-van",
+      "evidence": "bonbanh: nhắc 'van' nhiều lần, '02' chỗ"
+    },
+    "toyota-vios": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-vios",
+      "evidence": "bonbanh: Loại nhiên liệu = Xăng; trang Honda City nêu Vios trong 'phân khúc Sedan hạng B'; số chỗ: nháp"
+    },
+    "toyota-camry": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-camry",
+      "evidence": "bonbanh: Dòng xe = Sedan, Số chỗ ngồi = 5, Nhiên liệu = Hybrid, 'phân khúc xe sedan 5 chỗ hạng D'"
+    },
+    "toyota-corolla-cross": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "toyota-yaris-cross": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-yaris-cross",
+      "evidence": "bonbanh: Dòng xe = SUV, 5 chỗ, Nhiên liệu = Xăng / Xăng + Điện, 'phân khúc SUV hạng B'"
+    },
+    "toyota-veloz-cross": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-veloz",
+      "evidence": "bonbanh: so với Xpander, XL7 (MPV); số chỗ: nháp"
+    },
+    "toyota-innova-cross": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: có bản 7 và 8 chỗ, cần xác minh theo phiên bản"
+    },
+    "toyota-fortuner": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": null,
+      "verified": false,
+      "variant_overrides": [
+        {
+          "match": "2[.,]4|2[.,]8",
+          "fuel": "diesel"
+        },
+        {
+          "match": "2[.,]7",
+          "fuel": "gasoline"
+        }
+      ],
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-fortuner",
+      "evidence": "bonbanh: Dòng xe = SUV, Số chỗ ngồi = 7 chỗ. Nhiên liệu bonbanh ghi 'Xăng' nhưng có bản máy dầu: để override theo dung tích (nháp)"
+    },
+    "toyota-raize": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-raize",
+      "evidence": "bonbanh: so với Kia Sonet, Hyundai Venue; kiểu dáng/số chỗ/phân khúc: nháp"
+    },
+    "toyota-corolla-altis": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: trang Elantra (bonbanh) xếp Corolla Altis vào 'Sedan hạng C'"
+    },
+    "toyota-innova": {
+      "body": "mpv",
+      "seats": 8,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-innova",
+      "evidence": "bonbanh: 'chiếc MPV 7-8 chỗ', Số chỗ ngồi = 8 (bảng ghi Dòng xe = SUV, mâu thuẫn)"
+    },
+    "toyota-land-cruiser": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "F",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "toyota-land-cruiser-prado": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "E",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-prado",
+      "evidence": "bonbanh: Số chỗ ngồi = 07, Kiểu xe = SUV, Loại nhiên liệu = Xăng"
+    },
+    "toyota-hilux": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-hilux",
+      "evidence": "bonbanh: Dòng xe = Truck (bán tải), Số chỗ ngồi = 05, Nhiên liệu = Dầu"
+    },
+    "toyota-hiace": {
+      "body": "van",
+      "seats": null,
+      "segment": null,
+      "fuel": null,
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: số chỗ và nhiên liệu chưa có nguồn"
+    },
+    "toyota-granvia": {
+      "body": "mpv",
+      "seats": null,
+      "segment": null,
+      "fuel": null,
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: số chỗ và nhiên liệu chưa có nguồn"
+    },
+    "toyota-alphard": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "F",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-alphard",
+      "evidence": "bonbanh: Kiểu xe = MPV, 7 chỗ, Nhiên liệu = Hybrid (bản HEV); bản 'Xăng' theo tên phiên bản"
+    },
+    "toyota-avanza-premio": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-avanza",
+      "evidence": "bonbanh: Dòng xe = Đa dụng, Số chỗ ngồi = 7 chỗ, Nhiên liệu = Xăng"
+    },
+    "toyota-rush": {
+      "body": "suv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "toyota-wigo": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-toyota-wigo",
+      "evidence": "bonbanh: Dòng xe = Hatchback, 5 chỗ, Xăng, 'phân khúc xe cỡ nhỏ đô thị (city car)'"
+    },
+    "hyundai-accent": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-accent",
+      "evidence": "bonbanh: 'sedan cỡ B', nhiên liệu xăng; số chỗ: nháp"
+    },
+    "hyundai-creta": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-creta",
+      "evidence": "bonbanh: 'crossover', so với Kia Seltos, Yaris Cross; số chỗ/phân khúc: nháp"
+    },
+    "hyundai-tucson": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-tucson",
+      "evidence": "bonbanh: Kiểu dáng = 'SUV-C (Crossover)', Số chỗ ngồi = 5; diesel/hybrid theo tên phiên bản"
+    },
+    "hyundai-santa-fe": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-santafe",
+      "evidence": "bonbanh: Dòng xe = SUV, 7 chỗ, 'phân khúc SUV 7 chỗ'; bản 6 chỗ theo tên phiên bản"
+    },
+    "hyundai-stargazer": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-stargazer",
+      "evidence": "bonbanh: 'mẫu xe gia đình cỡ nhỏ'; số chỗ: nháp"
+    },
+    "hyundai-grand-i10": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-i10",
+      "evidence": "bonbanh: Dòng xe = Hatchback / Sedan, Số chỗ ngồi = 05, Xăng; bản Sedan theo tên phiên bản"
+    },
+    "hyundai-venue": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "hyundai-palisade": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "E",
+      "fuel": null,
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-palisade",
+      "evidence": "bonbanh: SUV, nhắc 7 và 8 chỗ, nhiều lần 'hybrid': nhiên liệu chưa chắc; bản 6/7 chỗ theo tên phiên bản"
+    },
+    "hyundai-custin": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-custin",
+      "evidence": "bonbanh: 'chiếc MPV', nhắc 7 và 8 chỗ, xăng; số chỗ: nháp"
+    },
+    "hyundai-ioniq-5": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "hyundai-starex": {
+      "body": "van",
+      "seats": 9,
+      "segment": null,
+      "fuel": null,
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: số chỗ và nhiên liệu theo tên phiên bản ('9 chỗ', 'Máy xăng'/'Máy dầu')"
+    },
+    "hyundai-elantra": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-hyundai-elantra",
+      "evidence": "bonbanh: 'phân khúc Sedan hạng C', xăng; số chỗ: nháp"
+    },
+    "hyundai-i30": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "honda-city": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-honda-city",
+      "evidence": "bonbanh: Kiểu dáng xe = Sedan, Số chỗ ngồi = 5, Xăng, 'Sedan hạng B'"
+    },
+    "honda-civic": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-honda-civic",
+      "evidence": "bonbanh: Dòng xe = 'Sedan hạng C', Số chỗ ngồi = 05; e:HEV theo tên phiên bản"
+    },
+    "honda-accord": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-honda-accord",
+      "evidence": "bonbanh: Dòng xe = Sedan, Số chỗ ngồi = 5, Nhiên liệu = Xăng; phân khúc: nháp"
+    },
+    "honda-cr-v": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "variant_overrides": [
+        {
+          "match": "e:?hev",
+          "seats": 5
+        }
+      ],
+      "source_url": "https://bonbanh.com/gia-xe-oto-honda-crv",
+      "evidence": "bonbanh: Số chỗ ngồi = 7, 7, 7, 5 (bản e:HEV 5 chỗ: override nháp)"
+    },
+    "honda-hr-v": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": "https://bonbanh.com/gia-xe-oto-honda-hrv",
+      "evidence": "bonbanh: Số chỗ ngồi = 5, so với Yaris Cross, Seltos, Creta"
+    },
+    "honda-br-v": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    }
+  }
+}

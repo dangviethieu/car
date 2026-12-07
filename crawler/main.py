@@ -22,7 +22,7 @@ from zoneinfo import ZoneInfo
 if __package__ in (None, ""):  # chạy dạng script: python crawler/main.py
     sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from crawler import normalize
+from crawler import normalize, specs
 from crawler.fetcher import Fetcher, FetchError
 from crawler.schema import PricesFile, Variant
 from crawler.sources.prices import oto_com_vn
@@ -73,7 +73,8 @@ def crawl_prices(brands: list[str], data_dir: Path, fetcher: Fetcher) -> list[st
             log.error("%s: LỖI, giữ dữ liệu cũ (%d bản ghi): %s", brand_id, len(by_brand.get(brand_id, [])), e)
             failed.append(brand_id)
             continue
-        by_brand[brand_id] = result.variants
+        model_specs = specs.load()
+        by_brand[brand_id] = [specs.apply(v, model_specs) for v in result.variants]
         log.info("%s: %d phiên bản, %d tên chưa khớp aliases", brand_id, len(result.variants), len(result.unmatched))
 
     now = datetime.now(VN_TZ)
