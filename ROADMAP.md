@@ -1,0 +1,130 @@
+# ROADMAP.md: Thứ tự triển khai
+
+> Đọc kèm CLAUDE.md. Mỗi bước có: việc cần làm, prompt gợi ý cho Claude Code, tiêu chí hoàn thành.
+> Đánh dấu [x] khi xong. Không nhảy bước khi bước trước chưa đạt tiêu chí.
+
+---
+
+## Giai đoạn 0: Chuẩn bị (làm tay, trước khi code)
+- [ ] Đọc robots.txt + điều khoản: oto.com.vn, bonbanh.com, xe.chotot.com
+  - [x] robots.txt (07/12/2026): cả 3 cho phép trang cần dùng. Chợ tốt cấm query lọc (`carbrand=`, `condition_ad=`, `price=`…) → chỉ dùng URL dạng path. Điều khoản sử dụng: chưa đọc.
+- [ ] Tạo repo GitHub, thêm CLAUDE.md + ROADMAP.md
+- [ ] Chọn nhà cung cấp LLM, tạo API key, đặt ngưỡng chi phí/tháng
+- [ ] Cài skill UI trong repo:
+  ```bash
+  npx skills add https://github.com/pbakaus/impeccable --skill impeccable
+  npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend
+  ```
+- [ ] (Không bắt buộc ngay) Mua tên miền
+
+**Xong khi:** repo có 2 file hướng dẫn, đã có API key, đã biết nguồn nào được phép crawl.
+
+---
+
+## Giai đoạn 1: Nền dữ liệu
+
+### Bước 1: Chuẩn hóa tên xe ✅
+> Prompt: *"Đọc CLAUDE.md. Làm mục 16 bước 1: `crawler/normalize.py` + `data/config/aliases.json`. Hàm chuẩn hóa hãng/mẫu/phiên bản về id dạng `hang-mau-phienban`, có unit test."*
+
+**Xong khi:** "VF8", "VF 8", "Vinfast VF 8" → cùng một id; test chạy qua.
+
+### Bước 2: Crawler giá oto.com.vn ✅ (VinFast)
+> Prompt: *"Làm mục 16 bước 2: `crawler/sources/prices/oto_com_vn.py` cho VinFast, xuất `data/prices.json` theo schema mục 5. Có `fetch()`, `parse()`, test với HTML mẫu trong `tests/fixtures/`, rate limit, fail rõ ràng khi trang đổi cấu trúc."*
+
+**Xong khi:** chạy `python crawler/main.py` ra `prices.json` đúng schema.
+
+### Bước 2.5: Kiểm tra chất lượng ⚠️ BẮT BUỘC
+> Prompt: *"Viết `crawler/qa.py` kiểm tra `prices.json`: đếm phiên bản theo hãng, tìm id trùng/gần giống, giá bất thường (< 100 triệu hoặc > 20 tỷ), trường thiếu. In báo cáo."*
+
+- [ ] Kiểm tra ngẫu nhiên 5 phiên bản khớp với trang nguồn
+- [ ] Không có id trùng
+- [ ] Sửa file HTML mẫu → crawler báo lỗi, KHÔNG ghi đè dữ liệu cũ
+
+Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bước 2.5).
+
+### Bước 3: Tách khuyến mãi bằng LLM
+> Prompt: *"Làm mục 16 bước 3: `crawler/extract/promotions.py` dùng LLM tách khuyến mãi theo schema mục 5, validate Pydantic, lọc ưu đãi hết hạn, cache theo hash `raw_text`."*
+
+**Xong khi:** mỗi phiên bản có `promotions[]` hợp lệ; chạy lần 2 không gọi LLM cho văn bản cũ; ưu đãi hết hạn bị loại.
+
+---
+
+## Giai đoạn 2: Web chạy được
+
+### Bước 4: Thiết kế + khung Next.js
+> Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
+
+> Prompt 2 (sau khi duyệt plan): *"Dựng Next.js static export theo plan: trang hãng, trang mẫu xe, trang so sánh 2–3 xe, bộ lọc. URL theo mục 10.1."*
+
+> Prompt 3: *"Chạy `/impeccable document` để tạo DESIGN.md."*
+
+**Xong khi:** `npm run build` ra trang tĩnh; xem tốt trên mobile.
+
+### Bước 5: Tính lăn bánh + trả góp
+- [ ] **Làm tay:** thu thập văn bản chính thức về phí → điền `data/config/fees.json`
+> Prompt: *"Làm mục 6: hàm tính lăn bánh đọc `fees.json` (có ngày hiệu lực, cờ ưu đãi xe điện). Thêm công cụ trả góp. Có unit test với số liệu mẫu."*
+
+**Xong khi:** kết quả tính khớp tính tay cho 3 xe ở 3 tỉnh khác nhau.
+
+### Bước 6: Tự động hóa + deploy
+> Prompt: *"Làm `crawl.yml` và `deploy.yml` theo mục 12, deploy GitHub Pages."*
+
+- [ ] Chạy tay workflow lần đầu → **kiểm tra có bị chặn IP không**
+- [ ] Chạy `/impeccable polish` trước khi công khai
+
+**Xong khi:** web online, tự cập nhật giá 2 lần/ngày.
+
+---
+
+## 🛑 MỐC ĐÁNH GIÁ (1–2 tuần)
+- [ ] Crawler chạy ổn định, không lỗi liên tục?
+- [ ] Dữ liệu đúng khi đối chiếu ngẫu nhiên?
+- [ ] Chi phí LLM trong ngưỡng?
+- [ ] Bị chặn IP? → nếu có, cân nhắc chuyển crawler sang VPS ở Việt Nam sớm
+- [ ] Gắn Google Search Console (nếu đã có tên miền)
+
+Chỉ đi tiếp khi các mục trên ổn.
+
+---
+
+## Giai đoạn 3: Dữ liệu khác biệt
+
+### Bước 7: Giá rao thực tế → chỉ số "giá này tốt không"
+> Prompt: *"Làm crawler tin rao bonbanh + chợ tốt (mục 4.2), chỉ xe mới đời hiện hành, lọc ngoại lai, xuất `listings.json` (min/trung vị/deal_gap_pct). Hiển thị trên trang mẫu xe kèm biểu đồ."*
+
+### Bước 8: Tin tức
+> Prompt: *"Làm pipeline tin tức mục 9: RSS VnExpress + Autopro, loại trùng, LLM gắn thẻ + tóm tắt tự viết, `news.json`, trang `/tin-tuc` và khối tin trên trang mẫu xe. Thêm `news.yml`."*
+
+**Lưu ý:** chỉ tiêu đề + tóm tắt tự viết + link. Không chép toàn văn, không dùng ảnh của báo.
+
+---
+
+## Giai đoạn 4: Giữ chân người dùng
+
+### Bước 9: PWA + Web Push + thông báo
+- [ ] **Làm tay:** chọn OneSignal hay Supabase để lưu subscription
+> Prompt: *"Làm mục 8: manifest, service worker, nút 'Theo dõi giá xe này', trang hướng dẫn thêm vào màn hình chính cho iOS, `notify.py` sinh sự kiện và gửi push theo topic `model_id`."*
+
+- [ ] Test thật trên iPhone (đã thêm vào màn hình chính) + Android
+- [ ] Thêm kênh Telegram (tùy chọn)
+
+### Bước 10: Doanh số, triệu hồi, SEO nâng cao
+> Prompt: *"Làm `sales.json`, `recalls.json` (mục 4.3), trang `/doanh-so/{yyyy-mm}`, `/trieu-hoi`, nhãn triệu hồi trên trang mẫu xe. Thêm structured data, sitemap, OG image theo mục 10.3."*
+
+- [ ] Kiểm tra mục 10.2: KHÔNG sinh trang hàng loạt theo tỉnh/cặp xe
+
+---
+
+## Giai đoạn 5: Mở rộng (khi có traffic)
+- [ ] Chuyển hosting sang Cloudflare Pages + gắn quảng cáo
+- [ ] Chi phí sở hữu 5 năm, quiz chọn xe, lịch xe sắp ra mắt
+- [ ] VPS + PostgreSQL: tài khoản người dùng, cổng đại lý tự đăng khuyến mãi
+- [ ] Zalo OA, bản tin email tuần
+
+---
+
+## Ghi chú tiến độ
+| Ngày | Bước | Ghi chú / vấn đề gặp phải |
+|---|---|---|
+| 2026-12-07 | Bước 2 (VinFast) | `oto_com_vn.py`, `fetcher.py`, `schema.py`, `main.py`: 24 phiên bản VinFast, 27 test pass. Ưu đãi lưu thô ở `promo_raw` (có đợt đã hết hạn) → bước 3 tách + lọc. fuel/body/seats/segment để null, chờ nguồn thông số. |
+| 2026-12-07 | Khởi tạo + Bước 1 | git init, khung thư mục, `normalize.py` + `aliases.json` (VinFast/Toyota/Hyundai/Honda), 17 test pass. Node chưa cài. |

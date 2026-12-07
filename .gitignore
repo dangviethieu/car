@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+crawler/.cache/
+
+# Node / Next.js
+node_modules/
+web/.next/
+web/out/
+
+# Secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# OS
+.DS_Store

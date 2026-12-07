@@ -1,0 +1,208 @@
+{
+  "_doc": "Ánh xạ tên xe giữa các nguồn -> id. brands/models: key là id chuẩn. aliases so khớp không phân biệt hoa thường, dấu, khoảng trắng, gạch nối. variants: {slug: [alias...]} tùy chọn; phiên bản không khai báo sẽ được slugify.",
+  "brands": {
+    "vinfast": {
+      "name": "VinFast",
+      "aliases": [
+        "Vin Fast"
+      ]
+    },
+    "toyota": {
+      "name": "Toyota",
+      "aliases": []
+    },
+    "hyundai": {
+      "name": "Hyundai",
+      "aliases": [
+        "Hyundai Thành Công",
+        "TC Motor"
+      ]
+    },
+    "honda": {
+      "name": "Honda",
+      "aliases": []
+    }
+  },
+  "models": {
+    "vinfast-vf3": {
+      "brand": "vinfast",
+      "name": "VF 3",
+      "aliases": []
+    },
+    "vinfast-vf5": {
+      "brand": "vinfast",
+      "name": "VF 5",
+      "aliases": []
+    },
+    "vinfast-vf6": {
+      "brand": "vinfast",
+      "name": "VF 6",
+      "aliases": []
+    },
+    "vinfast-vf7": {
+      "brand": "vinfast",
+      "name": "VF 7",
+      "aliases": []
+    },
+    "vinfast-vf8": {
+      "brand": "vinfast",
+      "name": "VF 8",
+      "aliases": []
+    },
+    "vinfast-vf9": {
+      "brand": "vinfast",
+      "name": "VF 9",
+      "aliases": []
+    },
+    "vinfast-vfe34": {
+      "brand": "vinfast",
+      "name": "VF e34",
+      "aliases": []
+    },
+    "vinfast-vf2": {
+      "brand": "vinfast",
+      "name": "VF 2",
+      "aliases": []
+    },
+    "vinfast-vf-mpv7": {
+      "brand": "vinfast",
+      "name": "VF MPV 7",
+      "aliases": [
+        "MPV 7"
+      ]
+    },
+    "vinfast-vf-wild": {
+      "brand": "vinfast",
+      "name": "VF Wild",
+      "aliases": []
+    },
+    "vinfast-minio-green": {
+      "brand": "vinfast",
+      "name": "Minio Green",
+      "aliases": []
+    },
+    "vinfast-herio-green": {
+      "brand": "vinfast",
+      "name": "Herio Green",
+      "aliases": []
+    },
+    "vinfast-nerio-green": {
+      "brand": "vinfast",
+      "name": "Nerio Green",
+      "aliases": []
+    },
+    "vinfast-limo-green": {
+      "brand": "vinfast",
+      "name": "Limo Green",
+      "aliases": []
+    },
+    "vinfast-ec-van": {
+      "brand": "vinfast",
+      "name": "EC Van",
+      "aliases": []
+    },
+    "toyota-vios": {
+      "brand": "toyota",
+      "name": "Vios",
+      "aliases": []
+    },
+    "toyota-camry": {
+      "brand": "toyota",
+      "name": "Camry",
+      "aliases": []
+    },
+    "toyota-corolla-cross": {
+      "brand": "toyota",
+      "name": "Corolla Cross",
+      "aliases": []
+    },
+    "toyota-yaris-cross": {
+      "brand": "toyota",
+      "name": "Yaris Cross",
+      "aliases": []
+    },
+    "toyota-veloz-cross": {
+      "brand": "toyota",
+      "name": "Veloz Cross",
+      "aliases": [
+        "Veloz"
+      ]
+    },
+    "toyota-innova-cross": {
+      "brand": "toyota",
+      "name": "Innova Cross",
+      "aliases": []
+    },
+    "toyota-fortuner": {
+      "brand": "toyota",
+      "name": "Fortuner",
+      "aliases": []
+    },
+    "toyota-raize": {
+      "brand": "toyota",
+      "name": "Raize",
+      "aliases": []
+    },
+    "hyundai-accent": {
+      "brand": "hyundai",
+      "name": "Accent",
+      "aliases": []
+    },
+    "hyundai-creta": {
+      "brand": "hyundai",
+      "name": "Creta",
+      "aliases": []
+    },
+    "hyundai-tucson": {
+      "brand": "hyundai",
+      "name": "Tucson",
+      "aliases": []
+    },
+    "hyundai-santa-fe": {
+      "brand": "hyundai",
+      "name": "Santa Fe",
+      "aliases": [
+        "SantaFe"
+      ]
+    },
+    "hyundai-stargazer": {
+      "brand": "hyundai",
+      "name": "Stargazer",
+      "aliases": [
+        "Stargazer X"
+      ]
+    },
+    "hyundai-grand-i10": {
+      "brand": "hyundai",
+      "name": "Grand i10",
+      "aliases": [
+        "i10"
+      ]
+    },
+    "honda-city": {
+      "brand": "honda",
+      "name": "City",
+      "aliases": []
+    },
+    "honda-civic": {
+      "brand": "honda",
+      "name": "Civic",
+      "aliases": []
+    },
+    "honda-cr-v": {
+      "brand": "honda",
+      "name": "CR-V",
+      "aliases": []
+    },
+    "honda-hr-v": {
+      "brand": "honda",
+      "name": "HR-V",
+      "aliases": []
+    },
+    "honda-br-v": {
+      "brand": "honda",
+      "name": "BR-V",
+      "aliases": []
+    }
+  }
+}

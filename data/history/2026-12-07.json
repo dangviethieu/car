@@ -1,0 +1,652 @@
+{
+  "generated_at": "2026-12-07T22:24:48.998611+07:00",
+  "variants": [
+    {
+      "id": "vinfast-ec-van-nang-cao",
+      "brand": "VinFast",
+      "model": "EC Van",
+      "model_id": "vinfast-ec-van",
+      "variant": "Nâng cao",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 286000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 5% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-ec-van-nang-cao-cua-truot",
+      "brand": "VinFast",
+      "model": "EC Van",
+      "model_id": "vinfast-ec-van",
+      "variant": "Nâng cao + cửa trượt",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 306000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 5% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-ec-van-tieu-chuan",
+      "brand": "VinFast",
+      "model": "EC Van",
+      "model_id": "vinfast-ec-van",
+      "variant": "Tiêu chuẩn",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 268000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 5% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-herio-green-base",
+      "brand": "VinFast",
+      "model": "Herio Green",
+      "model_id": "vinfast-herio-green",
+      "variant": "Herio Green",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 450000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-limo-green-base",
+      "brand": "VinFast",
+      "model": "Limo Green",
+      "model_id": "vinfast-limo-green",
+      "variant": "Limo Green",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 699000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-minio-green-base",
+      "brand": "VinFast",
+      "model": "Minio Green",
+      "model_id": "vinfast-minio-green",
+      "variant": "Minio Green",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 269000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 3% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-nerio-green-base",
+      "brand": "VinFast",
+      "model": "Nerio Green",
+      "model_id": "vinfast-nerio-green",
+      "variant": "Nerio Green",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 628000000,
+      "promotions": [],
+      "promo_raw": [
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf-mpv7-base",
+      "brand": "VinFast",
+      "model": "VF MPV 7",
+      "model_id": "vinfast-vf-mpv7",
+      "variant": "VF MPV 7",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 750000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf-wild-mau-bac",
+      "brand": "VinFast",
+      "model": "VF Wild",
+      "model_id": "vinfast-vf-wild",
+      "variant": "màu bạc",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 872000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Ưu đãi 61 triệu đồng/xe, từ 25/09 đến 30/09/2026",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf-wild-mau-den-do-trang",
+      "brand": "VinFast",
+      "model": "VF Wild",
+      "model_id": "vinfast-vf-wild",
+      "variant": "màu đen, đỏ, trắng",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 860000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Ưu đãi 61 triệu đồng/xe, từ 25/09 đến 30/09/2026",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf2-base",
+      "brand": "VinFast",
+      "model": "VF 2",
+      "model_id": "vinfast-vf2",
+      "variant": "VinFast VF 2",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 188000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 3% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf3-eco",
+      "brand": "VinFast",
+      "model": "VF 3",
+      "model_id": "vinfast-vf3",
+      "variant": "Eco",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 285000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 3% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf3-plus",
+      "brand": "VinFast",
+      "model": "VF 3",
+      "model_id": "vinfast-vf3",
+      "variant": "Plus",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 296000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 3% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf5-base",
+      "brand": "VinFast",
+      "model": "VF 5",
+      "model_id": "vinfast-vf5",
+      "variant": "VF 5",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 496000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf6-eco",
+      "brand": "VinFast",
+      "model": "VF 6",
+      "model_id": "vinfast-vf6",
+      "variant": "Eco",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 646000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf6-plus",
+      "brand": "VinFast",
+      "model": "VF 6",
+      "model_id": "vinfast-vf6",
+      "variant": "Plus",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 699000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf7-eco",
+      "brand": "VinFast",
+      "model": "VF 7",
+      "model_id": "vinfast-vf7",
+      "variant": "Eco",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 740000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 7% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf7-plus",
+      "brand": "VinFast",
+      "model": "VF 7",
+      "model_id": "vinfast-vf7",
+      "variant": "Plus",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 830000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 7% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf7-plus-tran-kinh",
+      "brand": "VinFast",
+      "model": "VF 7",
+      "model_id": "vinfast-vf7",
+      "variant": "Plus Trần kính",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 850000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 7% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf8-eco",
+      "brand": "VinFast",
+      "model": "VF 8",
+      "model_id": "vinfast-vf8",
+      "variant": "Eco",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 898000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe đối với bản cũ",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf8-plus",
+      "brand": "VinFast",
+      "model": "VF 8",
+      "model_id": "vinfast-vf8",
+      "variant": "Plus",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 1079000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe đối với bản cũ",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf8-the-he-moi",
+      "brand": "VinFast",
+      "model": "VF 8",
+      "model_id": "vinfast-vf8",
+      "variant": "thế hệ mới",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 899000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 9% giá trị xe đối với bản cũ",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf9-eco",
+      "brand": "VinFast",
+      "model": "VF 9",
+      "model_id": "vinfast-vf9",
+      "variant": "Eco",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 1348000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 5% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    },
+    {
+      "id": "vinfast-vf9-plus",
+      "brand": "VinFast",
+      "model": "VF 9",
+      "model_id": "vinfast-vf9",
+      "variant": "Plus",
+      "fuel": null,
+      "body": null,
+      "seats": null,
+      "segment": null,
+      "msrp_vnd": 1529000000,
+      "promotions": [],
+      "promo_raw": [
+        "- Giảm 5% giá trị xe",
+        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
+        "- Miễn phí sạc pin đến hết 10/2/2029",
+        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
+        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
+        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
+        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
+        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
+      ],
+      "sources": [
+        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
+      ],
+      "fetched_at": "2026-12-07T22:24:48.985690+07:00"
+    }
+  ]
+}
