@@ -59,7 +59,8 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 - [x] Thông số cấp mẫu (hướng A): `data/config/models.json` 52 mẫu + `crawler/specs.py` (suy nhiên liệu/số chỗ/kiểu dáng theo tên phiên bản). bonbanh chỉ có 35/52 mẫu, bố cục không đồng nhất nên không crawl tự động.
 - [ ] **Làm tay:** xác minh `models.json` (đang `verified: false` cả 52 mẫu), đổi thành `true` khi đã đối chiếu trang chính hãng
 - [ ] (Sau) Thông số chi tiết cho bảng so sánh: kích thước, động cơ, công suất, hộp số
-- [ ] Shape vòng 2: chọn hướng thiết kế (impeccable new-work), viết brief
+- [x] Shape vòng 2: chọn hướng **Biển chỉ dẫn đường bộ** (seed:7440d69b7b13bc52, code-led, phác: `.impeccable/mocks/decision/assigned.html`)
+- [ ] Duyệt brief thiết kế → dựng Next.js (Prompt 2)
 > Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
 
 > Prompt 2 (sau khi duyệt plan): *"Dựng Next.js static export theo plan: trang hãng, trang mẫu xe, trang so sánh 2–3 xe, bộ lọc. URL theo mục 10.1."*
