@@ -36,9 +36,9 @@
 ### Bước 2.5: Kiểm tra chất lượng ⚠️ BẮT BUỘC
 > Prompt: *"Viết `crawler/qa.py` kiểm tra `prices.json`: đếm phiên bản theo hãng, tìm id trùng/gần giống, giá bất thường (< 100 triệu hoặc > 20 tỷ), trường thiếu. In báo cáo."*
 
-- [ ] Kiểm tra ngẫu nhiên 5 phiên bản khớp với trang nguồn
-- [ ] Không có id trùng
-- [ ] Sửa file HTML mẫu → crawler báo lỗi, KHÔNG ghi đè dữ liệu cũ
+- [ ] Kiểm tra ngẫu nhiên 5 phiên bản khớp với trang nguồn (VinFast: đã khớp bảng HTML thô; cần người mở trình duyệt xem lại)
+- [x] Không có id trùng (VinFast, `qa.py` ĐẠT)
+- [x] Sửa file HTML mẫu → crawler báo lỗi, KHÔNG ghi đè dữ liệu cũ (test `test_main_keeps_old_data_on_failure`)
 
 Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bước 2.5).
 
@@ -126,5 +126,6 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 2.5 (VinFast) | `crawler/qa.py`: id trùng/gần giống, giá ngoài 100tr–20 tỷ, trường thiếu, dữ liệu cũ >2 ngày, so snapshot trước (`--compare`), mẫu đối chiếu tay (`--sample`). VinFast: 0 lỗi, 0 cảnh báo. 34 test pass. |
 | 2026-12-07 | Bước 2 (VinFast) | `oto_com_vn.py`, `fetcher.py`, `schema.py`, `main.py`: 24 phiên bản VinFast, 27 test pass. Ưu đãi lưu thô ở `promo_raw` (có đợt đã hết hạn) → bước 3 tách + lọc. fuel/body/seats/segment để null, chờ nguồn thông số. |
 | 2026-12-07 | Khởi tạo + Bước 1 | git init, khung thư mục, `normalize.py` + `aliases.json` (VinFast/Toyota/Hyundai/Honda), 17 test pass. Node chưa cài. |
