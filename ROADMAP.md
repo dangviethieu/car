@@ -60,7 +60,8 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 - [ ] **Làm tay:** xác minh `models.json` (đang `verified: false` cả 52 mẫu), đổi thành `true` khi đã đối chiếu trang chính hãng
 - [ ] (Sau) Thông số chi tiết cho bảng so sánh: kích thước, động cơ, công suất, hộp số
 - [x] Shape vòng 2: chọn hướng **Biển chỉ dẫn đường bộ** (seed:7440d69b7b13bc52, code-led, phác: `.impeccable/mocks/decision/assigned.html`)
-- [ ] Duyệt brief thiết kế → dựng Next.js (Prompt 2)
+- [x] Duyệt brief thiết kế → dựng Next.js (Prompt 2): `web/` Next 16.5 static export, 61 trang (trang chủ, 52 trang mẫu xe, `/so-sanh`, 4 trang cặp). Lint sạch, `impeccable detect` 0 lỗi.
+- [ ] Finish review (impeccable) + `/impeccable document` → DESIGN.md (Prompt 3)
 > Prompt 1: *"Chạy `/impeccable shape` cho trang mẫu xe và trang so sánh, dùng dữ liệu thật trong `prices.json`. Đề xuất design plan, CHƯA code."*
 
 > Prompt 2 (sau khi duyệt plan): *"Dựng Next.js static export theo plan: trang hãng, trang mẫu xe, trang so sánh 2–3 xe, bộ lọc. URL theo mục 10.1."*
@@ -135,6 +136,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-07 | Bước 4: dựng web | Next.js 16.5 (static export, tắt cacheComponents), Tailwind 4, shadcn (base-nova). Hướng 'biển chỉ dẫn': cột cây số chênh ngân sách, bộ chọn tỉnh dạng biển (lăn bánh 'Chưa tính' tới khi có fees.json), so sánh 2 xe đối xứng / 3 xe cột nhãn cố định, trục giá chung có vạch ngân sách. Ngân sách + xe khoanh lưu localStorage; `?ngan-sach=600` trên URL. |
 | 2026-12-07 | Bước 4: thông số mẫu | `models.json` 52 mẫu: 30 mẫu có bằng chứng bonbanh, 22 mẫu nháp; tất cả chưa xác minh. Gắn vào prices.json; QA thêm kiểm tra thông số. 57 test pass. |
 | 2026-12-07 | Bước 4 (bắt đầu) | Cài 2 skill UI, viết PRODUCT.md, shape vòng 1. Lưu ý: bước 3 (LLM khuyến mãi) chưa làm, đi trước sang giai đoạn 2 theo yêu cầu. |
 | 2026-12-07 | Bước 2 + 2.5 (Toyota, Hyundai, Honda) | Parser viết lại: trải rowspan thành lưới, tự nhận đơn vị giá (VNĐ / triệu, dấu `.` hoặc `,`). 164 phiên bản / 52 mẫu, 0 tên chưa khớp. QA ĐẠT, 2 cảnh báo cùng giá (đúng theo nguồn). Còn mở: màu sơn đang tách thành phiên bản riêng; 'Land Cruiser Cửa sổ trời đơn' có thể là Prado. 42 test pass. |

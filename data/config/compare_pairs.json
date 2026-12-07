@@ -1,0 +1,9 @@
+{
+  "_doc": "Cặp xe có trang so sánh riêng (/so-sanh/{a}-vs-{b}). Chỉ thêm cặp cùng phân khúc, có nhu cầu tìm kiếm thật, đủ dữ liệu (CLAUDE.md mục 10.2).",
+  "pairs": [
+    { "a": "toyota-vios", "b": "honda-city" },
+    { "a": "hyundai-accent", "b": "toyota-vios" },
+    { "a": "toyota-yaris-cross", "b": "hyundai-creta" },
+    { "a": "honda-cr-v", "b": "hyundai-tucson" }
+  ]
+}

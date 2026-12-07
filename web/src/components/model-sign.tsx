@@ -1,0 +1,41 @@
+import Link from "next/link";
+
+import { dateTimeVN, FUEL_LABEL, segmentLabel, sourceHost, vndRange } from "@/lib/format";
+import type { CarModel } from "@/lib/types";
+
+/** Dải biển xanh đầu trang mẫu xe: tên, khoảng giá, thuộc tính, nguồn. */
+export function ModelSign({ model }: { model: CarModel }) {
+  const facts = [
+    segmentLabel(model.body, model.segment),
+    model.seats ? `${model.seats} chỗ` : null,
+    model.fuels.map((f) => FUEL_LABEL[f]).join(" / ") || null,
+  ].filter(Boolean);
+
+  return (
+    <section className="sign-edge bg-sign text-white" aria-labelledby="model-title">
+      <div className="mx-auto max-w-5xl px-4 pt-3 pb-5">
+        <nav aria-label="Vị trí" className="text-[13px] text-white/80">
+          <Link href="/" className="hover:text-white hover:underline">Mẫu xe</Link>
+          <span aria-hidden> › </span>
+          <span>{model.brand}</span>
+        </nav>
+        <h1 id="model-title" className="mt-2 font-sign text-[2.5rem] leading-[1.02] font-bold tracking-[-0.01em] text-balance">
+          {model.brand} {model.name}
+        </h1>
+        <p className="mt-1 font-sign text-[1.375rem] font-semibold">{vndRange(model.minPrice, model.maxPrice)}</p>
+        {facts.length > 0 && (
+          <p className="mt-1 text-[15px] text-white/90">
+            {facts.join(" · ")}
+            {!model.specsVerified && <span className="text-white/75"> (thông số chưa xác minh)</span>}
+          </p>
+        )}
+        <p className="mt-3 text-[13px] text-white/80">
+          Giá tham khảo · Cập nhật {dateTimeVN(model.fetchedAt)} ·{" "}
+          <a href={model.source} rel="nofollow noopener" target="_blank" className="underline hover:text-white">
+            {sourceHost(model.source)}
+          </a>
+        </p>
+      </div>
+    </section>
+  );
+}
