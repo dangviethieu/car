@@ -1,5 +1,5 @@
 {
-  "_doc": "Ánh xạ tên xe giữa các nguồn -> id. brands/models: key là id chuẩn. aliases so khớp không phân biệt hoa thường, dấu, khoảng trắng, gạch nối. variants: {slug: [alias...]} tùy chọn; phiên bản không khai báo sẽ được slugify.",
+  "_doc": "Ánh xạ tên xe giữa các nguồn -> id. brands/models: key là id chuẩn. aliases so khớp không phân biệt hoa thường, dấu, khoảng trắng, gạch nối. variants: {slug: [alias...]} tùy chọn; phiên bản không khai báo sẽ được slugify. name_fixes: {brand: [{from, to, reason}]} sửa tên nguồn ghi sai, khớp nguyên dòng tên trước khi tách mẫu/phiên bản; ghi rõ bằng chứng trong reason.",
   "brands": {
     "vinfast": {
       "name": "VinFast",
@@ -309,5 +309,14 @@
       "name": "HR-V",
       "aliases": []
     }
+  },
+  "name_fixes": {
+    "toyota": [
+      {
+        "from": "Toyota Land Cruiser Cửa sổ trời đơn",
+        "to": "Toyota Land Cruiser Prado M",
+        "reason": "oto.com.vn thiếu chữ 'Prado'. Bảng giá chính hãng toyota.com.vn tháng 4/2026 (Bảng-giá-Apr'26.pdf, tr. 5): 3.460.000.000 VNĐ = 'Land Cruiser Prado M (các màu khác)'; Land Cruiser (LC300) là 4.580.000.000 VNĐ."
+      }
+    ]
   }
 }

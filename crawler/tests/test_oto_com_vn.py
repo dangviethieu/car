@@ -174,3 +174,17 @@ def test_unknown_price_unit_fails(vinfast_html):
 def test_dash_only_promo_cell_is_empty():
     honda = {v.id: v for v in parse_brand("honda").variants}
     assert honda["honda-cr-v-g"].promo_raw == []
+
+
+def test_name_fix_moves_prado_m_out_of_land_cruiser():
+    toyota = {v.id: v for v in parse_brand("toyota").variants}
+    assert "toyota-land-cruiser-cua-so-troi-don" not in toyota
+    prado_m = toyota["toyota-land-cruiser-prado-m"]
+    assert prado_m.model_id == "toyota-land-cruiser-prado" and prado_m.msrp_vnd == 3_460_000_000
+
+
+def test_unused_name_fix_warns(caplog):
+    html = (FIXTURES / "toyota.html").read_text(encoding="utf-8").replace("Cửa sổ trời đơn", "Prado M")
+    with caplog.at_level("WARNING"):
+        parse(html, brand_id="toyota", normalizer=normalize.default(), source_url="https://x", fetched_at=TS)
+    assert any("name_fixes không còn khớp" in r.message for r in caplog.records)

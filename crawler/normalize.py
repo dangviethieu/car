@@ -60,6 +60,8 @@ class Normalizer:
         self._brand_keys: dict[str, str] = {}
         self.models: dict[str, Model] = {}
         self._model_keys: dict[str, dict[str, str]] = {}  # brand_id -> {compact alias: model_id}
+        # brand_id -> {compact tên sai của nguồn: tên đúng}. Xem aliases.json "name_fixes".
+        self.name_fixes: dict[str, dict[str, str]] = {}
 
         for brand_id, b in config["brands"].items():
             self._check_id(brand_id)
@@ -84,6 +86,13 @@ class Normalizer:
             keys = self._model_keys[brand_id]
             for alias in [m["name"], model_id.removeprefix(brand_id + "-"), *m.get("aliases", [])]:
                 self._register(keys, compact_key(alias), model_id, f"model of {brand_id}")
+
+        for brand_id, fixes in config.get("name_fixes", {}).items():
+            if brand_id not in self.brands:
+                raise ValueError(f"name_fixes: brand {brand_id!r} không tồn tại")
+            table = self.name_fixes.setdefault(brand_id, {})
+            for f in fixes:
+                self._register(table, compact_key(f["from"]), f["to"], f"name_fix of {brand_id}")
 
     @staticmethod
     def _check_id(value: str) -> None:
@@ -128,6 +137,10 @@ class Normalizer:
             if candidate in keys:
                 return keys[candidate]
         raise UnknownNameError(f"mẫu chưa biết của {brand_id}: {raw!r}")
+
+    def fix_name(self, brand_id: str, text: str) -> str:
+        """Sửa tên nguồn ghi sai (khớp nguyên dòng, bỏ qua hoa thường/dấu/khoảng trắng)."""
+        return self.name_fixes.get(brand_id, {}).get(compact_key(text), text)
 
     def split_model_variant(self, brand_id: str, text: str) -> tuple[str, str] | None:
         """'VinFast VF 8 Eco' -> ('vinfast-vf8', 'Eco'); không khớp mẫu nào -> None.

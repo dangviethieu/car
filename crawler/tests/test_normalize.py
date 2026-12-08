@@ -105,3 +105,13 @@ def test_config_file_ids_valid(n):
     for model_id, m in n.models.items():
         assert n.model_id(m.name, brand=m.brand_id) == model_id
         assert n.model_id(f"{n.brands[m.brand_id].name} {m.name}") == model_id
+
+
+def test_name_fix_matches_whole_name_loosely():
+    n = normalize.Normalizer({
+        "brands": {"toyota": {"name": "Toyota"}},
+        "models": {"toyota-land-cruiser-prado": {"brand": "toyota", "name": "Land Cruiser Prado"}},
+        "name_fixes": {"toyota": [{"from": "Toyota Land Cruiser Cửa sổ trời đơn", "to": "Toyota Land Cruiser Prado M"}]},
+    })
+    assert n.fix_name("toyota", "toyota land cruiser  cua so troi don") == "Toyota Land Cruiser Prado M"
+    assert n.fix_name("toyota", "Toyota Land Cruiser LC300") == "Toyota Land Cruiser LC300"

@@ -219,6 +219,7 @@ def parse(
     unmatched: list[str] = []
     bad_rows: list[str] = []
     group_model: str | None = None
+    used_fixes: set[str] = set()
 
     for cells in rows:
         if not cells:
@@ -234,6 +235,10 @@ def parse(
             continue
 
         name = " ".join(c.text for c in cells[:price_idx] if c.text)
+        fixed = normalizer.fix_name(brand_id, name)
+        if fixed != name:
+            used_fixes.add(fixed)
+            name = fixed
         price = _parse_price(cells[price_idx].text, unit)
         promo = [ln for c in cells[price_idx + 1:] for ln in _cell_lines(c.node)]
 
@@ -263,6 +268,8 @@ def parse(
         raise ParseError(f"{len(bad_rows)}/{total} dòng không đọc được giá: {bad_rows[:5]}")
     for b in bad_rows:
         log.warning("%s %s: bỏ qua dòng %r", SOURCE, brand_id, b)
+    for to in set(normalizer.name_fixes.get(brand_id, {}).values()) - used_fixes:
+        log.warning("%s %s: name_fixes không còn khớp dòng nào (nguồn đã sửa?): -> %r", SOURCE, brand_id, to)
     for u in unmatched:
         log.warning("%s %s: chưa có trong aliases.json: %r", SOURCE, brand_id, u)
     return ParseResult(list(variants.values()), unmatched)
