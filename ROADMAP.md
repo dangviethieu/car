@@ -79,6 +79,8 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 ### Bước 6: Tự động hóa + deploy
 > Prompt: *"Làm `crawl.yml` và `deploy.yml` theo mục 12, deploy GitHub Pages."*
 
+- [x] Viết `crawl.yml` (test → crawl → QA → commit nếu QA đạt → gọi deploy; cảnh báo Telegram nếu có secret) + `deploy.yml` (basePath/URL lấy từ cấu hình Pages)
+- [ ] Bật Pages: Settings → Pages → Source = GitHub Actions; push; chạy tay `crawl`
 - [ ] Chạy tay workflow lần đầu → **kiểm tra có bị chặn IP không**
 - [ ] Chạy `/impeccable polish` trước khi công khai
 
@@ -133,16 +135,16 @@ Chỉ đi tiếp khi các mục trên ổn.
 
 ---
 
-## Trạng thái hiện tại (cập nhật 07/12/2026, cuối ngày)
+## Trạng thái hiện tại (cập nhật 08/12/2026)
 
-**Đang ở:** Giai đoạn 2, Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
+**Đang ở:** Bước 6 đã viết workflows, chờ bật Pages + chạy thử. Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
 
 **Việc tiếp theo, theo thứ tự đề xuất:**
 1. ~~Sửa nhỏ còn mở từ DESIGN.md~~ (xong 08/12: focus Button/Input dùng viền `sign` chung, hover nút chính `sign-deep`, xóa select/tabs/label).
 2. **Làm tay:** xác minh `data/config/models.json` (52 mẫu đang `verified: false`), đối chiếu 5 phiên bản ngẫu nhiên (`python crawler/qa.py --sample 5`), đọc điều khoản sử dụng oto.com.vn / bonbanh / chợ tốt.
 3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
 4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
-5. Bước 6: `crawl.yml` + `deploy.yml`, GitHub Pages (đặt `NEXT_PUBLIC_BASE_PATH=/car` nếu chưa có tên miền; `NEXT_PUBLIC_SITE_URL` cho og meta).
+5. Bước 6: workflows đã viết (08/12). **Làm tay:** bật GitHub Pages (Source = GitHub Actions; repo private cần gói trả phí), push, chạy tay `crawl` để xem có bị chặn IP. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`. Sau đó `/impeccable polish` trước khi công khai.
 
 **Cách chạy lại trên máy:**
 - Crawler: `.venv/bin/python crawler/main.py` rồi `.venv/bin/python crawler/qa.py`; test: `.venv/bin/pytest -q`.
@@ -152,6 +154,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-08 | Bước 6: workflows | Sửa nhỏ DESIGN.md (focus/hover, xóa ui thừa). `crawl.yml` 6h+12h: test, crawl (hãng lỗi giữ dữ liệu cũ, job đỏ), QA phải đạt mới commit, gọi `deploy.yml` qua workflow_call (push bằng GITHUB_TOKEN không kích hoạt workflow khác). `deploy.yml`: build với base_path từ configure-pages. Build thử basePath `/car`: canonical đúng, không sót link. 58 test pass. Chưa push. |
 | 2026-12-07 | Bước 4: review + DESIGN.md | taste: sửa viền focus trên nền xanh, vùng chạm 44px, tương phản ≥7:1, skip link, og meta. Finish review: 7 điểm (thứ tự mobile, bộ chọn tỉnh thành radiogroup, 'CÒN' không dấu trừ, CTA thẳng cột, tỷ bỏ số 0 thừa / cột giữ 3 số lẻ, ưu đãi trong bảng so sánh, breadcrumb) + sửa crawler bỏ ô ưu đãi chỉ có '-'. Verdict: ship. |
 | 2026-12-07 | Bước 4: dựng web | Next.js 16.5 (static export, tắt cacheComponents), Tailwind 4, shadcn (base-nova). Hướng 'biển chỉ dẫn': cột cây số chênh ngân sách, bộ chọn tỉnh dạng biển (lăn bánh 'Chưa tính' tới khi có fees.json), so sánh 2 xe đối xứng / 3 xe cột nhãn cố định, trục giá chung có vạch ngân sách. Ngân sách + xe khoanh lưu localStorage; `?ngan-sach=600` trên URL. |
 | 2026-12-07 | Bước 4: thông số mẫu | `models.json` 52 mẫu: 30 mẫu có bằng chứng bonbanh, 22 mẫu nháp; tất cả chưa xác minh. Gắn vào prices.json; QA thêm kiểm tra thông số. 57 test pass. |
