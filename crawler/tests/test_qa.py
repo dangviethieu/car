@@ -67,3 +67,24 @@ def test_compare_with_previous():
     r = run(new, previous=old)
     assert any("biến mất" in w and "vinfast-vf8-plus" in w for w in r.warnings)
     assert any("-22.0%" in w for w in r.warnings)
+
+
+def _colored(price: int, colors: list[tuple[str, int]]) -> Variant:
+    from crawler.schema import ColorOption
+    return v("vinfast-vf8-eco", "vinfast-vf8", price).model_copy(
+        update={"colors": [ColorOption(name=n, msrp_vnd=p) for n, p in colors]})
+
+
+def test_colors_consistent_passes():
+    r = run([_colored(898_000_000, [("Các màu khác", 898_000_000), ("Trắng ngọc trai", 906_000_000)])])
+    assert r.ok and not r.warnings
+
+
+def test_msrp_not_cheapest_color_is_error():
+    r = run([_colored(906_000_000, [("Các màu khác", 898_000_000), ("Trắng ngọc trai", 906_000_000)])])
+    assert any("màu rẻ nhất" in e for e in r.errors)
+
+
+def test_large_color_surcharge_warns():
+    r = run([_colored(898_000_000, [("Đen", 898_000_000), ("Trắng", 1_079_000_000)])])
+    assert any("phụ phí màu" in w for w in r.warnings)

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:51:57.262480+07:00",
+  "generated_at": "2026-12-08T21:02:05.655380+07:00",
   "variants": [
     {
       "id": "honda-accord-base",
@@ -13,12 +13,13 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1319000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-br-v-g",
@@ -32,6 +33,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 629000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Tặng 100% lệ phí trước bạ",
@@ -42,7 +44,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-br-v-l",
@@ -56,6 +58,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 705000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Tặng 100% lệ phí trước bạ",
@@ -66,7 +69,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-city-l",
@@ -80,6 +83,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 539000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Tặng 100% lệ phí trước bạ",
@@ -89,7 +93,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-city-rs",
@@ -103,6 +107,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 569000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Tặng 100% lệ phí trước bạ",
@@ -112,7 +117,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-civic-e-hev-rs",
@@ -126,12 +131,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 999000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-civic-g",
@@ -145,12 +151,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 789000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-civic-rs",
@@ -164,12 +171,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 889000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-cr-v-e-hev-l",
@@ -183,12 +191,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1170000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-cr-v-e-hev-rs",
@@ -202,12 +211,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1250000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-cr-v-g",
@@ -221,12 +231,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1039000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-cr-v-l",
@@ -240,12 +251,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1099000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-hr-v-e-hev-rs",
@@ -259,6 +271,16 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 835000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 835000000
+        },
+        {
+          "name": "Đỏ cá tính, Trắng ngọc quý phái, Vàng Cát Thời Thượng",
+          "msrp_vnd": 843000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Tặng 100% lệ phí trước bạ",
@@ -268,29 +290,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
-    },
-    {
-      "id": "honda-hr-v-e-hev-rs-do-ca-tinh-trang-ngoc-quy-phai-vang-cat-thoi-thuong",
-      "brand": "Honda",
-      "model": "HR-V",
-      "model_id": "honda-hr-v",
-      "variant": "e:HEV RS (Đỏ cá tính, Trắng ngọc quý phái, Vàng Cát Thời Thượng)",
-      "fuel": "hybrid",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 843000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Tặng 100% lệ phí trước bạ",
-        "- 01 năm bảo hiểm Thương hiệu Honda"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-hr-v-g",
@@ -304,6 +304,16 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 669000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 669000000
+        },
+        {
+          "name": "Đỏ cá tính, Trắng ngọc quý phái",
+          "msrp_vnd": 677000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Tặng 50,000,000 VND",
@@ -314,31 +324,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
-    },
-    {
-      "id": "honda-hr-v-g-do-ca-tinh-trang-ngoc-quy-phai",
-      "brand": "Honda",
-      "model": "HR-V",
-      "model_id": "honda-hr-v",
-      "variant": "G ( Đỏ cá tính, Trắng ngọc quý phái )",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 677000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Tặng 50,000,000 VND",
-        "& 01 năm bảo hiểm Thương hiệu Honda",
-        "- Lãi suất cố định 0% trong 12 tháng đầu tiên",
-        "Tổng giá trị tương đương 112 triệu đồng"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "honda-hr-v-l",
@@ -352,6 +338,16 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 750000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 750000000
+        },
+        {
+          "name": "Đỏ cá tính, Trắng ngọc quý pháig",
+          "msrp_vnd": 758000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Tặng 50,000,000 VND",
@@ -362,31 +358,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
-    },
-    {
-      "id": "honda-hr-v-l-do-ca-tinh-trang-ngoc-quy-phaig",
-      "brand": "Honda",
-      "model": "HR-V",
-      "model_id": "honda-hr-v",
-      "variant": "L (Đỏ cá tính, Trắng ngọc quý pháig)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 758000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Tặng 50,000,000 VND",
-        "& 01 năm bảo hiểm Thương hiệu Honda",
-        "- Lãi suất cố định 0% trong 12 tháng đầu tiên",
-        "Tổng giá trị tương đương 119 triệu đồng"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
+      "fetched_at": "2026-12-08T21:02:05.647223+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at",
@@ -400,6 +372,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 489000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 89 triệu đồng"
@@ -407,7 +380,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at-cao-cap",
@@ -421,6 +394,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 569000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 89 triệu đồng"
@@ -428,7 +402,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at-dac-biet",
@@ -442,6 +416,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 529000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 89 triệu đồng"
@@ -449,7 +424,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-accent-1-5-mt",
@@ -463,6 +438,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 439000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 89 triệu đồng"
@@ -470,7 +446,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-cao-cap",
@@ -484,6 +460,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 705000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 79 triệu đồng"
@@ -491,7 +468,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-dac-biet",
@@ -505,6 +482,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 659000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 79 triệu đồng"
@@ -512,7 +490,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-tieu-chuan",
@@ -526,6 +504,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 599000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 79 triệu đồng"
@@ -533,7 +512,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-creta-n-line",
@@ -547,12 +526,13 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 715000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-cao-cap",
@@ -566,12 +546,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 950000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-dac-biet",
@@ -585,12 +566,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 915000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-tieu-chuan",
@@ -604,12 +586,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 820000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-custin-2-0t-gdi-cao-cap",
@@ -623,12 +606,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 974000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-elantra-1-6-at-dac-biet",
@@ -642,12 +626,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 639000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-elantra-1-6-at-tieu-chuan",
@@ -661,12 +646,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 579000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-elantra-2-0-at-cao-cap",
@@ -680,12 +666,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 699000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-elantra-n-line",
@@ -699,12 +686,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 769000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-at",
@@ -718,6 +706,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 435000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -725,7 +714,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-mt",
@@ -739,6 +728,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 405000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -746,7 +736,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-mt-tieu-chuan",
@@ -760,6 +750,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 360000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -767,7 +758,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-at",
@@ -781,6 +772,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 455000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -788,7 +780,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-mt",
@@ -802,6 +794,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 425000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -809,7 +802,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-mt-tieu-chuan",
@@ -823,6 +816,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 380000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 50 triệu đồng"
@@ -830,7 +824,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-i30-base",
@@ -844,6 +838,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 758000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "ngừng bán"
@@ -851,7 +846,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-ioniq-5-exclusive",
@@ -865,12 +860,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1300000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-ioniq-5-prestige",
@@ -884,12 +880,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1450000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-palisade-exclusive-6-cho",
@@ -903,12 +900,13 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1479000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-palisade-exclusive-7-cho",
@@ -922,12 +920,13 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1469000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-palisade-prestige-6-cho",
@@ -941,12 +940,13 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1589000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-palisade-prestige-7-cho",
@@ -960,12 +960,13 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1559000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-6-cho",
@@ -979,6 +980,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1315000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 220 triệu đồng"
@@ -986,7 +988,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-7-cho",
@@ -1000,6 +1002,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1315000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 220 triệu đồng"
@@ -1007,7 +1010,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-turbo",
@@ -1021,6 +1024,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1365000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 220 triệu đồng"
@@ -1028,7 +1032,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-exclusive",
@@ -1042,6 +1046,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1069000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 220 triệu đồng"
@@ -1049,7 +1054,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-hybrid",
@@ -1063,12 +1068,13 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1369000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-santa-fe-prestige",
@@ -1082,6 +1088,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1265000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 220 triệu đồng"
@@ -1089,7 +1096,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-starex-9-cho-may-dau",
@@ -1103,12 +1110,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 909000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-starex-9-cho-may-xang",
@@ -1122,12 +1130,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 863000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-stargazer-cao-cap",
@@ -1141,6 +1150,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 615000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 117 triệu đồng"
@@ -1148,7 +1158,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-stargazer-dac-biet",
@@ -1162,6 +1172,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 569000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 117 triệu đồng"
@@ -1169,7 +1180,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-1-6-turbo",
@@ -1183,6 +1194,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 979000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 85 triệu đồng"
@@ -1190,7 +1202,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-diesel-dac-biet",
@@ -1204,6 +1216,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 989000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 85 triệu đồng"
@@ -1211,7 +1224,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-xang-dac-biet",
@@ -1225,6 +1238,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 859000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 85 triệu đồng"
@@ -1232,7 +1246,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-xang-tieu-chuan",
@@ -1246,6 +1260,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 769000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Tối đa 85 triệu đồng"
@@ -1253,7 +1268,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-hybrid",
@@ -1267,12 +1282,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 1089000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-tucson-n-line",
@@ -1286,12 +1302,13 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 989000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-venue-1-0-t-gdi",
@@ -1305,12 +1322,13 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 499000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
       "id": "hyundai-venue-1-0-t-gdi-dac-biet",
@@ -1324,25 +1342,36 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 539000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
+      "fetched_at": "2026-12-08T21:01:57.361236+07:00"
     },
     {
-      "id": "toyota-alphard-hev-mau-khac",
+      "id": "toyota-alphard-hev",
       "brand": "Toyota",
       "model": "Alphard",
       "model_id": "toyota-alphard",
-      "variant": "HEV (màu khác)",
+      "variant": "HEV",
       "fuel": "hybrid",
       "body": "mpv",
       "seats": 7,
       "segment": "F",
       "specs_verified": false,
       "msrp_vnd": 4415000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 4415000000
+        },
+        {
+          "name": "Trắng ngọc trai, Nâu ánh vàng",
+          "msrp_vnd": 4435000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -1350,66 +1379,36 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-alphard-hev-trang-ngoc-trai-nau-anh-vang",
+      "id": "toyota-alphard-xang",
       "brand": "Toyota",
       "model": "Alphard",
       "model_id": "toyota-alphard",
-      "variant": "HEV (Trắng ngọc trai, Nâu ánh vàng)",
-      "fuel": "hybrid",
-      "body": "mpv",
-      "seats": 7,
-      "segment": "F",
-      "specs_verified": false,
-      "msrp_vnd": 4435000000,
-      "promotions": [],
-      "promo_raw": [
-        "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-alphard-trang-ngoc-trai-nau-anh-vang",
-      "brand": "Toyota",
-      "model": "Alphard",
-      "model_id": "toyota-alphard",
-      "variant": "Trắng ngọc trai, Nâu ánh vàng",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 7,
-      "segment": "F",
-      "specs_verified": false,
-      "msrp_vnd": 4530000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-alphard-xang-mau-khac",
-      "brand": "Toyota",
-      "model": "Alphard",
-      "model_id": "toyota-alphard",
-      "variant": "Xăng (màu khác)",
+      "variant": "Xăng",
       "fuel": "gasoline",
       "body": "mpv",
       "seats": 7,
       "segment": "F",
       "specs_verified": false,
       "msrp_vnd": 4510000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 4510000000
+        },
+        {
+          "name": "Trắng ngọc trai, Nâu ánh vàng",
+          "msrp_vnd": 4530000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-avanza-premio-cvt",
@@ -1423,6 +1422,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 598000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -1432,7 +1432,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-avanza-premio-mt",
@@ -1446,6 +1446,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 558000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -1455,7 +1456,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-camry-hev-luxury",
@@ -1469,6 +1470,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1460000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -1476,7 +1478,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-camry-hev-premium",
@@ -1490,6 +1492,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1320000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -1497,134 +1500,117 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-corolla-altis-1-8g-mau-khac",
+      "id": "toyota-corolla-altis-1-8g",
       "brand": "Toyota",
       "model": "Corolla Altis",
       "model_id": "toyota-corolla-altis",
-      "variant": "1.8G (Màu khác)",
+      "variant": "1.8G",
       "fuel": "gasoline",
       "body": "sedan",
       "seats": 5,
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 725000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 725000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 733000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-corolla-altis-1-8g-trang-ngoc-trai",
+      "id": "toyota-corolla-altis-1-8hev",
       "brand": "Toyota",
       "model": "Corolla Altis",
       "model_id": "toyota-corolla-altis",
-      "variant": "1.8G (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "sedan",
-      "seats": 5,
-      "segment": "C",
-      "specs_verified": false,
-      "msrp_vnd": 733000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-corolla-altis-1-8hev-mau-khac",
-      "brand": "Toyota",
-      "model": "Corolla Altis",
-      "model_id": "toyota-corolla-altis",
-      "variant": "1.8HEV (Màu khác)",
+      "variant": "1.8HEV",
       "fuel": "hybrid",
       "body": "sedan",
       "seats": 5,
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 870000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 870000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 878000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-corolla-altis-1-8hev-trang-ngoc-trai",
+      "id": "toyota-corolla-altis-1-8v",
       "brand": "Toyota",
       "model": "Corolla Altis",
       "model_id": "toyota-corolla-altis",
-      "variant": "1.8HEV (Trắng ngọc trai)",
-      "fuel": "hybrid",
-      "body": "sedan",
-      "seats": 5,
-      "segment": "C",
-      "specs_verified": false,
-      "msrp_vnd": 878000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-corolla-altis-1-8v-mau-khac",
-      "brand": "Toyota",
-      "model": "Corolla Altis",
-      "model_id": "toyota-corolla-altis",
-      "variant": "1.8V (Màu khác)",
+      "variant": "1.8V",
       "fuel": "gasoline",
       "body": "sedan",
       "seats": 5,
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 780000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 780000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 788000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-corolla-altis-1-8v-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Corolla Altis",
-      "model_id": "toyota-corolla-altis",
-      "variant": "1.8V (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "sedan",
-      "seats": 5,
-      "segment": "C",
-      "specs_verified": false,
-      "msrp_vnd": 788000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-corolla-cross-1-8hev-cac-mau-khac",
+      "id": "toyota-corolla-cross-1-8hev",
       "brand": "Toyota",
       "model": "Corolla Cross",
       "model_id": "toyota-corolla-cross",
-      "variant": "1.8HEV (Các màu khác)",
+      "variant": "1.8HEV",
       "fuel": "hybrid",
       "body": "suv",
       "seats": 5,
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 865000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 865000000
+        },
+        {
+          "name": "Trắng ngọc trai, đỏ",
+          "msrp_vnd": 873000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ tương đương 50% lệ phí trước bạ",
@@ -1633,42 +1619,30 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-corolla-cross-1-8hev-trang-ngoc-trai-do",
+      "id": "toyota-corolla-cross-1-8v",
       "brand": "Toyota",
       "model": "Corolla Cross",
       "model_id": "toyota-corolla-cross",
-      "variant": "1.8HEV (Trắng ngọc trai, đỏ)",
-      "fuel": "hybrid",
-      "body": "suv",
-      "seats": 5,
-      "segment": "C",
-      "specs_verified": false,
-      "msrp_vnd": 873000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-corolla-cross-1-8v-cac-mau-khac",
-      "brand": "Toyota",
-      "model": "Corolla Cross",
-      "model_id": "toyota-corolla-cross",
-      "variant": "1.8V (Các màu khác)",
+      "variant": "1.8V",
       "fuel": "gasoline",
       "body": "suv",
       "seats": 5,
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 820000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 820000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 828000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ tương đương 50% lệ phí trước bạ",
@@ -1677,29 +1651,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-corolla-cross-1-8v-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Corolla Cross",
-      "model_id": "toyota-corolla-cross",
-      "variant": "1.8V (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "C",
-      "specs_verified": false,
-      "msrp_vnd": 828000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-2-4-at-4x2",
@@ -1713,31 +1665,22 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1055000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1055000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1063000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-2-4-at-4x2-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "2.4 AT 4x2 (trắng ngọc trai)",
-      "fuel": "diesel",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1063000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-2-7at-4x2",
@@ -1751,31 +1694,22 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1155000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1155000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1163000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-2-7at-4x2-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "2.7AT 4x2 (trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1163000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-4at-4x2",
@@ -1789,50 +1723,26 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1185000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1185000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1193000000
+        },
+        {
+          "name": "2 tông màu",
+          "msrp_vnd": 1197000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-4at-4x2-2-tong-mau",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.4AT 4x2 (2 tông màu)",
-      "fuel": "diesel",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1197000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-4at-4x2-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.4AT 4x2 (Trắng ngọc trai)",
-      "fuel": "diesel",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1193000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x2",
@@ -1846,50 +1756,26 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1290000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1290000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1298000000
+        },
+        {
+          "name": "Trắng ngọc trai nóc đen",
+          "msrp_vnd": 1302000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-7at-4x2-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.7AT 4x2 (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1298000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-7at-4x2-trang-ngoc-trai-noc-den",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.7AT 4x2 (Trắng ngọc trai nóc đen)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1302000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x4",
@@ -1903,50 +1789,26 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1395000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1395000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1403000000
+        },
+        {
+          "name": "Trắng ngọc trai nóc đen",
+          "msrp_vnd": 1407000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-7at-4x4-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.7AT 4x4 (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1403000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-7at-4x4-trang-ngoc-trai-noc-den",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.7AT 4x4 (Trắng ngọc trai nóc đen)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1407000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-8at-4x4",
@@ -1960,88 +1822,55 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1350000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 1350000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1358000000
+        },
+        {
+          "name": "2 tông màu",
+          "msrp_vnd": 1362000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-fortuner-legender-2-8at-4x4-2-tong-mau",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.8AT 4x4 (2 tông màu)",
-      "fuel": "diesel",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1362000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-fortuner-legender-2-8at-4x4-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Fortuner",
-      "model_id": "toyota-fortuner",
-      "variant": "Legender 2.8AT 4x4 (Trắng ngọc trai)",
-      "fuel": "diesel",
-      "body": "suv",
-      "seats": 7,
-      "segment": "D",
-      "specs_verified": false,
-      "msrp_vnd": 1358000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-granvia-mau-den",
+      "id": "toyota-granvia-base",
       "brand": "Toyota",
       "model": "Granvia",
       "model_id": "toyota-granvia",
-      "variant": "màu đen",
+      "variant": "Granvia",
       "fuel": null,
       "body": "mpv",
       "seats": null,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 3072000000,
+      "colors": [
+        {
+          "name": "Đen",
+          "msrp_vnd": 3072000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 3080000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-granvia-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Granvia",
-      "model_id": "toyota-granvia",
-      "variant": "trắng ngọc trai",
-      "fuel": null,
-      "body": "mpv",
-      "seats": null,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 3080000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-hiace-hoan-toan-moi",
@@ -2055,12 +1884,13 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 1176000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-hilux-pro-2-8-4x2-at",
@@ -2074,6 +1904,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 706000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -2081,7 +1912,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-hilux-standard-2-8-4x2-mt",
@@ -2095,6 +1926,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 632000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -2102,7 +1934,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-hilux-trailhunter-2-8-4x4-at",
@@ -2116,6 +1948,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 903000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
@@ -2123,7 +1956,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-g",
@@ -2137,6 +1970,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 730000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Khách hàng được lựa chọn 1 trong 2 gói hỗ trợ:",
@@ -2144,26 +1978,35 @@
         "- Ưu đãi lãi suất 0%/năm cố định trong 6 tháng đầu và 5,49%/năm cố định trong 6 tháng tiếp theo",
         "- Quà tặng 1 năm bảo hiểm vật chất xe",
         "2. Gói hỗ trợ 2 bao gồm:",
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe"
+        "- Hỗ trợ tương đương 50% lệ phí trước bạ"
       ],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-innova-cross-2-0-hev-cac-mau-khac",
+      "id": "toyota-innova-cross-2-0-hev",
       "brand": "Toyota",
       "model": "Innova Cross",
       "model_id": "toyota-innova-cross",
-      "variant": "2.0 HEV (các màu khác)",
+      "variant": "2.0 HEV",
       "fuel": "hybrid",
       "body": "mpv",
       "seats": 7,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 960000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 960000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 968000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Khách hàng được lựa chọn 1 trong 2 gói hỗ trợ:",
@@ -2171,53 +2014,35 @@
         "- Ưu đãi lãi suất 0%/năm cố định trong 6 tháng đầu và 5,49%/năm cố định trong 6 tháng tiếp theo",
         "- Quà tặng 1 năm bảo hiểm vật chất xe",
         "2. Gói hỗ trợ 2 bao gồm:",
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe"
+        "- Hỗ trợ tương đương 50% lệ phí trước bạ"
       ],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-innova-cross-2-0-hev-trang-ngoc-trai",
+      "id": "toyota-innova-cross-2-0-v",
       "brand": "Toyota",
       "model": "Innova Cross",
       "model_id": "toyota-innova-cross",
-      "variant": "2.0 HEV (Trắng ngọc trai)",
-      "fuel": "hybrid",
-      "body": "mpv",
-      "seats": 7,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 968000000,
-      "promotions": [],
-      "promo_raw": [
-        "Khách hàng được lựa chọn 1 trong 2 gói hỗ trợ:",
-        "1. Gói hỗ trợ 1 bao gồm:",
-        "- Ưu đãi lãi suất 0%/năm cố định trong 6 tháng đầu và 5,49%/năm cố định trong 6 tháng tiếp theo",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe",
-        "2. Gói hỗ trợ 2 bao gồm:",
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-innova-cross-2-0-v-cac-mau-khac",
-      "brand": "Toyota",
-      "model": "Innova Cross",
-      "model_id": "toyota-innova-cross",
-      "variant": "2.0 V (Các màu khác)",
+      "variant": "2.0 V",
       "fuel": "gasoline",
       "body": "mpv",
       "seats": 7,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 825000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 825000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 833000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Khách hàng được lựa chọn 1 trong 2 gói hỗ trợ:",
@@ -2225,40 +2050,12 @@
         "- Ưu đãi lãi suất 0%/năm cố định trong 6 tháng đầu và 5,49%/năm cố định trong 6 tháng tiếp theo",
         "- Quà tặng 1 năm bảo hiểm vật chất xe",
         "2. Gói hỗ trợ 2 bao gồm:",
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe"
+        "- Hỗ trợ tương đương 50% lệ phí trước bạ"
       ],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-innova-cross-2-0-v-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Innova Cross",
-      "model_id": "toyota-innova-cross",
-      "variant": "2.0 V (Trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 7,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 833000000,
-      "promotions": [],
-      "promo_raw": [
-        "Khách hàng được lựa chọn 1 trong 2 gói hỗ trợ:",
-        "1. Gói hỗ trợ 1 bao gồm:",
-        "- Ưu đãi lãi suất 0%/năm cố định trong 6 tháng đầu và 5,49%/năm cố định trong 6 tháng tiếp theo",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe",
-        "2. Gói hỗ trợ 2 bao gồm:",
-        "- Hỗ trợ tương đương 50% lệ phí trước bạ",
-        "- Quà tặng 1 năm bảo hiểm vật chất xe"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-innova-e",
@@ -2272,6 +2069,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 755000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Hết hàng"
@@ -2279,7 +2077,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-innova-g",
@@ -2293,6 +2091,16 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 870000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 870000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 878000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Hết hàng"
@@ -2300,28 +2108,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-innova-g-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Innova",
-      "model_id": "toyota-innova",
-      "variant": "G (trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 8,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 878000000,
-      "promotions": [],
-      "promo_raw": [
-        "Hết hàng"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-innova-v",
@@ -2335,6 +2122,16 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 995000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 995000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 1003000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Hết hàng"
@@ -2342,28 +2139,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-innova-v-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Innova",
-      "model_id": "toyota-innova",
-      "variant": "V (trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 8,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 1003000000,
-      "promotions": [],
-      "promo_raw": [
-        "Hết hàng"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-innova-venturer",
@@ -2377,6 +2153,16 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 885000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 885000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 893000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "Hết hàng"
@@ -2384,28 +2170,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-innova-venturer-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Innova",
-      "model_id": "toyota-innova",
-      "variant": "Venturer (trắng ngọc trai)",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 8,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 893000000,
-      "promotions": [],
-      "promo_raw": [
-        "Hết hàng"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-land-cruiser-cua-so-troi-don",
@@ -2419,12 +2184,13 @@
       "segment": "F",
       "specs_verified": false,
       "msrp_vnd": 3460000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-land-cruiser-hev",
@@ -2438,12 +2204,13 @@
       "segment": "F",
       "specs_verified": false,
       "msrp_vnd": 4710000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-land-cruiser-lc300",
@@ -2457,31 +2224,22 @@
       "segment": "F",
       "specs_verified": false,
       "msrp_vnd": 4580000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 4580000000
+        },
+        {
+          "name": "Trắng ngọc trai và đen ngọc trai",
+          "msrp_vnd": 4600000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-land-cruiser-lc300-trang-ngoc-trai-va-den-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Land Cruiser",
-      "model_id": "toyota-land-cruiser",
-      "variant": "LC300 (trắng ngọc trai và đen ngọc trai)",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 7,
-      "segment": "F",
-      "specs_verified": false,
-      "msrp_vnd": 4600000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-land-cruiser-prado-cua-so-troi-toan-canh",
@@ -2495,69 +2253,46 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 3480000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-raize-do-den",
+      "id": "toyota-raize-base",
       "brand": "Toyota",
       "model": "Raize",
       "model_id": "toyota-raize",
-      "variant": "Đỏ, đen",
+      "variant": "Raize",
       "fuel": "gasoline",
       "body": "suv",
       "seats": 5,
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 510000000,
+      "colors": [
+        {
+          "name": "Đỏ, đen",
+          "msrp_vnd": 510000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 518000000
+        },
+        {
+          "name": "Trắng Đen, Xanh Ngọc Lam - Đen, Đỏ - Đen, Vàng - Đen, Trắng ngọc trai - Đen",
+          "msrp_vnd": 522000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-raize-trang-den-xanh-ngoc-lam-den-do-den-vang-den-trang-ngoc-trai-den",
-      "brand": "Toyota",
-      "model": "Raize",
-      "model_id": "toyota-raize",
-      "variant": "Trắng Đen, Xanh Ngọc Lam - Đen, Đỏ - Đen, Vàng - Đen, Trắng ngọc trai - Đen",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "A",
-      "specs_verified": false,
-      "msrp_vnd": 522000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-raize-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Raize",
-      "model_id": "toyota-raize",
-      "variant": "Trắng ngọc trai",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "A",
-      "specs_verified": false,
-      "msrp_vnd": 518000000,
-      "promotions": [],
-      "promo_raw": [],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-rush-base",
@@ -2571,6 +2306,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 634000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "Ngừng bán"
@@ -2578,20 +2314,30 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-veloz-cross-cvt-cac-mau-khac",
+      "id": "toyota-veloz-cross-cvt",
       "brand": "Toyota",
       "model": "Veloz Cross",
       "model_id": "toyota-veloz-cross",
-      "variant": "CVT các màu khác",
+      "variant": "CVT",
       "fuel": "gasoline",
       "body": "mpv",
       "seats": 7,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 638000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 638000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 646000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2601,20 +2347,30 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-veloz-cross-cvt-top-cac-mau-khac",
+      "id": "toyota-veloz-cross-cvt-top",
       "brand": "Toyota",
       "model": "Veloz Cross",
       "model_id": "toyota-veloz-cross",
-      "variant": "CVT Top các màu khác",
+      "variant": "CVT Top",
       "fuel": "gasoline",
       "body": "mpv",
       "seats": 7,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 660000000,
+      "colors": [
+        {
+          "name": "Các màu khác",
+          "msrp_vnd": 660000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 668000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2624,53 +2380,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-veloz-cross-cvt-top-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Veloz Cross",
-      "model_id": "toyota-veloz-cross",
-      "variant": "CVT Top Trắng ngọc trai",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 7,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 668000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 100% lệ phí trước bạ",
-        "- Tặng 1 năm bảo hiểm thân vỏ",
-        "- Ưu đãi lãi suất 0% cố định trong 12 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-veloz-cross-cvt-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Veloz Cross",
-      "model_id": "toyota-veloz-cross",
-      "variant": "CVT Trắng ngọc trai",
-      "fuel": "gasoline",
-      "body": "mpv",
-      "seats": 7,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 646000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 100% lệ phí trước bạ",
-        "- Tặng 1 năm bảo hiểm thân vỏ",
-        "- Ưu đãi lãi suất 0% cố định trong 12 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-vios-1-5e-cvt",
@@ -2684,6 +2394,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 488000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2692,7 +2403,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-vios-1-5e-mt",
@@ -2706,6 +2417,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 458000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2714,7 +2426,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-vios-1-5g-cvt",
@@ -2728,6 +2440,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 545000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2736,7 +2449,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "toyota-wigo-g-cvt",
@@ -2750,25 +2463,40 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 405000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [],
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-yaris-cross-hybrid-den",
+      "id": "toyota-yaris-cross-hybrid",
       "brand": "Toyota",
       "model": "Yaris Cross",
       "model_id": "toyota-yaris-cross",
-      "variant": "Hybrid Đen",
+      "variant": "Hybrid",
       "fuel": "hybrid",
       "body": "suv",
       "seats": 5,
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 733000000,
+      "colors": [
+        {
+          "name": "Đen",
+          "msrp_vnd": 733000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 741000000
+        },
+        {
+          "name": "Trắng ngọc trai/Đen, Ngọc lam/Đen, Cam/Đen",
+          "msrp_vnd": 745000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 100% lệ phí trước bạ",
@@ -2777,64 +2505,34 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
-      "id": "toyota-yaris-cross-hybrid-trang-ngoc-trai",
+      "id": "toyota-yaris-cross-xang",
       "brand": "Toyota",
       "model": "Yaris Cross",
       "model_id": "toyota-yaris-cross",
-      "variant": "Hybrid Trắng ngọc trai",
-      "fuel": "hybrid",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 741000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 100% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-yaris-cross-hybrid-trang-ngoc-trai-den-ngoc-lam-den-cam-den",
-      "brand": "Toyota",
-      "model": "Yaris Cross",
-      "model_id": "toyota-yaris-cross",
-      "variant": "Hybrid Trắng ngọc trai/ Đen, Ngọc lam/ Đen , Cam/ Đen",
-      "fuel": "hybrid",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 745000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 100% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-yaris-cross-xang-den",
-      "brand": "Toyota",
-      "model": "Yaris Cross",
-      "model_id": "toyota-yaris-cross",
-      "variant": "Xăng Đen",
+      "variant": "Xăng",
       "fuel": "gasoline",
       "body": "suv",
       "seats": 5,
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 650000000,
+      "colors": [
+        {
+          "name": "Đen",
+          "msrp_vnd": 650000000
+        },
+        {
+          "name": "Trắng ngọc trai",
+          "msrp_vnd": 658000000
+        },
+        {
+          "name": "Trắng ngọc trai/Đen, Ngọc lam/Đen, Cam/Đen",
+          "msrp_vnd": 662000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Hỗ trợ 50% lệ phí trước bạ",
@@ -2843,51 +2541,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-yaris-cross-xang-trang-ngoc-trai",
-      "brand": "Toyota",
-      "model": "Yaris Cross",
-      "model_id": "toyota-yaris-cross",
-      "variant": "Xăng Trắng ngọc trai",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 658000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 50% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
-    },
-    {
-      "id": "toyota-yaris-cross-xang-trang-ngoc-trai-den-ngoc-lam-den-cam-den",
-      "brand": "Toyota",
-      "model": "Yaris Cross",
-      "model_id": "toyota-yaris-cross",
-      "variant": "Xăng Trắng ngọc trai/ Đen, Ngọc lam/ Đen , Cam/ Đen",
-      "fuel": "gasoline",
-      "body": "suv",
-      "seats": 5,
-      "segment": "B",
-      "specs_verified": false,
-      "msrp_vnd": 662000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Hỗ trợ 50% lệ phí trước bạ",
-        "- Lãi suất chỉ từ 7,75%/ năm trong 6 tháng đầu"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
+      "fetched_at": "2026-12-08T21:01:55.180013+07:00"
     },
     {
       "id": "vinfast-ec-van-nang-cao",
@@ -2901,6 +2555,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 286000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 5% giá trị xe",
@@ -2915,7 +2570,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-ec-van-nang-cao-cua-truot",
@@ -2929,6 +2584,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 306000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 5% giá trị xe",
@@ -2943,7 +2599,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-ec-van-tieu-chuan",
@@ -2957,6 +2613,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 268000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 5% giá trị xe",
@@ -2971,7 +2628,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-herio-green-base",
@@ -2985,6 +2642,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 450000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -2999,7 +2657,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-limo-green-base",
@@ -3013,6 +2671,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 699000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -3027,7 +2686,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-minio-green-base",
@@ -3041,6 +2700,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 269000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 3% giá trị xe",
@@ -3055,7 +2715,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-nerio-green-base",
@@ -3069,6 +2729,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 628000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
@@ -3082,7 +2743,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf-mpv7-base",
@@ -3096,6 +2757,7 @@
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 750000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -3110,48 +2772,30 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
-      "id": "vinfast-vf-wild-mau-bac",
+      "id": "vinfast-vf-wild-base",
       "brand": "VinFast",
       "model": "VF Wild",
       "model_id": "vinfast-vf-wild",
-      "variant": "màu bạc",
-      "fuel": "ev",
-      "body": "pickup",
-      "seats": 5,
-      "segment": null,
-      "specs_verified": false,
-      "msrp_vnd": 872000000,
-      "promotions": [],
-      "promo_raw": [
-        "- Ưu đãi 61 triệu đồng/xe, từ 25/09 đến 30/09/2026",
-        "- \"Mua xe 0 đồng\": Khách hàng mua xe không cần vốn đối ứng, được cho vay lên tới 100% giá trị xe",
-        "- Miễn phí sạc pin đến hết 10/2/2029",
-        "- Ưu đãi thành viên VinClub (xe được xuất hóa đơn trong thời gian từ 01/08/2026 đến hết 31/10/2026):",
-        "+ Thành viên hạng Diamond: Ưu đãi 9%, trong đó giảm giá 4,5% và tích điểm chi tiêu 4,5%",
-        "+ Thành viên hạng Platinum: Ưu đãi 6%, trong đó giảm giá 3% và tích điểm chi tiêu 3%",
-        "+ Thành viên hạng Gold: Ưu đãi 3%, trong đó giảm giá 1,5% và tích điểm chi tiêu 1,5%",
-        "+ Thành viên (Member): Ưu đãi 1%, trong đó giảm giá 0,5% và tích điểm chi tiêu 0,5%"
-      ],
-      "sources": [
-        "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
-      ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
-    },
-    {
-      "id": "vinfast-vf-wild-mau-den-do-trang",
-      "brand": "VinFast",
-      "model": "VF Wild",
-      "model_id": "vinfast-vf-wild",
-      "variant": "màu đen, đỏ, trắng",
+      "variant": "VF Wild",
       "fuel": "ev",
       "body": "pickup",
       "seats": 5,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 860000000,
+      "colors": [
+        {
+          "name": "Đen, đỏ, trắng",
+          "msrp_vnd": 860000000
+        },
+        {
+          "name": "Bạc",
+          "msrp_vnd": 872000000
+        }
+      ],
       "promotions": [],
       "promo_raw": [
         "- Ưu đãi 61 triệu đồng/xe, từ 25/09 đến 30/09/2026",
@@ -3166,20 +2810,21 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf2-base",
       "brand": "VinFast",
       "model": "VF 2",
       "model_id": "vinfast-vf2",
-      "variant": "VinFast VF 2",
+      "variant": "VF 2",
       "fuel": "ev",
       "body": null,
       "seats": null,
       "segment": null,
       "specs_verified": false,
       "msrp_vnd": 188000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 3% giá trị xe",
@@ -3194,7 +2839,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf3-eco",
@@ -3208,6 +2853,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 285000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 3% giá trị xe",
@@ -3222,7 +2868,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf3-plus",
@@ -3236,6 +2882,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 296000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 3% giá trị xe",
@@ -3250,7 +2897,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf5-base",
@@ -3264,6 +2911,7 @@
       "segment": "A",
       "specs_verified": false,
       "msrp_vnd": 496000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -3278,7 +2926,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf6-eco",
@@ -3292,6 +2940,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 646000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -3306,7 +2955,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf6-plus",
@@ -3320,6 +2969,7 @@
       "segment": "B",
       "specs_verified": false,
       "msrp_vnd": 699000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe",
@@ -3334,7 +2984,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf7-eco",
@@ -3348,6 +2998,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 740000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 7% giá trị xe",
@@ -3362,7 +3013,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf7-plus",
@@ -3376,6 +3027,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 830000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 7% giá trị xe",
@@ -3390,7 +3042,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf7-plus-tran-kinh",
@@ -3404,6 +3056,7 @@
       "segment": "C",
       "specs_verified": false,
       "msrp_vnd": 850000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 7% giá trị xe",
@@ -3418,7 +3071,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf8-eco",
@@ -3432,6 +3085,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 898000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe đối với bản cũ",
@@ -3446,7 +3100,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf8-plus",
@@ -3460,6 +3114,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 1079000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe đối với bản cũ",
@@ -3474,7 +3129,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf8-the-he-moi",
@@ -3488,6 +3143,7 @@
       "segment": "D",
       "specs_verified": false,
       "msrp_vnd": 899000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 9% giá trị xe đối với bản cũ",
@@ -3502,7 +3158,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf9-eco",
@@ -3516,6 +3172,7 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1348000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 5% giá trị xe",
@@ -3530,7 +3187,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     },
     {
       "id": "vinfast-vf9-plus",
@@ -3544,6 +3201,7 @@
       "segment": "E",
       "specs_verified": false,
       "msrp_vnd": 1529000000,
+      "colors": [],
       "promotions": [],
       "promo_raw": [
         "- Giảm 5% giá trị xe",
@@ -3558,7 +3216,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
+      "fetched_at": "2026-12-08T21:01:51.528498+07:00"
     }
   ]
 }

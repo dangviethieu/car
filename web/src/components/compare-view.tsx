@@ -164,6 +164,7 @@ function CompareTable({ cars, budget }: { cars: VariantLite[]; budget: number | 
           {c.msrp != null && c.msrp > cheapest && (
             <span className="block text-[13px] text-muted-foreground">đắt hơn {deltaTrieu(c.msrp - cheapest).slice(1)} tr</span>
           )}
+          {c.colorNote && <span className="mt-1 block text-[13px] leading-snug text-muted-foreground">Màu: {c.colorNote}</span>}
         </>
       ),
     },

@@ -1,6 +1,11 @@
 // Khớp crawler/schema.py (Variant, PricesFile).
 export type Fuel = "gasoline" | "diesel" | "hybrid" | "ev" | "reev";
 
+export interface ColorOption {
+  name: string;
+  msrp_vnd: number;
+}
+
 export interface Variant {
   id: string;
   brand: string;
@@ -12,7 +17,8 @@ export interface Variant {
   seats: number | null;
   segment: string | null;
   specs_verified: boolean;
-  msrp_vnd: number | null;
+  msrp_vnd: number | null; // giá màu rẻ nhất khi có colors
+  colors: ColorOption[]; // xếp theo giá tăng dần; rỗng khi nguồn không tách theo màu
   promotions: unknown[];
   promo_raw: string[];
   sources: string[];
@@ -62,6 +68,7 @@ export interface VariantLite {
   seats: number | null;
   segment: string | null;
   specsVerified: boolean;
+  colorNote: string | null;
   promoCount: number;
   promoFirst: string | null;
 }

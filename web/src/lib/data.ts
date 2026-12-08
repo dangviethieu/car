@@ -3,6 +3,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 
+import { colorNote } from "./format";
 import type { CarModel, ComparePair, PricesFile, Variant } from "./types";
 
 // Build chạy trong web/, dữ liệu nằm ở ../data (CLAUDE.md mục 3).
@@ -32,7 +33,10 @@ function load() {
     const first = variants[0];
     const brandId = Object.keys(aliases.brands).find((b) => modelId.startsWith(`${b}-`));
     if (!brandId) throw new Error(`không xác định được hãng của ${modelId}`);
-    const prices_ = variants.map((v) => v.msrp_vnd).filter((p): p is number => p != null);
+    // Giá cao nhất tính cả phụ phí màu sơn.
+    const prices_ = variants
+      .flatMap((v) => (v.colors.length ? v.colors.map((c) => c.msrp_vnd) : [v.msrp_vnd]))
+      .filter((p): p is number => p != null);
     models.push({
       id: modelId,
       brandId,
@@ -119,6 +123,7 @@ export function toLite(): import("./types").VariantLite[] {
       seats: v.seats,
       segment: v.segment,
       specsVerified: v.specs_verified,
+      colorNote: colorNote(v.colors),
       promoCount: v.promo_raw.filter((l) => l.startsWith("-")).length || v.promo_raw.length,
       promoFirst: v.promo_raw[0]?.replace(/^[-+]\s*/, "") ?? null,
     })),

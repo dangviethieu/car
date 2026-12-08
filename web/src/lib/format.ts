@@ -1,4 +1,4 @@
-import type { Fuel } from "./types";
+import type { ColorOption, Fuel } from "./types";
 
 const TRIEU = 1_000_000;
 const TY = 1_000_000_000;
@@ -58,4 +58,16 @@ export function sourceHost(url: string): string {
   } catch {
     return url;
   }
+}
+
+/**
+ * Giá theo màu, so với màu rẻ nhất (giá đang hiển thị):
+ * "Các màu khác · Trắng ngọc trai +8 tr · 2 tông màu +12 tr". Không tách màu → null.
+ */
+export function colorNote(colors: ColorOption[]): string | null {
+  if (colors.length < 2) return null;
+  const base = colors[0].msrp_vnd;
+  return colors
+    .map((c, i) => (i === 0 || c.msrp_vnd === base ? c.name : `${c.name} ${deltaTrieu(c.msrp_vnd - base)} tr`))
+    .join(" · ");
 }

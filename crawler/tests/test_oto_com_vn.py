@@ -28,12 +28,15 @@ def test_parse_vinfast_fixture(vinfast_html):
     result = run_parse(vinfast_html)
     by_id = {v.id: v for v in result.variants}
     assert result.unmatched == []
-    assert len(by_id) == 24
+    assert len(by_id) == 23  # VF Wild: 2 dòng màu gộp thành 1 phiên bản
     assert by_id["vinfast-vf8-plus"].msrp_vnd == 1_079_000_000
     assert by_id["vinfast-vf9-eco"].msrp_vnd == 1_348_000_000
     assert by_id["vinfast-vf6-eco"].variant == "Eco"
     assert by_id["vinfast-vf6-eco"].model == "VF 6"
-    assert by_id["vinfast-vf-wild-mau-bac"].variant == "màu bạc"
+    wild = by_id["vinfast-vf-wild-base"]
+    assert wild.variant == "VF Wild" and wild.msrp_vnd == 860_000_000
+    assert [(c.name, c.msrp_vnd) for c in wild.colors] == [("Đen, đỏ, trắng", 860_000_000), ("Bạc", 872_000_000)]
+    assert by_id["vinfast-vf6-eco"].colors == []
     assert by_id["vinfast-ec-van-nang-cao-cua-truot"].msrp_vnd == 306_000_000
     assert by_id["vinfast-vf5-base"].msrp_vnd == 496_000_000
 
@@ -93,7 +96,7 @@ def test_main_keeps_old_data_on_failure(tmp_path, vinfast_html):
 
     # Lỗi mạng -> cũng giữ dữ liệu cũ.
     assert crawler_main.crawl_prices(["vinfast"], tmp_path, FakeFetcher(None)) == ["vinfast"]
-    assert len(PricesFile.model_validate_json(prices.read_text(encoding="utf-8")).variants) == 24
+    assert len(PricesFile.model_validate_json(prices.read_text(encoding="utf-8")).variants) == 23
 
 
 def test_main_first_run_failure_writes_nothing(tmp_path):
@@ -110,7 +113,7 @@ def parse_brand(brand_id: str):
     return parse(html, brand_id=brand_id, normalizer=normalize.default(), source_url="https://x", fetched_at=TS)
 
 
-@pytest.mark.parametrize("brand_id,count", [("toyota", 75), ("hyundai", 47), ("honda", 18)])
+@pytest.mark.parametrize("brand_id,count", [("toyota", 43), ("hyundai", 47), ("honda", 15)])
 def test_other_brands_all_matched(brand_id, count):
     result = parse_brand(brand_id)
     assert result.unmatched == []
@@ -127,14 +130,36 @@ def test_million_unit_prices():
 
 def test_rowspan_name_cell_yaris_cross():
     toyota = {v.id: v for v in parse_brand("toyota").variants}
-    assert toyota["toyota-yaris-cross-xang-den"].msrp_vnd == 650_000_000
-    assert toyota["toyota-yaris-cross-hybrid-trang-ngoc-trai"].msrp_vnd == 741_000_000
-    assert toyota["toyota-yaris-cross-hybrid-den"].promo_raw[0].startswith("- Hỗ trợ 100% lệ phí trước bạ")
+    xang, hybrid = toyota["toyota-yaris-cross-xang"], toyota["toyota-yaris-cross-hybrid"]
+    assert xang.msrp_vnd == 650_000_000
+    assert [c.msrp_vnd for c in hybrid.colors] == [733_000_000, 741_000_000, 745_000_000]
+    assert hybrid.colors[1].name == "Trắng ngọc trai"
+    assert hybrid.promo_raw[0].startswith("- Hỗ trợ 100% lệ phí trước bạ")
+    assert len(hybrid.promo_raw) == len(set(hybrid.promo_raw))  # ưu đãi chung của các màu không lặp
+
+
+def test_colors_grouped_into_one_variant():
+    toyota = {v.id: v for v in parse_brand("toyota").variants}
+    altis = toyota["toyota-corolla-altis-1-8g"]
+    assert altis.variant == "1.8G" and altis.msrp_vnd == 725_000_000
+    assert [(c.name, c.msrp_vnd) for c in altis.colors] == [
+        ("Các màu khác", 725_000_000), ("Trắng ngọc trai", 733_000_000)]
+    # Dòng không ghi màu cạnh dòng có màu -> "Các màu khác"
+    fortuner = toyota["toyota-fortuner-legender-2-4at-4x2"]
+    assert [c.name for c in fortuner.colors] == ["Các màu khác", "Trắng ngọc trai", "2 tông màu"]
+    # Dòng chỉ ghi màu thuộc phiên bản ngay trên: "Alphard (Trắng ngọc trai, …)" sau "Alphard Xăng"
+    assert toyota["toyota-alphard-xang"].colors[1].msrp_vnd == 4_530_000_000
+    # Cả mẫu chỉ phân theo màu -> một phiên bản mang tên mẫu
+    raize = toyota["toyota-raize-base"]
+    assert raize.variant == "Raize" and len(raize.colors) == 3
+    assert not any("ngoc-trai" in vid or "mau-khac" in vid for vid in toyota)
+    # Phiên bản không có màu giữ colors rỗng
+    assert toyota["toyota-vios-1-5e-mt"].colors == []
 
 
 def test_inline_break_not_glued_and_group_fallback():
     toyota = {v.id for v in parse_brand("toyota").variants}
-    assert "toyota-raize-trang-ngoc-trai" in toyota  # "Raize<br>Trắng ngọc trai"
+    assert "toyota-raize-base" in toyota  # "Raize<br>Trắng ngọc trai" -> mẫu Raize, màu Trắng ngọc trai
     hyundai = {v.id for v in parse_brand("hyundai").variants}
     assert "hyundai-santa-fe-hybrid" in hyundai      # dòng chỉ ghi "Hybrid", lấy mẫu từ tiêu đề nhóm
     honda = {v.id for v in parse_brand("honda").variants}

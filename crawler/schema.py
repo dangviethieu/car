@@ -28,6 +28,15 @@ class Promotion(BaseModel):
     confidence: float = Field(ge=0, le=1)
 
 
+class ColorOption(BaseModel):
+    """Giá theo màu sơn. Nguồn ghi riêng các màu có phụ phí (vd. trắng ngọc trai +8 triệu)."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    name: str  # "Trắng ngọc trai", "Các màu khác"
+    msrp_vnd: int = Field(gt=0)
+
+
 class Variant(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -41,7 +50,9 @@ class Variant(BaseModel):
     seats: int | None = None
     segment: str | None = None
     specs_verified: bool = False  # fuel/body/seats/segment đã được người xác minh (data/config/models.json)
-    msrp_vnd: int | None = Field(default=None, gt=0)
+    msrp_vnd: int | None = Field(default=None, gt=0)  # giá thấp nhất trong `colors` nếu có
+    # Rỗng khi nguồn không tách giá theo màu. Có từ 1 màu trở lên: xếp theo giá tăng dần.
+    colors: list[ColorOption] = []
     promotions: list[Promotion] = []
     # Văn bản ưu đãi gốc từ nguồn, chưa tách. Bước 3 (LLM) đọc trường này để sinh `promotions`.
     promo_raw: list[str] = []

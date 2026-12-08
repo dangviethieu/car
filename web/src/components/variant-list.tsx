@@ -2,7 +2,7 @@
 
 import { Check, Plus } from "lucide-react";
 
-import { FUEL_LABEL, vnd } from "@/lib/format";
+import { colorNote, FUEL_LABEL, vnd } from "@/lib/format";
 import { useBudget, useShortlist } from "@/lib/store";
 import type { Variant } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -24,12 +24,14 @@ export function VariantList({ variants }: { variants: Variant[] }) {
           modelSeats.size > 1 && v.seats ? `${v.seats} chỗ` : null,
           v.promo_raw.length ? `${countPromos(v.promo_raw)} ưu đãi` : null,
         ].filter(Boolean);
+        const colors = colorNote(v.colors);
         return (
           <li key={v.id} className="flex items-center gap-3 px-3 py-3">
             {budget != null && v.msrp_vnd != null && <KmPost diff={v.msrp_vnd - budget} />}
             <div className="min-w-0 flex-1">
               <p className="text-base leading-snug font-semibold">{v.variant}</p>
               {details.length > 0 && <p className="text-[13px] text-muted-foreground">{details.join(" · ")}</p>}
+              {colors && <p className="text-[13px] text-muted-foreground">Màu: {colors}</p>}
             </div>
             <p className="text-right font-sign text-lg font-semibold whitespace-nowrap">{vnd(v.msrp_vnd, { fixed: true })}</p>
             <button

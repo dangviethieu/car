@@ -33,6 +33,7 @@ PRICE_MIN_VND = 100_000_000
 PRICE_MAX_VND = 20_000_000_000
 NEAR_DUP_RATIO = 0.9
 PRICE_JUMP_PCT = 15.0
+COLOR_SURCHARGE_MAX_PCT = 10
 STALE_AFTER = timedelta(days=2)
 OPTIONAL_SPEC_FIELDS = ("fuel", "body", "seats", "segment")
 
@@ -110,6 +111,18 @@ def check(prices: PricesFile, *, normalizer: normalize.Normalizer, previous: Pri
     if no_spec := sorted({v.model_id for v in variants
                           if all(getattr(v, f) is None for f in OPTIONAL_SPEC_FIELDS)}):
         r.warnings.append(f"{len(no_spec)} mẫu chưa có thông số nào: {', '.join(no_spec)}")
+    # Giá theo màu: msrp_vnd là màu rẻ nhất; phụ phí màu thường chỉ vài triệu đến vài chục triệu.
+    for v in variants:
+        if not v.colors:
+            continue
+        prices_ = [c.msrp_vnd for c in v.colors]
+        if v.msrp_vnd != min(prices_):
+            r.errors.append(f"{v.id}: msrp_vnd {_vnd(v.msrp_vnd)} khác giá màu rẻ nhất {_vnd(min(prices_))}")
+        if len({c.name for c in v.colors}) != len(v.colors):
+            r.errors.append(f"{v.id}: tên màu lặp")
+        if (max(prices_) - min(prices_)) > COLOR_SURCHARGE_MAX_PCT / 100 * min(prices_):
+            r.warnings.append(f"{v.id}: phụ phí màu > {COLOR_SURCHARGE_MAX_PCT}% (có thể gộp nhầm 2 phiên bản)")
+
     for v in variants:
         if not v.sources:
             r.errors.append(f"{v.id}: thiếu sources")
@@ -134,13 +147,21 @@ def check(prices: PricesFile, *, normalizer: normalize.Normalizer, previous: Pri
                 pct = (b - a) / a * 100
                 line = f"{vid}: giá {_vnd(a)} → {_vnd(b)} ({pct:+.1f}%)"
                 (r.warnings if abs(pct) >= PRICE_JUMP_PCT else r.info).append(line)
+            old_colors = {c.name: c.msrp_vnd for c in old[vid].colors}
+            for c in new[vid].colors:
+                if (p := old_colors.get(c.name)) and p != c.msrp_vnd and c.msrp_vnd != b:
+                    r.info.append(f"{vid} ({c.name}): giá {_vnd(p)} → {_vnd(c.msrp_vnd)}")
     return r
 
 
 def sample_lines(prices: PricesFile, k: int, seed: int | None = None) -> list[str]:
     rng = random.Random(seed)
     picked = rng.sample(prices.variants, min(k, len(prices.variants)))
-    return [f"[ ] {v.brand} {v.model} | {v.variant} | {_vnd(v.msrp_vnd)} VND | {v.sources[0]}" for v in picked]
+    def colors(v) -> str:
+        return "".join(f"\n      màu {c.name}: {_vnd(c.msrp_vnd)} VND" for c in v.colors)
+
+    return [f"[ ] {v.brand} {v.model} | {v.variant} | {_vnd(v.msrp_vnd)} VND | {v.sources[0]}{colors(v)}"
+            for v in picked]
 
 
 def main(argv: list[str] | None = None) -> int:

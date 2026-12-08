@@ -10,6 +10,10 @@ Cấu trúc trang (khảo sát 07/12/2026), mỗi hãng một bảng, bố cục
 Bảng được trải rowspan thành lưới logic; ô giá là ô đầu tiên khớp định dạng giá, các ô
 bên trái ghép thành tên, các ô bên phải là ưu đãi.
 
+Màu sơn có phụ phí thường là một dòng riêng ("1.8G (Trắng ngọc trai)"): các dòng cùng
+phiên bản gốc được gộp thành một Variant với `colors` (crawler/colors.py). Dòng chỉ ghi
+màu ("Alphard (Trắng ngọc trai, …)") thuộc phiên bản của dòng ngay trên, cùng mẫu.
+
 Ưu đãi chỉ lưu nguyên văn vào `promo_raw`; tách + lọc hạn ở bước LLM (extract/promotions.py).
 """
 
@@ -22,9 +26,10 @@ from datetime import datetime
 
 from selectolax.lexbor import LexborHTMLParser, LexborNode
 
+from crawler.colors import OTHER_COLORS, split_color
 from crawler.fetcher import Fetcher
 from crawler.normalize import Normalizer
-from crawler.schema import Variant
+from crawler.schema import ColorOption, Variant
 
 log = logging.getLogger(__name__)
 
@@ -85,6 +90,51 @@ def _span(node: LexborNode, attr: str) -> int:
         return max(int(node.attributes.get(attr) or 1), 1)
     except ValueError:
         return 1
+
+
+@dataclass
+class _Row:
+    model_id: str
+    base: str  # tên phiên bản đã bỏ màu, có thể rỗng
+    color: str | None
+    price: int
+    promo: list[str]
+    raw: str
+
+
+def _group_colors(rows: list[_Row], normalizer: Normalizer, **common) -> dict[str, Variant]:
+    """Gộp các dòng khác màu của cùng một phiên bản thành một Variant."""
+    groups: dict[str, list[_Row]] = {}
+    for r in rows:
+        groups.setdefault(normalizer.variant_id(r.model_id, r.base), []).append(r)
+
+    variants: dict[str, Variant] = {}
+    for vid, rs in groups.items():
+        first = rs[0]
+        model_name = normalizer.models[first.model_id].name
+        colors: list[ColorOption] = []
+        if any(r.color for r in rs):
+            seen: set[str] = set()
+            for r in sorted(rs, key=lambda r: r.price):
+                name = r.color or OTHER_COLORS
+                if name in seen:
+                    raise ParseError(f"màu {name!r} lặp trong phiên bản {vid!r} (dòng {r.raw!r})")
+                seen.add(name)
+                colors.append(ColorOption(name=name, msrp_vnd=r.price))
+        elif len(rs) > 1:
+            raise ParseError(f"id trùng {vid!r} (dòng {[r.raw for r in rs]!r})")
+        promo = list(dict.fromkeys(ln for r in rs for ln in r.promo))
+        variants[vid] = Variant(
+            id=vid,
+            model=model_name,
+            model_id=first.model_id,
+            variant=first.base or model_name,
+            msrp_vnd=min(r.price for r in rs),
+            colors=colors,
+            promo_raw=promo,
+            **common,
+        )
+    return variants
 
 
 @dataclass
@@ -165,7 +215,7 @@ def parse(
     rows = _expand_rows(table.css("tr"))[header_idx + 1:]
     brand_name = normalizer.brands[brand_id].name
 
-    variants: dict[str, Variant] = {}
+    parsed: list[_Row] = []
     unmatched: list[str] = []
     bad_rows: list[str] = []
     group_model: str | None = None
@@ -194,22 +244,17 @@ def parse(
             unmatched.append(name)
             continue
         model_id, variant_text = split
-        if variant_text.startswith("(") and variant_text.endswith(")"):
-            variant_text = variant_text[1:-1].strip()
-        vid = normalizer.variant_id(model_id, variant_text)
-        if vid in variants:
-            raise ParseError(f"id trùng {vid!r} (dòng {name!r})")
-        variants[vid] = Variant(
-            id=vid,
-            brand=brand_name,
-            model=normalizer.models[model_id].name,
-            model_id=model_id,
-            variant=variant_text or name,
-            msrp_vnd=price,
-            promo_raw=promo,
-            sources=[source_url],
-            fetched_at=fetched_at,
-        )
+        base, color = split_color(variant_text)
+        if base.startswith("(") and base.endswith(")"):
+            base = base[1:-1].strip()
+        prev = parsed[-1] if parsed else None
+        if not base and color and prev and prev.model_id == model_id and prev.base:
+            base = prev.base  # dòng chỉ ghi màu: thuộc phiên bản ngay trên
+        parsed.append(_Row(model_id, base, color, price, promo, name))
+
+    variants = _group_colors(
+        parsed, normalizer, brand=brand_name, sources=[source_url], fetched_at=fetched_at
+    )
 
     total = len(variants) + len(unmatched) + len(bad_rows)
     if not variants:
