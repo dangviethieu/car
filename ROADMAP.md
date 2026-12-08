@@ -80,7 +80,7 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 > Prompt: *"Làm `crawl.yml` và `deploy.yml` theo mục 12, deploy GitHub Pages."*
 
 - [x] Viết `crawl.yml` (test → crawl → QA → commit nếu QA đạt → gọi deploy; cảnh báo Telegram nếu có secret) + `deploy.yml` (basePath/URL lấy từ cấu hình Pages)
-- [ ] Bật Pages: Settings → Pages → Source = GitHub Actions; push; chạy tay `crawl`
+- [x] Bật Pages + push: deploy đầu tiên thành công 08/12, https://dangviethieu.github.io/car/
 - [ ] Chạy tay workflow lần đầu → **kiểm tra có bị chặn IP không**
 - [ ] Chạy `/impeccable polish` trước khi công khai
 
@@ -144,7 +144,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 2. **Làm tay:** xác minh `data/config/models.json` (52 mẫu đang `verified: false`), đối chiếu 5 phiên bản ngẫu nhiên (`python crawler/qa.py --sample 5`), đọc điều khoản sử dụng oto.com.vn / bonbanh / chợ tốt.
 3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
 4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
-5. Bước 6: workflows đã viết (08/12). **Làm tay:** bật GitHub Pages (Source = GitHub Actions; repo private cần gói trả phí), push, chạy tay `crawl` để xem có bị chặn IP. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`. Sau đó `/impeccable polish` trước khi công khai.
+5. Bước 6: workflows đã viết (08/12). Pages đã online (https://dangviethieu.github.io/car/). **Làm tay:** chạy tay `crawl` (Actions → crawl → Run workflow) để xem có bị chặn IP. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`. Sau đó `/impeccable polish` trước khi công khai.
 
 **Cách chạy lại trên máy:**
 - Crawler: `.venv/bin/python crawler/main.py` rồi `.venv/bin/python crawler/qa.py`; test: `.venv/bin/pytest -q`.
