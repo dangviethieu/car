@@ -48,6 +48,21 @@ export interface CarModel {
   variants: Variant[];
 }
 
+/** Dữ liệu gọn của một mẫu xe cho danh sách và bộ lọc phía client. */
+export interface ModelLite {
+  id: string;
+  brandId: string;
+  brand: string;
+  name: string;
+  slug: string;
+  minPrice: number;
+  maxPrice: number;
+  body: string | null;
+  segment: string | null;
+  seats: number[];
+  fuels: Fuel[];
+}
+
 export interface ComparePair {
   a: string;
   b: string;

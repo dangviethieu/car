@@ -145,7 +145,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
 4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
 5. ~~Bước 6~~ xong 08/12: https://dangviethieu.github.io/car/. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`.
-6. Theo dõi MỐC ĐÁNH GIÁ 1–2 tuần (crawl ổn định?). Trong lúc chờ, việc code được: sửa đường dẫn `lib/format.ts` trong DESIGN.md → `web/src/lib/format.ts` và bổ sung trang hãng + 404 (`/impeccable document`).
+6. Theo dõi MỐC ĐÁNH GIÁ 1–2 tuần (crawl ổn định?). Trong lúc chờ, việc code được: bổ sung trang hãng + 404 + dòng màu vào DESIGN.md; UI còn thiếu không bị chặn: trả góp, `/khuyen-mai`, sitemap/robots.
 
 **Cách chạy lại trên máy:**
 - Crawler: `.venv/bin/python crawler/main.py` rồi `.venv/bin/python crawler/qa.py`; test: `.venv/bin/pytest -q`.
@@ -155,6 +155,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-08 | Bộ lọc trang chủ (MVP 7.1) | Ngân sách (dùng chung trang mẫu xe, xe vượt ≤10% vẫn hiện, gần ngân sách xếp trước, cột cây số) + kiểu dáng / phân khúc / nhiên liệu / số chỗ (chip `aria-pressed`, OR trong nhóm, AND giữa nhóm). URL `?kieu=&phan-khuc=&nhien-lieu=&cho=`. Chưa lọc: danh sách theo hãng render sẵn (SEO). Di động: khung lọc thu gọn. DESIGN.md thêm mục bộ lọc, sửa đường dẫn format.ts. Còn lại không bị chặn: trả góp, `/khuyen-mai`, sitemap/robots. |
 | 2026-12-08 | Sửa Prado M | Bảng giá chính hãng toyota.com.vn 4/2026 (PDF, tr. 5): 3,46 tỷ = 'Land Cruiser Prado M (các màu khác)'. Thêm `name_fixes` trong aliases.json (sửa tên nguồn ghi sai, có lý do + bằng chứng; cảnh báo khi không còn khớp). `toyota-land-cruiser-cua-so-troi-don` → `toyota-land-cruiser-prado-m`. Land Cruiser giờ 4,58–4,71 tỷ. 80 test pass. |
 | 2026-12-08 | Tách màu sơn | `crawler/colors.py` tách màu khỏi tên phiên bản ('1.8G (Trắng ngọc trai)', 'CVT Top Trắng ngọc trai', 'Đỏ, đen'); parser gộp dòng cùng phiên bản → `Variant.colors` [{name, msrp_vnd}], `msrp_vnd` = màu rẻ nhất; dòng chỉ ghi màu thuộc phiên bản ngay trên (Alphard). 164 → 128 phiên bản; id đổi (vd. `toyota-raize-base`, `toyota-corolla-altis-1-8g`). QA: msrp = màu rẻ nhất, phụ phí màu > 10% cảnh báo, so giá từng màu. Web: dòng 'Màu: … +8 tr', giá cao nhất của mẫu tính cả phụ phí màu. 77 test pass. |
 | 2026-12-08 | Bước 6: chạy thử + polish | crawl trên Actions không bị chặn, QA đạt, tự deploy. Polish: thêm trang hãng `/gia-xe/{hang}/` (bảng giá mọi phiên bản, khoanh được, 2 cột từ md), breadcrumb thống nhất 'Giá xe › Hãng' có link, 404 tiếng Việt kèm danh sách mẫu, trang chủ thêm 'Giá tham khảo' + nguồn, placeholder ngân sách chữ thường, nút So sánh ẩn khi không có gợi ý. Detector sạch. |

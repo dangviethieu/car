@@ -219,7 +219,7 @@ Cả hai nạp qua `next/font/google` với tập ký tự `vietnamese`.
 ### Named Rules
 **The Number-in-Sign-Type Rule.** Mọi con số tiền đứng một mình (giá, ngân sách, chênh lệch) dùng Barlow Semi Condensed 600–700, chữ số đều bề rộng, căn phải trong cột của nó.
 
-**The Vietnamese Money Rule.** Tiền viết theo `lib/format.ts`, không tự định dạng:
+**The Vietnamese Money Rule.** Tiền viết theo `web/src/lib/format.ts`, không tự định dạng:
 - Dưới 1 tỷ: làm tròn đến triệu, phân cách nghìn bằng dấu chấm, hậu tố " triệu" (bản rút gọn " tr"): "458 triệu", "898 triệu". Từ 1 tỷ trở lên thì đổi đơn vị.
 - Từ 1 tỷ: chia cho tỷ, dấu phẩy thập phân kiểu Việt, tối đa 3 chữ số lẻ.
   - Số đứng riêng (ngân sách, khoảng giá): bỏ số 0 thừa: "1,2 tỷ", "1,055 – 1,407 tỷ".
@@ -275,6 +275,13 @@ Vòng tròn 44px, viền 2px `line`, biểu tượng "+" màu `sign`; hover vi�
 - **Error:** câu báo lỗi 13px đậm màu `post`, gắn `aria-describedby`; nhận 100–20.000 triệu.
 - **Select (bộ chọn thêm xe):** ô chọn gốc của trình duyệt, cao 44px, bo `md`, viền `line`, nằm trong khung viền đứt 2px.
 
+### Bộ lọc trang chủ (HomeExplorer)
+- **Bố cục:** desktop cột trái 17rem dính khi cuộn (thanh ngân sách + thẻ lọc), kết quả bên phải. Di động: thanh ngân sách, rồi nút "Lọc theo kiểu dáng, phân khúc…" cao 48px (`aria-expanded`, huy hiệu tròn `sign` đếm số lựa chọn), khung lọc thu gọn mặc định.
+- **Nút lọc (chip):** cao 44px, bo `lg`, viền `line`, nền trắng; hover viền `sign`; đang chọn: nền `sign`, chữ trắng, dấu tích, `aria-pressed`. Mỗi nhóm là `fieldset` có `legend` 13px. Trong nhóm: khớp một trong các lựa chọn; giữa các nhóm: khớp tất cả.
+- **Kết quả:** chưa lọc gì thì giữ danh sách theo hãng (2 cột). Có ngân sách hoặc bộ lọc: một cột, tên kèm hãng, "N mẫu phù hợp" (`aria-live`). Có ngân sách: cột cây số so phiên bản rẻ nhất với ngân sách, gồm cả xe vượt tối đa 10%, xe gần ngân sách nhất lên trước.
+- **Trống:** "Không có mẫu nào khớp mọi điều kiện." + gợi ý + "Bỏ chọn tất cả".
+- **URL:** `?kieu=suv,mpv&phan-khuc=B&nhien-lieu=ev&cho=7` (cùng `?ngan-sach=`) để chia sẻ được.
+
 ### Navigation
 Thanh trên cùng cao 44px nền `sign-deep`, chữ trắng 15px: tên tạm "Giá xe" (Barlow Semi Condensed 700), "Mẫu xe", và "So sánh" căn phải kèm huy hiệu tròn trắng đếm số xe đã khoanh. Hover gạch chân. Breadcrumb 13px trắng trong dải biển, ngăn bằng "›". Có liên kết "Bỏ qua, tới nội dung chính" hiện khi focus.
 
@@ -306,7 +313,7 @@ Thành phần hệ thống, không phải lỗi:
 
 ### Do:
 - **Do** đặt mọi giá kèm "Giá tham khảo", "Cập nhật …" (giờ Việt Nam) và tên miền nguồn có liên kết.
-- **Do** định dạng tiền chỉ qua `vnd()`, `vndRange()`, `deltaTrieu()` trong `lib/format.ts`.
+- **Do** định dạng tiền chỉ qua `vnd()`, `vndRange()`, `deltaTrieu()` trong `web/src/lib/format.ts`.
 - **Do** dùng Barlow Semi Condensed và chữ số đều bề rộng cho mọi con số, căn phải trong cột.
 - **Do** hiện "Chưa tính" / "chưa xác minh" / "Chưa xác minh thời hạn" đúng chỗ con số lẽ ra đứng khi dữ liệu chưa đủ.
 - **Do** giữ vùng chạm tối thiểu 44px và focus nhìn thấy được (3px `sign`, trắng trên nền xanh).

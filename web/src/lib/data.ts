@@ -108,6 +108,22 @@ export function getRivals(model: CarModel, limit = 4): CarModel[] {
     .slice(0, limit);
 }
 
+export function toModelLite(): import("./types").ModelLite[] {
+  return load().models.map((m) => ({
+    id: m.id,
+    brandId: m.brandId,
+    brand: m.brand,
+    name: m.name,
+    slug: m.slug,
+    minPrice: m.minPrice,
+    maxPrice: m.maxPrice,
+    body: m.body,
+    segment: m.segment,
+    seats: [...new Set(m.variants.map((v) => v.seats).filter((s): s is number => s != null))].sort((a, b) => a - b),
+    fuels: m.fuels,
+  }));
+}
+
 export function toLite(): import("./types").VariantLite[] {
   return load().models.flatMap((m) =>
     m.variants.map((v) => ({

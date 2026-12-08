@@ -1,7 +1,8 @@
 import Link from "next/link";
 
+import { HomeExplorer } from "@/components/home-explorer";
 import { ModelList } from "@/components/model-list";
-import { getBrands, getGeneratedAt, getModels } from "@/lib/data";
+import { getBrands, getGeneratedAt, getModels, toModelLite } from "@/lib/data";
 import { dateTimeVN, sourceHost } from "@/lib/format";
 
 export default function Home() {
@@ -20,16 +21,18 @@ export default function Home() {
           </p>
         </div>
       </section>
-      <div className="mx-auto max-w-5xl space-y-6 px-4 py-5">
-        {brands.map((b) => (
-          <section key={b.id} aria-labelledby={`b-${b.id}`}>
-            <h2 id={`b-${b.id}`} className="mb-2 font-sign text-xl font-bold">
-              <Link href={`/gia-xe/${b.id}/`} className="hover:underline">{b.name}</Link>
-            </h2>
-            <ModelList models={b.models} />
-          </section>
-        ))}
-      </div>
+      <HomeExplorer models={toModelLite()}>
+        <div className="space-y-6">
+          {brands.map((b) => (
+            <section key={b.id} aria-labelledby={`b-${b.id}`}>
+              <h3 id={`b-${b.id}`} className="mb-2 font-sign text-xl font-bold">
+                <Link href={`/gia-xe/${b.id}/`} className="hover:underline">{b.name}</Link>
+              </h3>
+              <ModelList models={b.models} />
+            </section>
+          ))}
+        </div>
+      </HomeExplorer>
     </main>
   );
 }
