@@ -40,7 +40,12 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
   const fallback = [model.variants[0].id, ...rivals.slice(0, 2).map((r) => r.variants[0].id)];
 
   const specRows: [string, string][] = [
-    ["Kiểu dáng", model.body ? BODY_LABEL[model.body] ?? model.body : "Chưa có"],
+    [
+      "Kiểu dáng",
+      [...new Set(model.variants.map((v) => v.body).filter((b): b is string => b != null))]
+        .map((b) => BODY_LABEL[b] ?? b)
+        .join(" / ") || "Chưa có",
+    ],
     ["Phân khúc", model.segment ? `Hạng ${model.segment}` : "Không xếp hạng"],
     ["Số chỗ", [...new Set(model.variants.map((v) => v.seats).filter(Boolean))].join(" / ") || "Chưa có"],
     ["Nhiên liệu", model.fuels.map((f) => FUEL_LABEL[f]).join(" / ") || "Chưa có"],

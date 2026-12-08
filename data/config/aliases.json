@@ -1,5 +1,5 @@
 {
-  "_doc": "Ánh xạ tên xe giữa các nguồn -> id. brands/models: key là id chuẩn. aliases so khớp không phân biệt hoa thường, dấu, khoảng trắng, gạch nối. variants: {slug: [alias...]} tùy chọn; phiên bản không khai báo sẽ được slugify. name_fixes: {brand: [{from, to, reason}]} sửa tên nguồn ghi sai, khớp nguyên dòng tên trước khi tách mẫu/phiên bản; ghi rõ bằng chứng trong reason.",
+  "_doc": "Ánh xạ tên xe giữa các nguồn -> id. brands/models: key là id chuẩn. aliases so khớp không phân biệt hoa thường, dấu, khoảng trắng, gạch nối. variants: {slug: [alias...]} tùy chọn; phiên bản không khai báo sẽ được slugify. name_fixes: {brand: [{from, to, reason}]} sửa tên nguồn ghi sai, khớp nguyên dòng tên trước khi tách mẫu/phiên bản; ghi rõ bằng chứng trong reason. skip_patterns: {brand: [{pattern, reason}]} bỏ dòng không phải xe du lịch bán lẻ (regex, không phân biệt hoa thường). require_brand: true cho mẫu tên chỉ là số (Mazda 2, MG 5, Peugeot 2008): chỉ khớp khi có tên hãng đi kèm.",
   "brands": {
     "vinfast": {
       "name": "VinFast",
@@ -20,6 +20,56 @@
     },
     "honda": {
       "name": "Honda",
+      "aliases": []
+    },
+    "kia": {
+      "name": "Kia",
+      "aliases": [
+        "KIA"
+      ]
+    },
+    "mazda": {
+      "name": "Mazda",
+      "aliases": []
+    },
+    "mitsubishi": {
+      "name": "Mitsubishi",
+      "aliases": []
+    },
+    "ford": {
+      "name": "Ford",
+      "aliases": []
+    },
+    "suzuki": {
+      "name": "Suzuki",
+      "aliases": []
+    },
+    "mg": {
+      "name": "MG",
+      "aliases": []
+    },
+    "byd": {
+      "name": "BYD",
+      "aliases": []
+    },
+    "nissan": {
+      "name": "Nissan",
+      "aliases": []
+    },
+    "peugeot": {
+      "name": "Peugeot",
+      "aliases": []
+    },
+    "subaru": {
+      "name": "Subaru",
+      "aliases": []
+    },
+    "isuzu": {
+      "name": "Isuzu",
+      "aliases": []
+    },
+    "lexus": {
+      "name": "Lexus",
       "aliases": []
     }
   },
@@ -308,6 +358,420 @@
       "brand": "honda",
       "name": "HR-V",
       "aliases": []
+    },
+    "kia-morning": {
+      "brand": "kia",
+      "name": "Morning",
+      "aliases": []
+    },
+    "kia-soluto": {
+      "brand": "kia",
+      "name": "Soluto",
+      "aliases": []
+    },
+    "kia-sonet": {
+      "brand": "kia",
+      "name": "Sonet",
+      "aliases": []
+    },
+    "kia-seltos": {
+      "brand": "kia",
+      "name": "Seltos",
+      "aliases": []
+    },
+    "kia-k3": {
+      "brand": "kia",
+      "name": "K3",
+      "aliases": []
+    },
+    "kia-carens": {
+      "brand": "kia",
+      "name": "Carens",
+      "aliases": []
+    },
+    "kia-carens-clavis": {
+      "brand": "kia",
+      "name": "Carens Clavis",
+      "aliases": []
+    },
+    "kia-sportage": {
+      "brand": "kia",
+      "name": "Sportage",
+      "aliases": []
+    },
+    "kia-k5": {
+      "brand": "kia",
+      "name": "K5",
+      "aliases": []
+    },
+    "kia-sorento": {
+      "brand": "kia",
+      "name": "Sorento",
+      "aliases": [
+        "New Sorento"
+      ]
+    },
+    "kia-carnival": {
+      "brand": "kia",
+      "name": "Carnival",
+      "aliases": []
+    },
+    "mazda-2": {
+      "brand": "mazda",
+      "name": "2",
+      "aliases": [
+        "New Mazda 2",
+        "Mazda2"
+      ],
+      "require_brand": true
+    },
+    "mazda-3": {
+      "brand": "mazda",
+      "name": "3",
+      "aliases": [
+        "New Mazda 3",
+        "Mazda3"
+      ],
+      "require_brand": true
+    },
+    "mazda-6": {
+      "brand": "mazda",
+      "name": "6",
+      "aliases": [
+        "Mazda6"
+      ],
+      "require_brand": true
+    },
+    "mazda-cx-3": {
+      "brand": "mazda",
+      "name": "CX-3",
+      "aliases": []
+    },
+    "mazda-cx-30": {
+      "brand": "mazda",
+      "name": "CX-30",
+      "aliases": []
+    },
+    "mazda-cx-5": {
+      "brand": "mazda",
+      "name": "CX-5",
+      "aliases": []
+    },
+    "mazda-cx-8": {
+      "brand": "mazda",
+      "name": "CX-8",
+      "aliases": [
+        "New Mazda CX-8"
+      ]
+    },
+    "mitsubishi-attrage": {
+      "brand": "mitsubishi",
+      "name": "Attrage",
+      "aliases": []
+    },
+    "mitsubishi-xforce": {
+      "brand": "mitsubishi",
+      "name": "Xforce",
+      "aliases": []
+    },
+    "mitsubishi-xpander": {
+      "brand": "mitsubishi",
+      "name": "Xpander",
+      "aliases": []
+    },
+    "mitsubishi-xpander-cross": {
+      "brand": "mitsubishi",
+      "name": "Xpander Cross",
+      "aliases": []
+    },
+    "mitsubishi-destinator": {
+      "brand": "mitsubishi",
+      "name": "Destinator",
+      "aliases": []
+    },
+    "mitsubishi-pajero-sport": {
+      "brand": "mitsubishi",
+      "name": "Pajero Sport",
+      "aliases": []
+    },
+    "mitsubishi-triton": {
+      "brand": "mitsubishi",
+      "name": "Triton",
+      "aliases": []
+    },
+    "ford-territory": {
+      "brand": "ford",
+      "name": "Territory",
+      "aliases": []
+    },
+    "ford-everest": {
+      "brand": "ford",
+      "name": "Everest",
+      "aliases": []
+    },
+    "ford-ranger": {
+      "brand": "ford",
+      "name": "Ranger",
+      "aliases": []
+    },
+    "ford-ranger-raptor": {
+      "brand": "ford",
+      "name": "Ranger Raptor",
+      "aliases": []
+    },
+    "ford-transit": {
+      "brand": "ford",
+      "name": "Transit",
+      "aliases": []
+    },
+    "ford-mustang-mach-e": {
+      "brand": "ford",
+      "name": "Mustang Mach-E",
+      "aliases": []
+    },
+    "suzuki-swift": {
+      "brand": "suzuki",
+      "name": "Swift",
+      "aliases": []
+    },
+    "suzuki-ertiga": {
+      "brand": "suzuki",
+      "name": "Ertiga",
+      "aliases": [
+        "Hybrid Ertiga"
+      ]
+    },
+    "suzuki-xl7": {
+      "brand": "suzuki",
+      "name": "XL7",
+      "aliases": []
+    },
+    "suzuki-vitara": {
+      "brand": "suzuki",
+      "name": "Vitara",
+      "aliases": []
+    },
+    "suzuki-jimny": {
+      "brand": "suzuki",
+      "name": "Jimny",
+      "aliases": []
+    },
+    "mg-5": {
+      "brand": "mg",
+      "name": "5",
+      "aliases": [
+        "MG5",
+        "New MG 5",
+        "New MG5"
+      ],
+      "require_brand": true
+    },
+    "mg-zs": {
+      "brand": "mg",
+      "name": "ZS",
+      "aliases": []
+    },
+    "mg-hs": {
+      "brand": "mg",
+      "name": "HS",
+      "aliases": []
+    },
+    "mg-rx5": {
+      "brand": "mg",
+      "name": "RX5",
+      "aliases": []
+    },
+    "mg-g50": {
+      "brand": "mg",
+      "name": "G50",
+      "aliases": []
+    },
+    "mg-7": {
+      "brand": "mg",
+      "name": "7",
+      "aliases": [
+        "MG7"
+      ],
+      "require_brand": true
+    },
+    "mg-4": {
+      "brand": "mg",
+      "name": "4",
+      "aliases": [
+        "MG4"
+      ],
+      "require_brand": true
+    },
+    "mg-cyberster": {
+      "brand": "mg",
+      "name": "Cyberster",
+      "aliases": []
+    },
+    "byd-dolphin": {
+      "brand": "byd",
+      "name": "Dolphin",
+      "aliases": []
+    },
+    "byd-atto-2": {
+      "brand": "byd",
+      "name": "Atto 2",
+      "aliases": []
+    },
+    "byd-atto-3": {
+      "brand": "byd",
+      "name": "Atto 3",
+      "aliases": []
+    },
+    "byd-seal-5": {
+      "brand": "byd",
+      "name": "Seal 5",
+      "aliases": []
+    },
+    "byd-seal": {
+      "brand": "byd",
+      "name": "Seal",
+      "aliases": []
+    },
+    "byd-sealion-6": {
+      "brand": "byd",
+      "name": "Sealion 6",
+      "aliases": []
+    },
+    "byd-m6": {
+      "brand": "byd",
+      "name": "M6",
+      "aliases": []
+    },
+    "byd-m9": {
+      "brand": "byd",
+      "name": "M9",
+      "aliases": []
+    },
+    "byd-han": {
+      "brand": "byd",
+      "name": "Han",
+      "aliases": []
+    },
+    "nissan-almera": {
+      "brand": "nissan",
+      "name": "Almera",
+      "aliases": []
+    },
+    "nissan-kicks-e-power": {
+      "brand": "nissan",
+      "name": "Kicks e-Power",
+      "aliases": []
+    },
+    "nissan-navara": {
+      "brand": "nissan",
+      "name": "Navara",
+      "aliases": []
+    },
+    "peugeot-2008": {
+      "brand": "peugeot",
+      "name": "2008",
+      "aliases": [],
+      "require_brand": true
+    },
+    "peugeot-3008": {
+      "brand": "peugeot",
+      "name": "3008",
+      "aliases": [
+        "New Peugeot 3008"
+      ],
+      "require_brand": true
+    },
+    "peugeot-408": {
+      "brand": "peugeot",
+      "name": "408",
+      "aliases": [],
+      "require_brand": true
+    },
+    "peugeot-5008": {
+      "brand": "peugeot",
+      "name": "5008",
+      "aliases": [],
+      "require_brand": true
+    },
+    "peugeot-traveller": {
+      "brand": "peugeot",
+      "name": "Traveller",
+      "aliases": []
+    },
+    "subaru-crosstrek": {
+      "brand": "subaru",
+      "name": "Crosstrek",
+      "aliases": []
+    },
+    "subaru-forester": {
+      "brand": "subaru",
+      "name": "Forester",
+      "aliases": []
+    },
+    "subaru-outback": {
+      "brand": "subaru",
+      "name": "Outback",
+      "aliases": []
+    },
+    "subaru-wrx": {
+      "brand": "subaru",
+      "name": "WRX",
+      "aliases": []
+    },
+    "subaru-brz": {
+      "brand": "subaru",
+      "name": "BRZ",
+      "aliases": []
+    },
+    "isuzu-d-max": {
+      "brand": "isuzu",
+      "name": "D-Max",
+      "aliases": []
+    },
+    "isuzu-mu-x": {
+      "brand": "isuzu",
+      "name": "mu-X",
+      "aliases": []
+    },
+    "lexus-is": {
+      "brand": "lexus",
+      "name": "IS",
+      "aliases": []
+    },
+    "lexus-es": {
+      "brand": "lexus",
+      "name": "ES",
+      "aliases": []
+    },
+    "lexus-ls": {
+      "brand": "lexus",
+      "name": "LS",
+      "aliases": []
+    },
+    "lexus-nx": {
+      "brand": "lexus",
+      "name": "NX",
+      "aliases": []
+    },
+    "lexus-rx": {
+      "brand": "lexus",
+      "name": "RX",
+      "aliases": []
+    },
+    "lexus-gx": {
+      "brand": "lexus",
+      "name": "GX",
+      "aliases": []
+    },
+    "lexus-lx": {
+      "brand": "lexus",
+      "name": "LX",
+      "aliases": []
+    },
+    "lexus-lm": {
+      "brand": "lexus",
+      "name": "LM",
+      "aliases": []
     }
   },
   "name_fixes": {
@@ -316,6 +780,20 @@
         "from": "Toyota Land Cruiser Cửa sổ trời đơn",
         "to": "Toyota Land Cruiser Prado M",
         "reason": "oto.com.vn thiếu chữ 'Prado'. Bảng giá chính hãng toyota.com.vn tháng 4/2026 (Bảng-giá-Apr'26.pdf, tr. 5): 3.460.000.000 VNĐ = 'Land Cruiser Prado M (các màu khác)'; Land Cruiser (LC300) là 4.580.000.000 VNĐ."
+      }
+    ]
+  },
+  "skip_patterns": {
+    "mitsubishi": [
+      {
+        "pattern": "khách hàng dự án",
+        "reason": "xe bán theo dự án / xe chở tiền, không bán lẻ"
+      }
+    ],
+    "suzuki": [
+      {
+        "pattern": "carry",
+        "reason": "Super Carry: xe tải nhẹ / van chở hàng, ngoài phạm vi xe du lịch"
       }
     ]
   }

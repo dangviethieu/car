@@ -493,6 +493,742 @@
       "verified": false,
       "source_url": null,
       "evidence": "nháp, chưa có nguồn: cần xác minh từ trang chính hãng"
+    },
+    "kia-morning": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-soluto": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-sonet": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-seltos": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-k3": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-carens": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-carens-clavis": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-sportage": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-k5": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "kia-sorento": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "2\\.2d",
+          "fuel": "diesel"
+        }
+      ]
+    },
+    "kia-carnival": {
+      "body": "mpv",
+      "seats": 8,
+      "segment": "E",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "7s\\b",
+          "seats": 7
+        },
+        {
+          "match": "8s\\b",
+          "seats": 8
+        }
+      ]
+    },
+    "mazda-2": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "^sport\\b",
+          "body": "hatchback"
+        }
+      ]
+    },
+    "mazda-3": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "^sport\\b",
+          "body": "hatchback"
+        }
+      ]
+    },
+    "mazda-6": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mazda-cx-3": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mazda-cx-30": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mazda-cx-5": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mazda-cx-8": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-attrage": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-xforce": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-xpander": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-xpander-cross": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-destinator": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mitsubishi-pajero-sport": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "gasoline",
+          "fuel": "gasoline"
+        }
+      ]
+    },
+    "mitsubishi-triton": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "ford-territory": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "ford-everest": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "ford-ranger": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "ford-ranger-raptor": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "3\\.0l",
+          "fuel": "gasoline"
+        }
+      ]
+    },
+    "ford-transit": {
+      "body": "van",
+      "seats": 16,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "ford-mustang-mach-e": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "suzuki-swift": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "suzuki-ertiga": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "suzuki-xl7": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "suzuki-vitara": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "suzuki-jimny": {
+      "body": "suv",
+      "seats": 4,
+      "segment": "A",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-5": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-zs": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-hs": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-rx5": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-g50": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-7": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-4": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "mg-cyberster": {
+      "body": null,
+      "seats": 2,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-dolphin": {
+      "body": "hatchback",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-atto-2": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-atto-3": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-seal-5": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-seal": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-sealion-6": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-m6": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-m9": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "byd-han": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "ev",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "nissan-almera": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "nissan-kicks-e-power": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "nissan-navara": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "peugeot-2008": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "B",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "peugeot-3008": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "peugeot-408": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "peugeot-5008": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "peugeot-traveller": {
+      "body": "mpv",
+      "seats": 7,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "subaru-crosstrek": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "subaru-forester": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "subaru-outback": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "subaru-wrx": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "C",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "subaru-brz": {
+      "body": null,
+      "seats": 4,
+      "segment": null,
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "isuzu-d-max": {
+      "body": "pickup",
+      "seats": 5,
+      "segment": null,
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "isuzu-mu-x": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "D",
+      "fuel": "diesel",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-is": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "\\d{3}h\\b",
+          "fuel": "hybrid"
+        }
+      ]
+    },
+    "lexus-es": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "E",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn",
+      "variant_overrides": [
+        {
+          "match": "\\d{3}h\\b",
+          "fuel": "hybrid"
+        }
+      ]
+    },
+    "lexus-ls": {
+      "body": "sedan",
+      "seats": 5,
+      "segment": "F",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-nx": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "D",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-rx": {
+      "body": "suv",
+      "seats": 5,
+      "segment": "E",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-gx": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "E",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-lx": {
+      "body": "suv",
+      "seats": 7,
+      "segment": "F",
+      "fuel": "gasoline",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
+    },
+    "lexus-lm": {
+      "body": "mpv",
+      "seats": 6,
+      "segment": "F",
+      "fuel": "hybrid",
+      "verified": false,
+      "source_url": null,
+      "evidence": "nháp: kiến thức chung về xe bán tại VN, chưa đối chiếu nguồn"
     }
   }
 }

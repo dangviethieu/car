@@ -46,6 +46,7 @@ class Model:
     brand_id: str
     name: str
     variants: dict[str, str] = field(default_factory=dict)  # compact alias -> variant slug
+    require_brand: bool = False  # chỉ khớp khi tên có kèm hãng (xem aliases.json)
 
 
 @dataclass(frozen=True)
@@ -62,6 +63,8 @@ class Normalizer:
         self._model_keys: dict[str, dict[str, str]] = {}  # brand_id -> {compact alias: model_id}
         # brand_id -> {compact tên sai của nguồn: tên đúng}. Xem aliases.json "name_fixes".
         self.name_fixes: dict[str, dict[str, str]] = {}
+        # brand_id -> regex các dòng không phải xe bán lẻ (xe dự án, xe chuyên dụng). Xem "skip_patterns".
+        self.skip_patterns: dict[str, list[re.Pattern[str]]] = {}
 
         for brand_id, b in config["brands"].items():
             self._check_id(brand_id)
@@ -82,9 +85,16 @@ class Normalizer:
                 self._check_id(slug)
                 for alias in [slug, *aliases]:
                     self._register(variants, compact_key(alias), slug, f"variant of {model_id}")
-            self.models[model_id] = Model(model_id, brand_id, m["name"], variants)
+            self.models[model_id] = Model(model_id, brand_id, m["name"], variants, bool(m.get("require_brand")))
             keys = self._model_keys[brand_id]
-            for alias in [m["name"], model_id.removeprefix(brand_id + "-"), *m.get("aliases", [])]:
+            if m.get("require_brand"):
+                # Tên mẫu chỉ là số ("2", "5", "2008") dễ trùng phần đầu tên phiên bản ("2.0 Premium"):
+                # chỉ khớp khi đi kèm tên hãng ("Mazda 2", "MG5") hoặc alias ghi đủ.
+                names = [f'{b["name"]} {m["name"]}' for b in [config["brands"][brand_id]]]
+                names += m.get("aliases", [])
+            else:
+                names = [m["name"], model_id.removeprefix(brand_id + "-"), *m.get("aliases", [])]
+            for alias in names:
                 self._register(keys, compact_key(alias), model_id, f"model of {brand_id}")
 
         for brand_id, fixes in config.get("name_fixes", {}).items():
@@ -93,6 +103,11 @@ class Normalizer:
             table = self.name_fixes.setdefault(brand_id, {})
             for f in fixes:
                 self._register(table, compact_key(f["from"]), f["to"], f"name_fix of {brand_id}")
+
+        for brand_id, patterns in config.get("skip_patterns", {}).items():
+            if brand_id not in self.brands:
+                raise ValueError(f"skip_patterns: brand {brand_id!r} không tồn tại")
+            self.skip_patterns[brand_id] = [re.compile(p["pattern"], re.I) for p in patterns]
 
     @staticmethod
     def _check_id(value: str) -> None:
@@ -133,7 +148,9 @@ class Normalizer:
     def _match_model(self, brand_id: str, key: str, raw: str) -> str:
         keys = self._model_keys[brand_id]
         brand_prefix = compact_key(self.brands[brand_id].name)
-        for candidate in (key, key.removeprefix(brand_prefix), key.removeprefix(brand_id.replace("-", ""))):
+        # brand_prefix + key: mẫu require_brand chỉ đăng ký tên có kèm hãng ("mazda2")
+        for candidate in (key, key.removeprefix(brand_prefix), key.removeprefix(brand_id.replace("-", "")),
+                          brand_prefix + key):
             if candidate in keys:
                 return keys[candidate]
         raise UnknownNameError(f"mẫu chưa biết của {brand_id}: {raw!r}")
@@ -141,6 +158,9 @@ class Normalizer:
     def fix_name(self, brand_id: str, text: str) -> str:
         """Sửa tên nguồn ghi sai (khớp nguyên dòng, bỏ qua hoa thường/dấu/khoảng trắng)."""
         return self.name_fixes.get(brand_id, {}).get(compact_key(text), text)
+
+    def skip_row(self, brand_id: str, text: str) -> bool:
+        return any(p.search(text) for p in self.skip_patterns.get(brand_id, []))
 
     def split_model_variant(self, brand_id: str, text: str) -> tuple[str, str] | None:
         """'VinFast VF 8 Eco' -> ('vinfast-vf8', 'Eco'); không khớp mẫu nào -> None.
@@ -157,12 +177,20 @@ class Normalizer:
                 start = i
                 break
         keys = self._model_keys[brand_id]
-        for end in range(len(words), start, -1):
-            model_id = keys.get("".join(words[start:end]))
-            if model_id:
-                rest = text[tokens[end - 1].end():] if end < len(tokens) else ""
-                return model_id, rest.strip(" \t\xa0-–:,")
-        return None
+        best: tuple[int, str] | None = None
+        # Thử cả khi bỏ tên hãng (start) lẫn giữ tên hãng (0, cho mẫu require_brand): lấy khớp dài nhất.
+        for s in {start, 0}:
+            for end in range(len(words), s, -1):
+                model_id = keys.get("".join(words[s:end]))
+                if model_id:
+                    if best is None or end > best[0]:
+                        best = (end, model_id)
+                    break
+        if best is None:
+            return None
+        end, model_id = best
+        rest = text[tokens[end - 1].end():] if end < len(tokens) else ""
+        return model_id, rest.strip(" \t\xa0-–:,")
 
     def variant_id(self, model_id: str, raw_variant: str) -> str:
         """Ghép id phiên bản. Dùng alias nếu có, không thì slugify tên phiên bản."""

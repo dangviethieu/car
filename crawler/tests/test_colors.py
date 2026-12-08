@@ -13,6 +13,9 @@ from crawler.colors import OTHER_COLORS, split_color
     ("Legender 2.4AT 4x2 (2 tông màu)", ("Legender 2.4AT 4x2", "2 tông màu")),
     ("Đỏ, đen", ("", "Đỏ, đen")),
     ("màu bạc", ("", "Bạc")),
+    ("1 tông màu", ("", "1 tông màu")),
+    ("Hybrid 1 tông màu", ("Hybrid", "1 tông màu")),
+    ("Territory Platinum 1.5AT Màu Xanh", ("Territory Platinum 1.5AT", "Xanh")),
 ])
 def test_split_color(text, expected):
     assert split_color(text) == expected

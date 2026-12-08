@@ -103,7 +103,8 @@ def test_invalid_ids_rejected():
 def test_config_file_ids_valid(n):
     # Mọi model id trong aliases.json đều đúng dạng và resolve được từ tên hiển thị.
     for model_id, m in n.models.items():
-        assert n.model_id(m.name, brand=m.brand_id) == model_id
+        if not m.require_brand:
+            assert n.model_id(m.name, brand=m.brand_id) == model_id
         assert n.model_id(f"{n.brands[m.brand_id].name} {m.name}") == model_id
 
 
@@ -115,3 +116,12 @@ def test_name_fix_matches_whole_name_loosely():
     })
     assert n.fix_name("toyota", "toyota land cruiser  cua so troi don") == "Toyota Land Cruiser Prado M"
     assert n.fix_name("toyota", "Toyota Land Cruiser LC300") == "Toyota Land Cruiser LC300"
+
+
+def test_require_brand_numeric_model_names(n):
+    # "2.0 Premium" (phiên bản của CX-30) không được khớp thành Mazda 2
+    assert n.split_model_variant("mazda", "2.0 Premium") is None
+    assert n.split_model_variant("mazda", "New Mazda 2") == ("mazda-2", "")
+    assert n.split_model_variant("mazda", "Mazda CX-30 2.0 Premium") == ("mazda-cx-30", "2.0 Premium")
+    assert n.split_model_variant("mg", "MG7 1.5T Luxury") == ("mg-7", "1.5T Luxury")
+    assert n.split_model_variant("mg", "MG 5 1.5L MT 2024") == ("mg-5", "1.5L MT 2024")

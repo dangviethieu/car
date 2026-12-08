@@ -41,14 +41,27 @@ BRAND_SLUGS = {
     "toyota": "toyota",
     "hyundai": "hyundai",
     "honda": "honda",
+    "kia": "kia",
+    "mazda": "mazda",
+    "mitsubishi": "mitsubishi",
+    "ford": "ford",
+    "suzuki": "suzuki",
+    "mg": "mg",
+    "byd": "byd",
+    "nissan": "nissan",
+    "peugeot": "peugeot",
+    "subaru": "subaru",
+    "isuzu": "isuzu",
+    "lexus": "lexus",
 }
 
-_PRICE_VND = re.compile(r"^\d{1,3}(?:\.\d{3})+$")          # 1.079.000.000
-_PRICE_MILLION = re.compile(r"^\d{1,3}(?:[.,]\d{3})*$")    # 510 | 1.320 | 1,069
+_PRICE = re.compile(r"^\d{1,3}(?:[.,]\d{3})*$")  # 510 | 1.320 | 1,069 | 1.079.000.000
 _LINE_BREAK = re.compile(r"<br\s*/?>|</p>|</li>|</div>", re.I)
-_SPACES = re.compile(r"[ \t\r\n\xa0]+")
+_CURRENCY_SUFFIX = re.compile(r"(?:vnđ|vnd|đồng|đ)$", re.I)  # "659.000.000đ"
+_SPACES = re.compile(r"[ \t\r\n\xa0\u200b\ufeff]+")  # cả ký tự trắng vô hình (Kia "7S\u200b")
 HEADER_SEARCH_ROWS = 3
 MAX_BAD_ROW_RATIO = 0.3
+MAX_NO_PRICE_RATIO = 0.6  # nhiều hơn thế: có thể trang đổi cách hiện giá
 
 
 class ParseError(RuntimeError):
@@ -118,7 +131,10 @@ def _group_colors(rows: list[_Row], normalizer: Normalizer, **common) -> dict[st
             for r in sorted(rs, key=lambda r: r.price):
                 name = r.color or OTHER_COLORS
                 if name in seen:
-                    raise ParseError(f"màu {name!r} lặp trong phiên bản {vid!r} (dòng {r.raw!r})")
+                    # Nguồn ghi trùng tên màu với giá khác (vd. Suzuki XL7 "1 tông màu" hai lần):
+                    # giữ dòng rẻ hơn, cảnh báo để người sửa bằng name_fixes.
+                    log.warning("%s: màu %r lặp trong %s, bỏ dòng %r (%d)", SOURCE, name, vid, r.raw, r.price)
+                    continue
                 seen.add(name)
                 colors.append(ColorOption(name=name, msrp_vnd=r.price))
         elif len(rs) > 1:
@@ -176,30 +192,40 @@ def _expand_rows(rows: list[LexborNode]) -> list[list[_Cell]]:
     return out
 
 
-def _find_table(tree: LexborHTMLParser) -> tuple[LexborNode, int, int]:
-    """Trả về (bảng, chỉ số dòng tiêu đề cột, hệ số đơn vị giá)."""
+def _find_table(tree: LexborHTMLParser) -> tuple[LexborNode, int]:
+    """Trả về (bảng, chỉ số dòng tiêu đề cột)."""
     for table in tree.css("#carprice-content table") or tree.css("table"):
         for idx, tr in enumerate(table.css("tr")[:HEADER_SEARCH_ROWS]):
             cells = tr.css("td,th")
             texts = [_cell_text(c).lower() for c in cells]
             # Ô tiêu đề cột giá ngắn và bắt đầu bằng "Giá" (tránh nhầm với ô ưu đãi "… giá trị xe")
-            if len(cells) < 2 or not any(t.startswith("giá") and len(t) <= 40 for t in texts):
-                continue
-            header = " ".join(texts)
-            if "triệu" in header:
-                return table, idx, 1_000_000
-            if "vnđ" in header or "vnd" in header or "đồng" in header:
-                return table, idx, 1
-            raise ParseError(f"không nhận ra đơn vị giá trong tiêu đề cột: {header!r}")
+            if len(cells) >= 2 and any(t.startswith("giá") and len(t) <= 40 for t in texts):
+                return table, idx
     raise ParseError("không tìm thấy bảng giá (dòng tiêu đề cột chứa 'Giá')")
 
 
-def _parse_price(text: str, unit: int) -> int | None:
-    text = text.replace(" ", "")
-    pattern = _PRICE_MILLION if unit == 1_000_000 else _PRICE_VND
-    if not pattern.match(text):
+def _parse_price(text: str) -> int | None:
+    """Đọc giá, suy đơn vị từ độ lớn con số (tiêu đề cột của nguồn hay ghi sai đơn vị).
+
+    "510", "1.320", "8,950" (< 100.000) -> triệu đồng.
+    "599.000.000", "928.000.000đ" (>= 100 triệu) -> đồng.
+    Khoảng giữa (vd. "1.234.567") không phải giá xe -> None.
+    """
+    text = _CURRENCY_SUFFIX.sub("", text.replace(" ", ""))
+    if not _PRICE.match(text):
         return None
-    return int(re.sub(r"[.,]", "", text)) * unit
+    n = int(re.sub(r"[.,]", "", text))
+    if 0 < n < 100_000:
+        return n * 1_000_000
+    if n >= 100_000_000:
+        return n
+    return None
+
+
+def _no_price(cells: list[_Cell]) -> bool:
+    """Dòng có tên nhưng nguồn không ghi giá ("Liên hệ" hoặc ô trống): bỏ qua, không phải lỗi."""
+    rest = [c.text.strip().lower() for c in cells[1:]]
+    return any(t == "liên hệ" for t in rest) or (bool(cells[0].text) and not any(rest))
 
 
 def parse(
@@ -211,23 +237,27 @@ def parse(
     fetched_at: datetime,
 ) -> ParseResult:
     tree = LexborHTMLParser(html)
-    table, header_idx, unit = _find_table(tree)
+    table, header_idx = _find_table(tree)
     rows = _expand_rows(table.css("tr"))[header_idx + 1:]
     brand_name = normalizer.brands[brand_id].name
 
     parsed: list[_Row] = []
     unmatched: list[str] = []
     bad_rows: list[str] = []
+    no_price: list[str] = []
+    skipped: list[str] = []
     group_model: str | None = None
     used_fixes: set[str] = set()
 
     for cells in rows:
         if not cells:
             continue
-        price_idx = next((i for i, c in enumerate(cells) if i > 0 and _parse_price(c.text, unit)), None)
+        price_idx = next((i for i, c in enumerate(cells) if i > 0 and _parse_price(c.text)), None)
         if price_idx is None:
             own = [c for c in cells if not c.carried]
-            if len(own) == 1:  # tiêu đề nhóm (bỏ qua ô rowspan lỡ kéo xuống)
+            if len(own) > 1 and _no_price(cells):
+                no_price.append(cells[0].text)
+            elif len(own) == 1:  # tiêu đề nhóm (bỏ qua ô rowspan lỡ kéo xuống)
                 split = normalizer.split_model_variant(brand_id, own[0].text)
                 group_model = split[0] if split and not split[1] else None
             else:
@@ -239,7 +269,10 @@ def parse(
         if fixed != name:
             used_fixes.add(fixed)
             name = fixed
-        price = _parse_price(cells[price_idx].text, unit)
+        if normalizer.skip_row(brand_id, name):
+            skipped.append(name)
+            continue
+        price = _parse_price(cells[price_idx].text)
         promo = [ln for c in cells[price_idx + 1:] for ln in _cell_lines(c.node)]
 
         split = normalizer.split_model_variant(brand_id, name)
@@ -261,11 +294,17 @@ def parse(
         parsed, normalizer, brand=brand_name, sources=[source_url], fetched_at=fetched_at
     )
 
-    total = len(variants) + len(unmatched) + len(bad_rows)
+    total = len(parsed) + len(unmatched) + len(bad_rows) + len(no_price)
     if not variants:
         raise ParseError(f"không tách được phiên bản nào (dòng lỗi: {bad_rows[:5]}, chưa khớp: {unmatched[:5]})")
     if len(bad_rows) / total > MAX_BAD_ROW_RATIO:
         raise ParseError(f"{len(bad_rows)}/{total} dòng không đọc được giá: {bad_rows[:5]}")
+    if len(no_price) / total > MAX_NO_PRICE_RATIO:
+        raise ParseError(f"{len(no_price)}/{total} dòng không có giá ('Liên hệ'): {no_price[:5]}")
+    if no_price:
+        log.info("%s %s: %d dòng không có giá, bỏ qua: %s", SOURCE, brand_id, len(no_price), no_price)
+    if skipped:
+        log.info("%s %s: bỏ qua theo skip_patterns: %s", SOURCE, brand_id, skipped)
     for b in bad_rows:
         log.warning("%s %s: bỏ qua dòng %r", SOURCE, brand_id, b)
     for to in set(normalizer.name_fixes.get(brand_id, {}).values()) - used_fixes:

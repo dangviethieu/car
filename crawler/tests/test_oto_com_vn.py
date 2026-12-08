@@ -67,7 +67,7 @@ def test_price_format_change_fails(vinfast_html):
     broken = vinfast_html
     for price in ["898.000.000", "1.079.000.000", "646.000.000", "699.000.000", "740.000.000",
                   "830.000.000", "850.000.000", "285.000.000", "296.000.000", "1.348.000.000"]:
-        broken = broken.replace(f">{price}<", ">Liên hệ<")
+        broken = broken.replace(f">{price}<", ">Đang cập nhật<")
     with pytest.raises(ParseError, match="không đọc được giá"):
         run_parse(broken)
 
@@ -166,9 +166,23 @@ def test_inline_break_not_glued_and_group_fallback():
     assert {"honda-cr-v-g", "honda-accord-base"} <= honda  # "New CR-V G", "Accord"
 
 
-def test_unknown_price_unit_fails(vinfast_html):
-    with pytest.raises(ParseError, match="đơn vị giá"):
-        run_parse(vinfast_html.replace("Giá bán lẻ (VNĐ)", "Giá bán lẻ (USD)"))
+@pytest.mark.parametrize("text,expected", [
+    ("510", 510_000_000), ("1.320", 1_320_000_000), ("8,950", 8_950_000_000),   # triệu
+    ("599.000.000", 599_000_000), ("928.000.000đ", 928_000_000),               # đồng
+    ("1.234.567", None), ("Liên hệ", None), ("", None),
+])
+def test_price_unit_inferred_from_magnitude(text, expected):
+    assert oto_com_vn._parse_price(text) == expected
+
+
+def test_many_contact_rows_fail(vinfast_html):
+    broken = vinfast_html
+    for price in ["898.000.000", "1.079.000.000", "646.000.000", "699.000.000", "740.000.000", "830.000.000",
+                  "850.000.000", "285.000.000", "296.000.000", "1.348.000.000", "1.529.000.000", "496.000.000",
+                  "188.000.000", "268.000.000", "286.000.000"]:
+        broken = broken.replace(f">{price}<", ">Liên hệ<")
+    with pytest.raises(ParseError, match="không có giá"):
+        run_parse(broken)
 
 
 def test_dash_only_promo_cell_is_empty():
@@ -188,3 +202,47 @@ def test_unused_name_fix_warns(caplog):
     with caplog.at_level("WARNING"):
         parse(html, brand_id="toyota", normalizer=normalize.default(), source_url="https://x", fetched_at=TS)
     assert any("name_fixes không còn khớp" in r.message for r in caplog.records)
+
+
+NEW_BRANDS = {"kia": 47, "mazda": 35, "mitsubishi": 20, "ford": 23, "suzuki": 8, "mg": 18,
+              "byd": 15, "nissan": 9, "peugeot": 15, "subaru": 14, "isuzu": 10, "lexus": 18}
+
+
+@pytest.mark.parametrize("brand_id,count", NEW_BRANDS.items())
+def test_new_brands_all_matched(brand_id, count):
+    result = parse_brand(brand_id)
+    assert result.unmatched == []
+    assert len(result.variants) == count
+    assert all(1e8 <= v.msrp_vnd <= 2e10 for v in result.variants)
+
+
+def test_price_unit_mismatch_in_headers():
+    # Isuzu: tiêu đề ghi "triệu" nhưng ô ghi đủ đồng; Lexus: tiêu đề "VNĐ" nhưng ô ghi triệu ("8,950")
+    isuzu = {v.id: v for v in parse_brand("isuzu").variants}
+    assert isuzu["isuzu-mu-x-b7-4x2-mt"].msrp_vnd == 928_000_000
+    lexus = {v.id: v for v in parse_brand("lexus").variants}
+    assert lexus["lexus-lm-500h-phien-ban-4-cho-ngoi"].msrp_vnd == 8_950_000_000
+    # Mazda: không ghi đơn vị, giá có hậu tố "đ"
+    mazda = {v.id: v for v in parse_brand("mazda").variants}
+    assert mazda["mazda-cx-3-1-5-at"].msrp_vnd == 549_000_000
+
+
+def test_numeric_model_names_not_confused():
+    mazda = {v.id for v in parse_brand("mazda").variants}
+    assert "mazda-cx-30-2-0-premium" in mazda and "mazda-2-0-premium" not in mazda
+    assert {"mazda-2-sedan-1-5-at", "mazda-6-2-0-luxury"} <= mazda
+
+
+def test_contact_rows_and_skip_patterns():
+    nissan = {v.model_id for v in parse_brand("nissan").variants}
+    assert nissan == {"nissan-almera", "nissan-kicks-e-power", "nissan-navara"}  # X-Trail, Terra… "Liên hệ"
+    mitsu = [v.variant for v in parse_brand("mitsubishi").variants]
+    assert not any("dự án" in v for v in mitsu)
+    assert not any(v.model_id.startswith("suzuki-carry") for v in parse_brand("suzuki").variants)
+
+
+def test_tone_colors_and_zero_width_space():
+    suzuki = {v.id: v for v in parse_brand("suzuki").variants}
+    assert [c.name for c in suzuki["suzuki-jimny-base"].colors] == ["1 tông màu", "2 tông màu"]
+    kia = {v.id: v for v in parse_brand("kia").variants}
+    assert kia["kia-carnival-1-6-turbo-hybrid-signature-7s"].variant.endswith("7S")

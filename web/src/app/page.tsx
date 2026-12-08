@@ -23,6 +23,22 @@ export default function Home() {
       </section>
       <HomeExplorer models={toModelLite()}>
         <div className="space-y-6">
+          <nav aria-label="Bảng giá theo hãng">
+            <h2 className="mb-2 font-sign text-[17px] font-semibold">Bảng giá theo hãng</h2>
+            <ul className="flex flex-wrap gap-1.5">
+              {brands.map((b) => (
+                <li key={b.id}>
+                  <Link
+                    href={`/gia-xe/${b.id}/`}
+                    className="inline-flex h-11 items-center gap-1.5 rounded-lg border border-line bg-white px-3 text-[15px] hover:border-sign"
+                  >
+                    {b.name}
+                    <span className="font-sign text-[13px] text-muted-foreground tabular-nums">{b.models.length}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           {brands.map((b) => (
             <section key={b.id} aria-labelledby={`b-${b.id}`}>
               <h3 id={`b-${b.id}`} className="mb-2 font-sign text-xl font-bold">

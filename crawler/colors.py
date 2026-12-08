@@ -17,7 +17,7 @@ _HAS_COLOR = re.compile(rf"(?<!\w){_COLOR_WORD}(?!\w)", re.I)
 # Cụm màu trong ngoặc ở cuối: "1.8G (Trắng ngọc trai)", "G ( Đỏ cá tính, … )".
 _PAREN_TAIL = re.compile(r"^(?P<base>.*?)\s*\((?P<color>[^()]*)\)\s*$")
 # Cụm màu không ngoặc ở cuối: "CVT Top Trắng ngọc trai", "Hybrid Đen", "CVT các màu khác".
-_BARE_TAIL = re.compile(rf"^(?P<base>.*?)\s*(?<!\w)(?P<color>(?:các\s+|2\s+)?{_COLOR_WORD}(?!\w).*)$", re.I)
+_BARE_TAIL = re.compile(rf"^(?P<base>.*?)\s*(?<!\w)(?P<color>(?:các\s+|\d\s+)?{_COLOR_WORD}(?!\w).*)$", re.I)
 
 OTHER_COLORS = "Các màu khác"
 _OTHER = re.compile(r"^(?:các\s+)?màu\s+khác$", re.I)

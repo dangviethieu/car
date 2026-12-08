@@ -31,7 +31,11 @@ log = logging.getLogger("crawler")
 
 VN_TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-ENABLED_BRANDS = ["vinfast", "toyota", "hyundai", "honda"]
+ENABLED_BRANDS = [
+    "vinfast", "toyota", "hyundai", "honda",
+    "kia", "mazda", "mitsubishi", "ford", "suzuki", "mg",
+    "byd", "nissan", "peugeot", "subaru", "isuzu", "lexus",
+]
 
 
 def write_json_atomic(path: Path, payload: str) -> None:
