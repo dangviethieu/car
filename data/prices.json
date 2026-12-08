@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:31:16.948423+07:00",
+  "generated_at": "2026-12-08T20:51:57.262480+07:00",
   "variants": [
     {
       "id": "honda-accord-base",
@@ -18,7 +18,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-br-v-g",
@@ -42,7 +42,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-br-v-l",
@@ -66,7 +66,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-city-l",
@@ -89,7 +89,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-city-rs",
@@ -112,7 +112,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-civic-e-hev-rs",
@@ -131,7 +131,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-civic-g",
@@ -150,7 +150,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-civic-rs",
@@ -169,7 +169,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-cr-v-e-hev-l",
@@ -188,7 +188,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-cr-v-e-hev-rs",
@@ -207,7 +207,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-cr-v-g",
@@ -226,7 +226,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-cr-v-l",
@@ -245,7 +245,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-e-hev-rs",
@@ -268,7 +268,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-e-hev-rs-do-ca-tinh-trang-ngoc-quy-phai-vang-cat-thoi-thuong",
@@ -290,7 +290,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-g",
@@ -314,7 +314,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-g-do-ca-tinh-trang-ngoc-quy-phai",
@@ -338,7 +338,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-l",
@@ -362,7 +362,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "honda-hr-v-l-do-ca-tinh-trang-ngoc-quy-phaig",
@@ -386,7 +386,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-honda-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:16.939583+07:00"
+      "fetched_at": "2026-12-08T20:51:57.255969+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at",
@@ -407,7 +407,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at-cao-cap",
@@ -428,7 +428,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-accent-1-5-at-dac-biet",
@@ -449,7 +449,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-accent-1-5-mt",
@@ -470,7 +470,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-cao-cap",
@@ -491,7 +491,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-dac-biet",
@@ -512,7 +512,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-creta-1-5l-tieu-chuan",
@@ -533,7 +533,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-creta-n-line",
@@ -552,7 +552,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-cao-cap",
@@ -571,7 +571,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-dac-biet",
@@ -590,7 +590,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-custin-1-5t-gdi-tieu-chuan",
@@ -609,7 +609,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-custin-2-0t-gdi-cao-cap",
@@ -628,7 +628,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-elantra-1-6-at-dac-biet",
@@ -647,7 +647,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-elantra-1-6-at-tieu-chuan",
@@ -666,7 +666,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-elantra-2-0-at-cao-cap",
@@ -685,7 +685,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-elantra-n-line",
@@ -704,7 +704,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-at",
@@ -725,7 +725,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-mt",
@@ -746,7 +746,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-1-2-mt-tieu-chuan",
@@ -767,7 +767,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-at",
@@ -788,7 +788,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-mt",
@@ -809,7 +809,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-grand-i10-sedan-1-2-mt-tieu-chuan",
@@ -830,7 +830,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-i30-base",
@@ -851,7 +851,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-ioniq-5-exclusive",
@@ -870,7 +870,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-ioniq-5-prestige",
@@ -889,7 +889,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-palisade-exclusive-6-cho",
@@ -908,7 +908,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-palisade-exclusive-7-cho",
@@ -927,7 +927,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-palisade-prestige-6-cho",
@@ -946,7 +946,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-palisade-prestige-7-cho",
@@ -965,7 +965,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-6-cho",
@@ -986,7 +986,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-7-cho",
@@ -1007,7 +1007,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-caligraphy-turbo",
@@ -1028,7 +1028,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-exclusive",
@@ -1049,7 +1049,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-hybrid",
@@ -1068,7 +1068,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-santa-fe-prestige",
@@ -1089,7 +1089,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-starex-9-cho-may-dau",
@@ -1108,7 +1108,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-starex-9-cho-may-xang",
@@ -1127,7 +1127,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-stargazer-cao-cap",
@@ -1148,7 +1148,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-stargazer-dac-biet",
@@ -1169,7 +1169,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-1-6-turbo",
@@ -1190,7 +1190,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-diesel-dac-biet",
@@ -1211,7 +1211,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-xang-dac-biet",
@@ -1232,7 +1232,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-2-0-xang-tieu-chuan",
@@ -1253,7 +1253,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-hybrid",
@@ -1272,7 +1272,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-tucson-n-line",
@@ -1291,7 +1291,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-venue-1-0-t-gdi",
@@ -1310,7 +1310,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "hyundai-venue-1-0-t-gdi-dac-biet",
@@ -1329,7 +1329,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-hyundai-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:14.499310+07:00"
+      "fetched_at": "2026-12-08T20:51:55.258555+07:00"
     },
     {
       "id": "toyota-alphard-hev-mau-khac",
@@ -1350,7 +1350,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-alphard-hev-trang-ngoc-trai-nau-anh-vang",
@@ -1371,7 +1371,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-alphard-trang-ngoc-trai-nau-anh-vang",
@@ -1390,7 +1390,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-alphard-xang-mau-khac",
@@ -1409,7 +1409,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-avanza-premio-cvt",
@@ -1432,7 +1432,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-avanza-premio-mt",
@@ -1455,7 +1455,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-camry-hev-luxury",
@@ -1476,7 +1476,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-camry-hev-premium",
@@ -1497,7 +1497,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8g-mau-khac",
@@ -1516,7 +1516,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8g-trang-ngoc-trai",
@@ -1535,7 +1535,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8hev-mau-khac",
@@ -1554,7 +1554,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8hev-trang-ngoc-trai",
@@ -1573,7 +1573,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8v-mau-khac",
@@ -1592,7 +1592,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-altis-1-8v-trang-ngoc-trai",
@@ -1611,7 +1611,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-cross-1-8hev-cac-mau-khac",
@@ -1633,7 +1633,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-cross-1-8hev-trang-ngoc-trai-do",
@@ -1655,7 +1655,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-cross-1-8v-cac-mau-khac",
@@ -1677,7 +1677,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-corolla-cross-1-8v-trang-ngoc-trai",
@@ -1699,7 +1699,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-2-4-at-4x2",
@@ -1718,7 +1718,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-2-4-at-4x2-trang-ngoc-trai",
@@ -1737,7 +1737,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-2-7at-4x2",
@@ -1756,7 +1756,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-2-7at-4x2-trang-ngoc-trai",
@@ -1775,7 +1775,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-4at-4x2",
@@ -1794,7 +1794,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-4at-4x2-2-tong-mau",
@@ -1813,7 +1813,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-4at-4x2-trang-ngoc-trai",
@@ -1832,7 +1832,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x2",
@@ -1851,7 +1851,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x2-trang-ngoc-trai",
@@ -1870,7 +1870,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x2-trang-ngoc-trai-noc-den",
@@ -1889,7 +1889,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x4",
@@ -1908,7 +1908,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x4-trang-ngoc-trai",
@@ -1927,7 +1927,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-7at-4x4-trang-ngoc-trai-noc-den",
@@ -1946,7 +1946,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-8at-4x4",
@@ -1965,7 +1965,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-8at-4x4-2-tong-mau",
@@ -1984,7 +1984,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-fortuner-legender-2-8at-4x4-trang-ngoc-trai",
@@ -2003,7 +2003,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-granvia-mau-den",
@@ -2022,7 +2022,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-granvia-trang-ngoc-trai",
@@ -2041,7 +2041,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-hiace-hoan-toan-moi",
@@ -2060,7 +2060,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-hilux-pro-2-8-4x2-at",
@@ -2081,7 +2081,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-hilux-standard-2-8-4x2-mt",
@@ -2102,7 +2102,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-hilux-trailhunter-2-8-4x4-at",
@@ -2123,7 +2123,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-g",
@@ -2150,7 +2150,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-hev-cac-mau-khac",
@@ -2177,7 +2177,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-hev-trang-ngoc-trai",
@@ -2204,7 +2204,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-v-cac-mau-khac",
@@ -2231,7 +2231,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-cross-2-0-v-trang-ngoc-trai",
@@ -2258,7 +2258,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-e",
@@ -2279,7 +2279,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-g",
@@ -2300,7 +2300,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-g-trang-ngoc-trai",
@@ -2321,7 +2321,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-v",
@@ -2342,7 +2342,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-v-trang-ngoc-trai",
@@ -2363,7 +2363,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-venturer",
@@ -2384,7 +2384,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-innova-venturer-trang-ngoc-trai",
@@ -2405,7 +2405,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-land-cruiser-cua-so-troi-don",
@@ -2424,7 +2424,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-land-cruiser-hev",
@@ -2443,7 +2443,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-land-cruiser-lc300",
@@ -2462,7 +2462,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-land-cruiser-lc300-trang-ngoc-trai-va-den-ngoc-trai",
@@ -2481,7 +2481,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-land-cruiser-prado-cua-so-troi-toan-canh",
@@ -2500,7 +2500,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-raize-do-den",
@@ -2519,7 +2519,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-raize-trang-den-xanh-ngoc-lam-den-do-den-vang-den-trang-ngoc-trai-den",
@@ -2538,7 +2538,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-raize-trang-ngoc-trai",
@@ -2557,7 +2557,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-rush-base",
@@ -2578,7 +2578,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-veloz-cross-cvt-cac-mau-khac",
@@ -2601,7 +2601,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-veloz-cross-cvt-top-cac-mau-khac",
@@ -2624,7 +2624,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-veloz-cross-cvt-top-trang-ngoc-trai",
@@ -2647,7 +2647,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-veloz-cross-cvt-trang-ngoc-trai",
@@ -2670,7 +2670,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-vios-1-5e-cvt",
@@ -2692,7 +2692,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-vios-1-5e-mt",
@@ -2714,7 +2714,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-vios-1-5g-cvt",
@@ -2736,7 +2736,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-wigo-g-cvt",
@@ -2755,7 +2755,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-hybrid-den",
@@ -2777,7 +2777,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-hybrid-trang-ngoc-trai",
@@ -2799,7 +2799,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-hybrid-trang-ngoc-trai-den-ngoc-lam-den-cam-den",
@@ -2821,7 +2821,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-xang-den",
@@ -2843,7 +2843,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-xang-trang-ngoc-trai",
@@ -2865,7 +2865,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "toyota-yaris-cross-xang-trang-ngoc-trai-den-ngoc-lam-den-cam-den",
@@ -2887,7 +2887,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-toyota-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:12.012101+07:00"
+      "fetched_at": "2026-12-08T20:51:52.195938+07:00"
     },
     {
       "id": "vinfast-ec-van-nang-cao",
@@ -2915,7 +2915,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-ec-van-nang-cao-cua-truot",
@@ -2943,7 +2943,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-ec-van-tieu-chuan",
@@ -2971,7 +2971,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-herio-green-base",
@@ -2999,7 +2999,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-limo-green-base",
@@ -3027,7 +3027,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-minio-green-base",
@@ -3055,7 +3055,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-nerio-green-base",
@@ -3082,7 +3082,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf-mpv7-base",
@@ -3110,7 +3110,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf-wild-mau-bac",
@@ -3138,7 +3138,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf-wild-mau-den-do-trang",
@@ -3166,7 +3166,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf2-base",
@@ -3194,7 +3194,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf3-eco",
@@ -3222,7 +3222,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf3-plus",
@@ -3250,7 +3250,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf5-base",
@@ -3278,7 +3278,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf6-eco",
@@ -3306,7 +3306,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf6-plus",
@@ -3334,7 +3334,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf7-eco",
@@ -3362,7 +3362,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf7-plus",
@@ -3390,7 +3390,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf7-plus-tran-kinh",
@@ -3418,7 +3418,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf8-eco",
@@ -3446,7 +3446,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf8-plus",
@@ -3474,7 +3474,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf8-the-he-moi",
@@ -3502,7 +3502,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf9-eco",
@@ -3530,7 +3530,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     },
     {
       "id": "vinfast-vf9-plus",
@@ -3558,7 +3558,7 @@
       "sources": [
         "https://oto.com.vn/bang-gia-xe-o-to-vinfast-moi-nhat"
       ],
-      "fetched_at": "2026-12-07T23:31:09.453310+07:00"
+      "fetched_at": "2026-12-08T20:51:49.696476+07:00"
     }
   ]
 }
