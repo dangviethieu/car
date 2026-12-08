@@ -138,7 +138,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 **Đang ở:** Giai đoạn 2, Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
 
 **Việc tiếp theo, theo thứ tự đề xuất:**
-1. Sửa nhỏ còn mở từ DESIGN.md (khoảng 10 phút): thống nhất viền focus của shadcn Button/Input về viền xanh đặc; hover nút chính đậm lên `sign-deep`; xóa `web/src/components/ui/{select,tabs,label}.tsx` không dùng.
+1. ~~Sửa nhỏ còn mở từ DESIGN.md~~ (xong 08/12: focus Button/Input dùng viền `sign` chung, hover nút chính `sign-deep`, xóa select/tabs/label).
 2. **Làm tay:** xác minh `data/config/models.json` (52 mẫu đang `verified: false`), đối chiếu 5 phiên bản ngẫu nhiên (`python crawler/qa.py --sample 5`), đọc điều khoản sử dụng oto.com.vn / bonbanh / chợ tốt.
 3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
 4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
