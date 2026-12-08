@@ -68,6 +68,23 @@ export const getModels = () => load().models;
 export const getGeneratedAt = () => load().prices.generated_at;
 export const getPairs = () => load().pairs;
 
+export type Brand = { id: string; name: string; models: CarModel[] };
+
+/** Hãng theo thứ tự chữ cái, mỗi hãng kèm mẫu xe xếp theo giá. */
+export function getBrands(): Brand[] {
+  const out = new Map<string, Brand>();
+  for (const m of load().models) {
+    const b = out.get(m.brandId) ?? { id: m.brandId, name: m.brand, models: [] };
+    b.models.push(m);
+    out.set(m.brandId, b);
+  }
+  return [...out.values()];
+}
+
+export function getBrand(id: string): Brand | undefined {
+  return getBrands().find((b) => b.id === id);
+}
+
 export function getModel(brandId: string, slug: string): CarModel | undefined {
   return load().models.find((m) => m.brandId === brandId && m.slug === slug);
 }

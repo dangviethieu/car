@@ -15,9 +15,9 @@ export function ModelSign({ model }: { model: CarModel }) {
     <section className="sign-edge bg-sign text-white" aria-labelledby="model-title">
       <div className="mx-auto max-w-5xl px-4 pt-3 pb-5">
         <nav aria-label="Vị trí" className="text-[13px] text-white">
-          <Link href="/" className="hover:text-white hover:underline">Mẫu xe</Link>
+          <Link href="/" className="hover:text-white hover:underline">Giá xe</Link>
           <span aria-hidden> › </span>
-          <span>{model.brand}</span>
+          <Link href={`/gia-xe/${model.brandId}/`} className="hover:text-white hover:underline">{model.brand}</Link>
         </nav>
         <h1 id="model-title" className="mt-2 font-sign text-[2.5rem] leading-[1.02] font-bold tracking-[-0.01em] text-balance">
           {model.brand} {model.name}

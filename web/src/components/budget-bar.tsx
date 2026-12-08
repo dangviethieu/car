@@ -67,7 +67,7 @@ export function BudgetBar() {
               onChange={(e) => setDraft(e.target.value)}
               aria-invalid={error ? true : undefined}
               aria-describedby={error ? `${inputId}-err` : undefined}
-              className="h-11 pr-16 font-sign text-lg font-semibold"
+              className="h-11 pr-16 font-sign text-lg font-semibold placeholder:font-sans placeholder:text-base placeholder:font-normal"
             />
             <span className="pointer-events-none absolute top-1/2 right-3 -translate-y-1/2 text-[15px] text-muted-foreground">triệu</span>
           </div>

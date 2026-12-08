@@ -81,8 +81,8 @@ Sau đó mở rộng sang Toyota, Hyundai, Honda (mỗi hãng chạy lại bư�
 
 - [x] Viết `crawl.yml` (test → crawl → QA → commit nếu QA đạt → gọi deploy; cảnh báo Telegram nếu có secret) + `deploy.yml` (basePath/URL lấy từ cấu hình Pages)
 - [x] Bật Pages + push: deploy đầu tiên thành công 08/12, https://dangviethieu.github.io/car/
-- [ ] Chạy tay workflow lần đầu → **kiểm tra có bị chặn IP không**
-- [ ] Chạy `/impeccable polish` trước khi công khai
+- [x] Chạy tay workflow lần đầu → không bị chặn IP (08/12: 164 phiên bản, QA đạt, tự deploy)
+- [x] Chạy `/impeccable polish` trước khi công khai (08/12)
 
 **Xong khi:** web online, tự cập nhật giá 2 lần/ngày.
 
@@ -137,14 +137,15 @@ Chỉ đi tiếp khi các mục trên ổn.
 
 ## Trạng thái hiện tại (cập nhật 08/12/2026)
 
-**Đang ở:** Bước 6 đã viết workflows, chờ bật Pages + chạy thử. Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
+**Đang ở:** Bước 6 xong (web online, crawl 2 lần/ngày, polish xong). Đang chờ MỐC ĐÁNH GIÁ 1–2 tuần. Bước 4 xong (web dựng + finish review ship + DESIGN.md). Bước 3 (LLM khuyến mãi) đã tạm bỏ qua theo quyết định của chủ dự án.
 
 **Việc tiếp theo, theo thứ tự đề xuất:**
 1. ~~Sửa nhỏ còn mở từ DESIGN.md~~ (xong 08/12: focus Button/Input dùng viền `sign` chung, hover nút chính `sign-deep`, xóa select/tabs/label).
 2. **Làm tay:** xác minh `data/config/models.json` (52 mẫu đang `verified: false`), đối chiếu 5 phiên bản ngẫu nhiên (`python crawler/qa.py --sample 5`), đọc điều khoản sử dụng oto.com.vn / bonbanh / chợ tốt.
 3. **Làm tay:** thu thập văn bản phí lăn bánh chính thức → Bước 5 (`fees.json`, tính lăn bánh + trả góp). Đến lúc đó bộ chọn tỉnh vẫn hiện "Chưa tính".
 4. **Làm tay:** tạo API key Claude, đặt giới hạn chi tiêu, lưu secret `LLM_API_KEY` → Bước 3 (tách khuyến mãi).
-5. Bước 6: workflows đã viết (08/12). Pages đã online (https://dangviethieu.github.io/car/). **Làm tay:** chạy tay `crawl` (Actions → crawl → Run workflow) để xem có bị chặn IP. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`. Sau đó `/impeccable polish` trước khi công khai.
+5. ~~Bước 6~~ xong 08/12: https://dangviethieu.github.io/car/. Tùy chọn: secret `TELEGRAM_BOT_TOKEN` + `TELEGRAM_ADMIN_CHAT_ID`.
+6. Theo dõi MỐC ĐÁNH GIÁ 1–2 tuần (crawl ổn định?). Trong lúc chờ, việc code được: tách màu sơn khỏi phiên bản (vd. Raize 'Đỏ, đen' đang thành phiên bản riêng); sửa đường dẫn `lib/format.ts` trong DESIGN.md → `web/src/lib/format.ts` và bổ sung trang hãng + 404 (`/impeccable document`).
 
 **Cách chạy lại trên máy:**
 - Crawler: `.venv/bin/python crawler/main.py` rồi `.venv/bin/python crawler/qa.py`; test: `.venv/bin/pytest -q`.
@@ -154,6 +155,7 @@ Chỉ đi tiếp khi các mục trên ổn.
 ## Ghi chú tiến độ
 | Ngày | Bước | Ghi chú / vấn đề gặp phải |
 |---|---|---|
+| 2026-12-08 | Bước 6: chạy thử + polish | crawl trên Actions không bị chặn, QA đạt, tự deploy. Polish: thêm trang hãng `/gia-xe/{hang}/` (bảng giá mọi phiên bản, khoanh được, 2 cột từ md), breadcrumb thống nhất 'Giá xe › Hãng' có link, 404 tiếng Việt kèm danh sách mẫu, trang chủ thêm 'Giá tham khảo' + nguồn, placeholder ngân sách chữ thường, nút So sánh ẩn khi không có gợi ý. Detector sạch. |
 | 2026-12-08 | Bước 6: workflows | Sửa nhỏ DESIGN.md (focus/hover, xóa ui thừa). `crawl.yml` 6h+12h: test, crawl (hãng lỗi giữ dữ liệu cũ, job đỏ), QA phải đạt mới commit, gọi `deploy.yml` qua workflow_call (push bằng GITHUB_TOKEN không kích hoạt workflow khác). `deploy.yml`: build với base_path từ configure-pages. Build thử basePath `/car`: canonical đúng, không sót link. 58 test pass. Chưa push. |
 | 2026-12-07 | Bước 4: review + DESIGN.md | taste: sửa viền focus trên nền xanh, vùng chạm 44px, tương phản ≥7:1, skip link, og meta. Finish review: 7 điểm (thứ tự mobile, bộ chọn tỉnh thành radiogroup, 'CÒN' không dấu trừ, CTA thẳng cột, tỷ bỏ số 0 thừa / cột giữ 3 số lẻ, ưu đãi trong bảng so sánh, breadcrumb) + sửa crawler bỏ ô ưu đãi chỉ có '-'. Verdict: ship. |
 | 2026-12-07 | Bước 4: dựng web | Next.js 16.5 (static export, tắt cacheComponents), Tailwind 4, shadcn (base-nova). Hướng 'biển chỉ dẫn': cột cây số chênh ngân sách, bộ chọn tỉnh dạng biển (lăn bánh 'Chưa tính' tới khi có fees.json), so sánh 2 xe đối xứng / 3 xe cột nhãn cố định, trục giá chung có vạch ngân sách. Ngân sách + xe khoanh lưu localStorage; `?ngan-sach=600` trên URL. |
