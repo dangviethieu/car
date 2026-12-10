@@ -87,3 +87,32 @@ export interface VariantLite {
   promoCount: number;
   promoFirst: string | null;
 }
+
+// Khớp crawler/schema.py (SpecsFile, ModelSpecSheet).
+export type SpecValue = number | string | boolean | null;
+
+export interface SpecItem {
+  key: string;
+  label: string;
+  unit: string | null;
+  values: SpecValue[]; // mỗi cột phiên bản một giá trị
+  source_label: string;
+}
+
+export interface SpecSheet {
+  model_id: string;
+  title: string;
+  columns: { name: string; variant_ids: string[] }[];
+  key_specs: SpecItem[];
+  safety: SpecItem[];
+  sections: { title: string; rows: { label: string; values: (string | null)[] }[] }[];
+  verified: boolean;
+  note: string | null;
+  source_url: string;
+  fetched_at: string;
+}
+
+export interface SpecsFile {
+  generated_at: string;
+  models: Record<string, SpecSheet>;
+}

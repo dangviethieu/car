@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { BodyPictogram } from "./body-pictogram";
 import { dateTimeVN, FUEL_LABEL, segmentLabel, sourceHost, vndRange } from "@/lib/format";
 import type { CarModel } from "@/lib/types";
 
@@ -19,9 +20,12 @@ export function ModelSign({ model }: { model: CarModel }) {
           <span aria-hidden> › </span>
           <Link href={`/gia-xe/${model.brandId}/`} className="hover:text-white hover:underline">{model.brand}</Link>
         </nav>
-        <h1 id="model-title" className="mt-2 font-sign text-[2.5rem] leading-[1.02] font-bold tracking-[-0.01em] text-balance">
-          {model.brand} {model.name}
-        </h1>
+        <div className="mt-2 flex items-end justify-between gap-4">
+          <h1 id="model-title" className="font-sign text-[2.5rem] leading-[1.02] font-bold tracking-[-0.01em] text-balance">
+            {model.brand} {model.name}
+          </h1>
+          <BodyPictogram body={model.body} className="h-10 w-auto shrink-0 text-white sm:h-14" />
+        </div>
         <p className="mt-1 font-sign text-[1.375rem] font-semibold">{vndRange(model.minPrice, model.maxPrice)}</p>
         {facts.length > 0 && (
           <p className="mt-1 text-[15px] text-white">

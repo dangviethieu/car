@@ -7,8 +7,9 @@ import { ModelSign } from "@/components/model-sign";
 import { PromoBlock } from "@/components/promo-block";
 import { ProvinceSigns } from "@/components/province-signs";
 import { Rivals } from "@/components/rivals";
+import { SafetyFeatures, SpecHighlights, SpecTable } from "@/components/spec-details";
 import { VariantList } from "@/components/variant-list";
-import { getModel, getModels, getRivals } from "@/lib/data";
+import { getModel, getModels, getRivals, getSpecSheet } from "@/lib/data";
 import { BODY_LABEL, FUEL_LABEL, vnd } from "@/lib/format";
 
 export const dynamicParams = false;
@@ -37,6 +38,7 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
   const model = getModel(hang, mau);
   if (!model) notFound();
   const rivals = getRivals(model);
+  const sheet = getSpecSheet(model.id);
   const fallback = [model.variants[0].id, ...rivals.slice(0, 2).map((r) => r.variants[0].id)];
 
   const specRows: [string, string][] = [
@@ -68,7 +70,10 @@ export default async function ModelPage({ params }: { params: Promise<Params> })
               <VariantList variants={model.variants} />
               <p className="mt-2 text-[13px] text-muted-foreground">Bấm dấu + để khoanh tối đa 3 xe rồi so sánh.</p>
             </section>
+            {sheet && <SpecHighlights sheet={sheet} fuels={model.fuels} />}
             <PromoBlock variants={model.variants} />
+            {sheet && <SafetyFeatures sheet={sheet} />}
+            {sheet && <SpecTable sheet={sheet} />}
           </div>
           <div className="space-y-6">
             <div className="hidden md:block">

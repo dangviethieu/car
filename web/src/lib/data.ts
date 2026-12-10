@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { colorNote } from "./format";
-import type { CarModel, ComparePair, PricesFile, Variant } from "./types";
+import type { CarModel, ComparePair, PricesFile, SpecSheet, SpecsFile, Variant } from "./types";
 
 // Build chạy trong web/, dữ liệu nằm ở ../data (CLAUDE.md mục 3).
 const DATA_DIR = path.join(process.cwd(), "..", "data");
@@ -13,10 +13,11 @@ function readJson<T>(rel: string): T {
   return JSON.parse(fs.readFileSync(path.join(DATA_DIR, rel), "utf-8")) as T;
 }
 
-let cache: { prices: PricesFile; models: CarModel[]; pairs: ComparePair[] } | null = null;
+let cache: { prices: PricesFile; models: CarModel[]; pairs: ComparePair[]; specs: SpecsFile["models"] } | null = null;
 
 function load() {
-  if (cache) return cache;
+  // Dev: đọc lại JSON mỗi lần để thấy ngay dữ liệu crawler vừa ghi.
+  if (cache && process.env.NODE_ENV === "production") return cache;
   const prices = readJson<PricesFile>("prices.json");
   const aliases = readJson<{ brands: Record<string, { name: string }> }>("config/aliases.json");
 
@@ -64,13 +65,18 @@ function load() {
     return { a, b, slug: `${a}-vs-${b}` };
   });
 
-  cache = { prices, models, pairs };
+  // Thông số chi tiết chỉ có cho các mẫu khai báo trong config/spec_sources.json.
+  const specsPath = path.join(DATA_DIR, "specs.json");
+  const specs = fs.existsSync(specsPath) ? readJson<SpecsFile>("specs.json").models : {};
+
+  cache = { prices, models, pairs, specs };
   return cache;
 }
 
 export const getModels = () => load().models;
 export const getGeneratedAt = () => load().prices.generated_at;
 export const getPairs = () => load().pairs;
+export const getSpecSheet = (modelId: string): SpecSheet | undefined => load().specs[modelId];
 
 export type Brand = { id: string; name: string; models: CarModel[] };
 

@@ -159,7 +159,7 @@ components:
 
 Ngân sách là điểm xuất phát; mỗi phiên bản xe là một đích đến, và khoảng cách tiền tới đích được ghi rõ như trên biển chỉ dẫn và cột cây số ven quốc lộ Việt Nam. Hệ thống mượn trọn vật liệu của biển báo: mảng xanh đặc chữ trắng, viền phản quang trắng trong xanh, chữ hẹp đậm đọc nhanh từ xa, mũ đỏ của cột cây số, vàng cảnh báo. Đây là công cụ ở chế độ thao tác (Operate), ưu tiên điện thoại: người dùng đứng ở đại lý hoặc ngồi bàn với gia đình, cần đọc số trong một cái liếc.
 
-Mật độ trung bình, nhịp đều: dải biển xanh đầu trang mang tên mẫu và khoảng giá, phía dưới là các khối thẻ trắng phẳng trên nền xám lạnh, mỗi hàng dữ liệu có số căn phải bằng chữ số đều bề rộng (tabular numerals). Không có ảnh xe, không đổ bóng, không trang trí ngoài chính các ký hiệu của biển báo. Hệ thống từ chối kiểu mặc định của ngành: ảnh xe to, thẻ trắng nổi bóng và nút xanh "Xem lăn bánh".
+Mật độ trung bình, nhịp đều: dải biển xanh đầu trang mang tên mẫu và khoảng giá, phía dưới là các khối thẻ trắng phẳng trên nền xám lạnh, mỗi hàng dữ liệu có số căn phải bằng chữ số đều bề rộng (tabular numerals). Không có ảnh xe (kiểu dáng xe chỉ hiện bằng ký hiệu trắng như hình trên biển báo), không đổ bóng, không trang trí ngoài chính các ký hiệu của biển báo. Hệ thống từ chối kiểu mặc định của ngành: ảnh xe to, thẻ trắng nổi bóng và nút xanh "Xem lăn bánh".
 
 Sự trung thực về dữ liệu là một phần của ngôn ngữ thị giác: chỗ nào chưa có số thì hiện trạng thái "Chưa tính", "chưa xác minh", "Chưa xác minh thời hạn" bằng chính kiểu chữ và vị trí mà con số lẽ ra đứng.
 
@@ -287,6 +287,16 @@ Thanh trên cùng cao 44px nền `sign-deep`, chữ trắng 15px: tên tạm "Gi
 
 ### Dải biển mẫu xe (ModelSign)
 Mảng `sign` tràn ngang có `sign-edge`: breadcrumb → tên mẫu (Display) → khoảng giá (Headline) → thuộc tính "kiểu dáng hạng X · N chỗ · nhiên liệu" → dòng "Giá tham khảo · Cập nhật … · nguồn". Thuộc tính nằm dưới tên, không phải dòng nhỏ phía trên tên.
+
+### Ký hiệu kiểu dáng (BodyPictogram)
+Hình bóng xe nhìn ngang, trắng đặc, bánh xe tách thân bằng vòng `sign` 3px, như hình xe trên biển báo. Đặt bên phải tên mẫu trong dải biển, cao 40px (56px từ 640px), `aria-hidden`. Mỗi kiểu dáng một hình: sedan, hatchback, SUV, MPV, bán tải, van. Không thay bằng ảnh chụp.
+
+### Thông số chi tiết (chỉ khi mẫu có trong `data/specs.json`)
+- **Điểm nổi bật:** lưới 2 cột (3 cột từ 640px), các ô trắng ngăn bằng khe 1px `line-soft`. Mỗi ô: nhãn 13px → số Headline (Barlow Semi Condensed 600, 1.375rem) + đơn vị 13px → dòng 12px từng phiên bản khi các phiên bản khác nhau (từ 4 phiên bản trở lên chỉ ghi "Tùy phiên bản"). Ô ngăn nhau bằng outline 1px `line-soft` trên nền trắng (ô trống cuối lưới vẫn trắng). Xe điện: công suất, 0–100, quãng đường, pin, mô-men; xe xăng/dầu: công suất, 0–100, dung tích, mô-men, khoảng sáng gầm. Ô cuối "Hỗ trợ lái an toàn: N tính năng" (chỉ đếm tính năng chủ động nguồn ghi "Có"; không ghi "/ tổng" vì nguồn không liệt kê đủ; ẩn khi bằng 0) có liên kết tới lưới an toàn. Nằm ngay dưới danh sách phiên bản.
+- **Bảng nhiều phiên bản:** cột nhãn rộng tối thiểu 10rem, dính bên trái khi cuộn ngang; khung bảng cuộn ngang, trang không cuộn ngang.
+- **Tính năng an toàn:** bảng, đầu bảng nền `sign` (tên phiên bản Barlow Semi Condensed), hàng "Túi khí" ghi số, rồi các nhóm (Tránh va chạm / Giữ làn, ga tự động / Quan sát, đỗ xe / Phanh, ổn định) có hàng tiêu đề nền `ground`. Có: chấm tròn `sign` 24px dấu tích trắng; không: gạch `muted-ink`; nguồn trống: "Không rõ" 12px.
+- **Thông số kỹ thuật:** mỗi nhóm của bài nguồn là một `<details>` (nhóm đầu mở sẵn), hàng tóm tắt cao ≥ 44px, hover `accent`. Nhãn 13px `muted-ink`, giá trị căn phải nguyên văn nguồn; giá trị giống nhau ở mọi phiên bản thì gộp một ô (căn trái khi trên 3 phiên bản để không lọt khỏi vùng nhìn khi cuộn ngang).
+- Dưới lưới an toàn và bảng thông số luôn có "Thông số chưa được xác minh với trang chính hãng." (khi `verified: false`) + "Cập nhật …" + tên miền nguồn; ghi chú đời xe/điểm lệch của nguồn hiện dưới bảng.
 
 ### Cột cây số (KmPost)
 Thành phần đặc trưng. Đặt ở đầu hàng phiên bản khi người dùng đã nhập ngân sách. Mũ đỏ `post` ghi "CÒN" + số triệu còn dư; mũ vàng `amber` ghi "VƯỢT" + "+số triệu". Thân trắng, số 17px đậm. Có `aria-label` đầy đủ ("Còn cách ngân sách 145 triệu").
