@@ -2,6 +2,7 @@
 
     python crawler/main.py                    # mọi hãng đang bật
     python crawler/main.py --brands vinfast   # chỉ một số hãng
+    python crawler/main.py --job specs        # thông số chi tiết (data/specs.json), chạy hằng tuần
 
 Nguyên tắc: hãng nào lỗi thì giữ nguyên dữ liệu cũ của hãng đó, vẫn ghi phần đã thành
 công, và thoát với mã 1 để workflow báo lỗi.
@@ -24,8 +25,9 @@ if __package__ in (None, ""):  # chạy dạng script: python crawler/main.py
 
 from crawler import normalize, specs
 from crawler.fetcher import Fetcher, FetchError
-from crawler.schema import PricesFile, Variant
+from crawler.schema import ModelSpecSheet, PricesFile, SpecsFile, Variant
 from crawler.sources.prices import oto_com_vn
+from crawler.sources.specs import oto_com_vn_specs
 
 log = logging.getLogger("crawler")
 
@@ -93,17 +95,64 @@ def crawl_prices(brands: list[str], data_dir: Path, fetcher: Fetcher) -> list[st
     return failed
 
 
+def crawl_specs(data_dir: Path, fetcher: Fetcher, only: list[str] | None = None) -> list[str]:
+    """Thông số chi tiết theo data/config/spec_sources.json. Trả về danh sách mẫu bị lỗi.
+
+    Mẫu lỗi giữ bản cũ; mẫu đã bỏ khỏi config bị xóa khỏi specs.json.
+    """
+    sources = json.loads((data_dir / "config" / "spec_sources.json").read_text(encoding="utf-8"))["models"]
+    specs_path = data_dir / "specs.json"
+    old: dict[str, ModelSpecSheet] = {}
+    if specs_path.exists():
+        old = SpecsFile.model_validate_json(specs_path.read_text(encoding="utf-8")).models
+    variants = load_existing(data_dir / "prices.json")
+
+    out: dict[str, ModelSpecSheet] = {k: v for k, v in old.items() if k in sources}
+    failed: list[str] = []
+    for model_id, cfg in sources.items():
+        if only and model_id not in only:
+            continue
+        url = cfg["url"]
+        try:
+            html = oto_com_vn_specs.fetch(url, fetcher)
+            sheet = oto_com_vn_specs.parse(
+                html, model_id=model_id, variants=variants, source_url=url,
+                fetched_at=datetime.now(VN_TZ), note=cfg.get("note"),
+            )
+        except (FetchError, oto_com_vn_specs.ParseError) as e:
+            log.error("%s: LỖI thông số, giữ bản cũ (%s): %s", model_id, "có" if model_id in old else "không có", e)
+            failed.append(model_id)
+            continue
+        if model_id in old:
+            sheet.verified = old[model_id].verified and old[model_id].sections == sheet.sections
+        out[model_id] = sheet
+        log.info("%s: %d nhóm, %d an toàn, %d nổi bật", model_id, len(sheet.sections), len(sheet.safety), len(sheet.key_specs))
+
+    if not out:
+        log.error("không có thông số nào để ghi")
+        return failed or list(sources)
+    payload = SpecsFile(generated_at=datetime.now(VN_TZ), models=dict(sorted(out.items())))
+    write_json_atomic(specs_path, payload.model_dump_json(indent=2) + "\n")
+    log.info("đã ghi %s (%d mẫu)", specs_path, len(out))
+    return failed
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Crawler giá xe")
     ap.add_argument("--brands", nargs="*", default=ENABLED_BRANDS)
     ap.add_argument("--data-dir", type=Path, default=DATA_DIR)
+    ap.add_argument("--job", choices=["prices", "specs"], default="prices")
+    ap.add_argument("--models", nargs="*", help="--job specs: chỉ các model_id này")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
     with Fetcher() as fetcher:
-        failed = crawl_prices(args.brands, args.data_dir, fetcher)
+        if args.job == "specs":
+            failed = crawl_specs(args.data_dir, fetcher, args.models)
+        else:
+            failed = crawl_prices(args.brands, args.data_dir, fetcher)
     if failed:
-        log.error("các hãng lỗi: %s", ", ".join(failed))
+        log.error("lỗi: %s", ", ".join(failed))
         return 1
     return 0
 

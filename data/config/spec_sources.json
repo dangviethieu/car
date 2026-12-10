@@ -1,0 +1,490 @@
+{
+  "_doc": "Bài thông số kỹ thuật cho từng mẫu (crawler/sources/specs/oto_com_vn_specs.py). URL bài không theo quy tắc cố định: thêm tay hoặc chạy crawler/discover_specs.py. found = cách tìm ra (nội bộ). checked = ngày người mở bài, đối chiếu đời xe với đời đang bán (null = chưa). note = ghi chú hiện trên trang cho người dùng (đời xe, chỗ nguồn ghi lệch).",
+  "models": {
+    "byd-atto-2": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-atto-2-articleid-a2zac84",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "byd-atto-3": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-atto3-tai-viet-nam-articleid-qwferbr",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "byd-dolphin": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-dolphin-2026-articleid-wsw75wx",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "byd-seal": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-seal-tai-viet-nam-articleid-9sq7m1i",
+      "checked": "2026-12-10",
+      "note": "Tiêu đề các bảng ghi 'BYD Seal 2025'; bảng giá đang bán bản MY2024. Dòng 'Kiểm soát hành trình' bản Performance ghi 'Không' nhưng có ga tự động thích ứng."
+    },
+    "byd-seal-5": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-seal-5-2025-articleid-svh9m6y",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "byd-sealion-6": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/byd-sealion-6-2025-articleid-wawdavf",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "ford-everest": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/ford-everest-2026-articleid-bzyso19",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "ford-mustang-mach-e": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-ford-mustang-mach-e-articleid-q97t2o6",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "ford-ranger": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/ford-ranger-2025-tiep-tuc-at-via-moi-doi-thu-voi-ban-xls-hoan-toan-moi-articleid-0gfpb6f",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "ford-territory": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-territory-2025-articleid-upeyxlw",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "honda-br-v": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-br-v-2025-moi-nhat-tai-viet-nam-articleid-2vmr8rs",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "honda-city": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-city-2025-tai-viet-nam-articleid-dfuoe7v",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "honda-cr-v": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-cr-v-2026-articleid-sxwkt5t",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "honda-hr-v": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/honda-hr-v-2025-articleid-icdlam6",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "hyundai-accent": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-accent-2025-articleid-da7f8yj",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "hyundai-creta": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-creta-2025-articleid-9u2l23k",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "hyundai-custin": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-custin-articleid-3rjke8r",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "hyundai-elantra": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-elantra-2023-articleid-kx1tn7e",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2023",
+      "note": null
+    },
+    "hyundai-palisade": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-palisade-articleid-e9hgu9g",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "hyundai-santa-fe": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-santa-fe-2024-tai-viet-nam-articleid-loyy7mi",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2024",
+      "note": null
+    },
+    "hyundai-stargazer": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-stargazer-2026-articleid-9qhwf2a",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "hyundai-tucson": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/hyundai-tucson-2025-articleid-6loesga",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "hyundai-venue": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/hyundai-venue-2024-articleid-r7idu2t",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2024",
+      "note": null
+    },
+    "isuzu-mu-x": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-isuzu-mu-x-2025-articleid-k1lep3d",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "kia-k3": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-kia-k3-2025-articleid-xqf1zec",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "kia-seltos": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-kia-seltos-2025-articleid-7c3eo0y",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "kia-sonet": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/kia-sonet-2024-de-tiep-tuc-xung-vuong-voi-ngoai-hinh-moi-va-trang-bi-chua-tung-co-trong-phan-khuc-articleid-x6ysft4",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2024",
+      "note": null
+    },
+    "kia-sportage": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/kia-sportage%202025-articleid-siwtaj5",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "lexus-es": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-lexus-es-2021-moi-nhat-tai-viet-nam-articleid-gzqeld9",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2021",
+      "note": null
+    },
+    "lexus-lx": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/lexus-lx-600-articleid-v80ef0k",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "lexus-nx": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/lexus-nx-2022-articleid-t9nb1lc",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2022",
+      "note": null
+    },
+    "lexus-rx": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-lexus-rx-350-2025-articleid-cv00wnm",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-2": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-2-2025-articleid-w60uodg",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-3": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-3-2025-articleid-027vmbp",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-6": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-6-2025-articleid-19z5bdc",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-cx-3": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/mazda-cx-30-2025-articleid-1nk7tne",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-cx-30": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/mazda-cx-30-2025-articleid-1nk7tne",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-cx-5": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-cx-5-2025-articleid-95gjbb2",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mazda-cx-8": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/mazda-CX-8-2025-articleid-5dqkw5l",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mg-4": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg4-ev-2024-tai-viet-nam-articleid-py1c5fh",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2024",
+      "note": null
+    },
+    "mg-5": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg5-2025-articleid-q2xiso5",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mg-hs": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg-hs-2025-articleid-1cmcrdd",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mg-zs": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/mg-zs-2025-suv-co-b-gia-hang-a-se-co-gi-articleid-su00mhx",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mitsubishi-destinator": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-destinator-2025-tai-viet-nam-articleid-f23yo6v",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "mitsubishi-pajero-sport": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-pajero-sport-2020-moi-nhat-viet-nam-articleid-ef3l154",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2020",
+      "note": null
+    },
+    "mitsubishi-xforce": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/mitsubishi-xforce-2026-them-loat-nang-cap-dang-tien-articleid-5h9vl9z",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "mitsubishi-xpander": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-xpander-tai-viet-nam-articleid-xk0delz",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "nissan-kicks-e-power": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/nissan-kicks-2023%20-articleid-g2jpiod",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "peugeot-2008": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/peugeot-2008-2025-articleid-l9jth4r",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2008",
+      "note": null
+    },
+    "subaru-brz": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-subaru-brz-2022-vua-ra-mat-articleid-mz6b1uv",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2022",
+      "note": null
+    },
+    "subaru-crosstrek": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/subaru-crosstrek-2025-articleid-gsgo05p",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "subaru-outback": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-subaru-outback-2023-articleid-9l4w1bu",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2023",
+      "note": null
+    },
+    "suzuki-ertiga": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/suzuki-ertiga-hybrid-2022-articleid-627eugf",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2022",
+      "note": null
+    },
+    "suzuki-swift": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-suzuki-swift-2025-articleid-7tzjs0d",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-alphard": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-alphard-articleid-fnn4sc7",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "toyota-avanza-premio": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-avanza-premio-2025-articleid-63oichj",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-camry": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-camry-2025-articleid-dx00oqc",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-corolla-altis": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-corolla-altis-2025-articleid-hagw88w",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-corolla-cross": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-corolla-cross-2025-articleid-yrc821y",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-fortuner": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-fortuner-2025-articleid-ozqxc92",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-hilux": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-hilux-2026-articleid-u4f361h",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "toyota-innova-cross": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-innova-cross-articleid-owd3uay",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "toyota-land-cruiser": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-land-cruiser-2025-articleid-krw40o1",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-land-cruiser-prado": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-land-cruiser-prado-2025-articleid-cysaz2z",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-raize": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-raize-co-du-hap-dan-de-tro-thanh-bom-tan-moi-articleid-ryat8d9",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "toyota-rush": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-rush-2019-kem-gia-lan-banh-moi-nhat-articleid-o2gjwew",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2019",
+      "note": null
+    },
+    "toyota-veloz-cross": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/toyota-veloz-cross-articleid-czscwgn",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "toyota-vios": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-vios-2025-articleid-5fyffzt",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "toyota-yaris-cross": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-yaris-cross-2025-articleid-xuthjqh",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-ec-van": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-ec-van-articleid-iyit002",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "vinfast-herio-green": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-herio-green-2025-articleid-sl2zblw",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-limo-green": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-limo-green-2025-articleid-bp63obp",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-minio-green": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-minio-green-2025-articleid-okvzyqg",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-vf-mpv7": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-mpv-7-2026-articleid-i6h7i4k",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "vinfast-vf-wild": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-wild-2026-articleid-cnoynqq",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "vinfast-vf3": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinFast-vf-3-articleid-armts8e",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "vinfast-vf5": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-5-2025-articleid-hqplij5",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-vf6": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf6-articleid-7o05j8e",
+      "checked": null,
+      "found": "tự dò 10/12/2026",
+      "note": null
+    },
+    "vinfast-vf7": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf7-2025-articleid-floxu8g",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    },
+    "vinfast-vf8": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/vinfast-vf-8-2026-articleid-ixag3lq",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2026",
+      "note": null
+    },
+    "vinfast-vf9": {
+      "url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf9-2025-articleid-0p3z42p",
+      "checked": null,
+      "found": "tự dò 10/12/2026, URL bài ghi đời 2025",
+      "note": null
+    }
+  }
+}

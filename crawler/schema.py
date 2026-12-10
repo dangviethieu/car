@@ -65,3 +65,65 @@ class PricesFile(BaseModel):
 
     generated_at: datetime
     variants: list[Variant]
+
+
+# ---- Thông số chi tiết (data/specs.json) ----
+
+SpecValue = float | str | bool | None
+
+
+class SpecColumn(BaseModel):
+    """Một cột phiên bản trong bảng thông số nguồn ("Advanced", "Performance")."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    name: str
+    variant_ids: list[str] = []  # phiên bản trong prices.json khớp với cột; rỗng nếu chưa khớp
+
+
+class SpecRow(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    label: str
+    values: list[str | None]  # mỗi cột một giá trị, nguyên văn nguồn; None = ô trống
+
+
+class SpecSection(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    title: str
+    rows: list[SpecRow]
+
+
+class SpecItem(BaseModel):
+    """Thông số đã chuẩn hóa theo danh mục cố định (crawler/spec_keys.py) để so giữa các xe."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    key: str
+    label: str
+    unit: str | None = None
+    values: list[SpecValue]  # mỗi cột một giá trị
+    source_label: str  # nhãn dòng gốc, để đối chiếu
+
+
+class ModelSpecSheet(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    model_id: str
+    title: str
+    columns: list[SpecColumn]
+    key_specs: list[SpecItem]
+    safety: list[SpecItem]
+    sections: list[SpecSection]
+    verified: bool = False  # người đã đối chiếu trang chính hãng
+    note: str | None = None
+    source_url: str
+    fetched_at: datetime
+
+
+class SpecsFile(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    generated_at: datetime
+    models: dict[str, ModelSpecSheet]
