@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:32:27.950354+07:00",
+  "generated_at": "2026-12-21T08:52:33.509791+07:00",
   "models": {
     "byd-atto-2": {
       "model_id": "byd-atto-2",
@@ -659,7 +659,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-atto-2-articleid-a2zac84",
-      "fetched_at": "2026-12-14T17:29:09.083153+07:00"
+      "fetched_at": "2026-12-21T08:49:14.261406+07:00"
     },
     "byd-atto-3": {
       "model_id": "byd-atto-3",
@@ -1579,7 +1579,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-atto3-tai-viet-nam-articleid-qwferbr",
-      "fetched_at": "2026-12-14T17:29:10.723593+07:00"
+      "fetched_at": "2026-12-21T08:49:15.842739+07:00"
     },
     "byd-dolphin": {
       "model_id": "byd-dolphin",
@@ -2358,7 +2358,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-dolphin-2026-articleid-wsw75wx",
-      "fetched_at": "2026-12-14T17:29:12.899851+07:00"
+      "fetched_at": "2026-12-21T08:49:18.780993+07:00"
     },
     "byd-seal": {
       "model_id": "byd-seal",
@@ -3456,7 +3456,7 @@
       "verified": false,
       "note": "Tiêu đề các bảng ghi 'BYD Seal 2025'; bảng giá đang bán bản MY2024. Dòng 'Kiểm soát hành trình' bản Performance ghi 'Không' nhưng có ga tự động thích ứng.",
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-seal-tai-viet-nam-articleid-9sq7m1i",
-      "fetched_at": "2026-12-14T17:29:15.530049+07:00"
+      "fetched_at": "2026-12-21T08:49:21.337272+07:00"
     },
     "byd-seal-5": {
       "model_id": "byd-seal-5",
@@ -4193,7 +4193,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-byd-seal-5-2025-articleid-svh9m6y",
-      "fetched_at": "2026-12-14T17:29:18.037529+07:00"
+      "fetched_at": "2026-12-21T08:49:23.302751+07:00"
     },
     "byd-sealion-6": {
       "model_id": "byd-sealion-6",
@@ -5432,7 +5432,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/byd-sealion-6-2025-articleid-wawdavf",
-      "fetched_at": "2026-12-14T17:29:20.468730+07:00"
+      "fetched_at": "2026-12-21T08:49:25.638873+07:00"
     },
     "ford-everest": {
       "model_id": "ford-everest",
@@ -6315,7 +6315,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/ford-everest-2026-articleid-bzyso19",
-      "fetched_at": "2026-12-14T17:29:23.171787+07:00"
+      "fetched_at": "2026-12-21T08:49:28.297886+07:00"
     },
     "ford-mustang-mach-e": {
       "model_id": "ford-mustang-mach-e",
@@ -6906,7 +6906,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-ford-mustang-mach-e-articleid-q97t2o6",
-      "fetched_at": "2026-12-14T17:29:26.026918+07:00"
+      "fetched_at": "2026-12-21T08:49:30.809143+07:00"
     },
     "ford-ranger": {
       "model_id": "ford-ranger",
@@ -7990,7 +7990,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/ford-ranger-2025-tiep-tuc-at-via-moi-doi-thu-voi-ban-xls-hoan-toan-moi-articleid-0gfpb6f",
-      "fetched_at": "2026-12-14T17:29:29.130163+07:00"
+      "fetched_at": "2026-12-21T08:49:34.251719+07:00"
     },
     "ford-territory": {
       "model_id": "ford-territory",
@@ -8737,7 +8737,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-territory-2025-articleid-upeyxlw",
-      "fetched_at": "2026-12-14T17:29:30.420528+07:00"
+      "fetched_at": "2026-12-21T08:49:35.808908+07:00"
     },
     "honda-br-v": {
       "model_id": "honda-br-v",
@@ -9583,7 +9583,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-br-v-2025-moi-nhat-tai-viet-nam-articleid-2vmr8rs",
-      "fetched_at": "2026-12-14T17:29:32.930551+07:00"
+      "fetched_at": "2026-12-21T08:49:38.326000+07:00"
     },
     "honda-city": {
       "model_id": "honda-city",
@@ -10456,7 +10456,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-city-2025-tai-viet-nam-articleid-dfuoe7v",
-      "fetched_at": "2026-12-14T17:29:35.468725+07:00"
+      "fetched_at": "2026-12-21T08:49:41.335090+07:00"
     },
     "honda-cr-v": {
       "model_id": "honda-cr-v",
@@ -11818,7 +11818,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-honda-cr-v-2026-articleid-sxwkt5t",
-      "fetched_at": "2026-12-14T17:29:37.954814+07:00"
+      "fetched_at": "2026-12-21T08:49:43.137358+07:00"
     },
     "honda-hr-v": {
       "model_id": "honda-hr-v",
@@ -12835,7 +12835,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/honda-hr-v-2025-articleid-icdlam6",
-      "fetched_at": "2026-12-14T17:29:40.596163+07:00"
+      "fetched_at": "2026-12-21T08:49:46.246643+07:00"
     },
     "hyundai-accent": {
       "model_id": "hyundai-accent",
@@ -13656,7 +13656,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-accent-2025-articleid-da7f8yj",
-      "fetched_at": "2026-12-14T17:29:43.149331+07:00"
+      "fetched_at": "2026-12-21T08:49:48.125090+07:00"
     },
     "hyundai-creta": {
       "model_id": "hyundai-creta",
@@ -14390,7 +14390,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-creta-2025-articleid-9u2l23k",
-      "fetched_at": "2026-12-14T17:29:45.449303+07:00"
+      "fetched_at": "2026-12-21T08:49:50.639438+07:00"
     },
     "hyundai-custin": {
       "model_id": "hyundai-custin",
@@ -15246,7 +15246,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-custin-articleid-3rjke8r",
-      "fetched_at": "2026-12-14T17:29:48.762763+07:00"
+      "fetched_at": "2026-12-21T08:49:53.125946+07:00"
     },
     "hyundai-elantra": {
       "model_id": "hyundai-elantra",
@@ -15988,7 +15988,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-elantra-2023-articleid-kx1tn7e",
-      "fetched_at": "2026-12-14T17:29:50.471362+07:00"
+      "fetched_at": "2026-12-21T08:49:55.647731+07:00"
     },
     "hyundai-palisade": {
       "model_id": "hyundai-palisade",
@@ -16878,7 +16878,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-palisade-articleid-e9hgu9g",
-      "fetched_at": "2026-12-14T17:29:53.543139+07:00"
+      "fetched_at": "2026-12-21T08:49:58.928763+07:00"
     },
     "hyundai-santa-fe": {
       "model_id": "hyundai-santa-fe",
@@ -18040,7 +18040,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-santa-fe-2024-tai-viet-nam-articleid-loyy7mi",
-      "fetched_at": "2026-12-14T17:29:55.721226+07:00"
+      "fetched_at": "2026-12-21T08:50:01.362595+07:00"
     },
     "hyundai-stargazer": {
       "model_id": "hyundai-stargazer",
@@ -18333,7 +18333,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-hyundai-stargazer-2026-articleid-9qhwf2a",
-      "fetched_at": "2026-12-14T17:29:58.553192+07:00"
+      "fetched_at": "2026-12-21T08:50:03.316604+07:00"
     },
     "hyundai-tucson": {
       "model_id": "hyundai-tucson",
@@ -19432,7 +19432,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/hyundai-tucson-2025-articleid-6loesga",
-      "fetched_at": "2026-12-14T17:30:00.697456+07:00"
+      "fetched_at": "2026-12-21T08:50:05.625880+07:00"
     },
     "hyundai-venue": {
       "model_id": "hyundai-venue",
@@ -20032,7 +20032,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/hyundai-venue-2024-articleid-r7idu2t",
-      "fetched_at": "2026-12-14T17:30:02.978460+07:00"
+      "fetched_at": "2026-12-21T08:50:07.961020+07:00"
     },
     "isuzu-mu-x": {
       "model_id": "isuzu-mu-x",
@@ -21241,7 +21241,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-isuzu-mu-x-2025-articleid-k1lep3d",
-      "fetched_at": "2026-12-14T17:30:06.094904+07:00"
+      "fetched_at": "2026-12-21T08:50:10.628734+07:00"
     },
     "kia-k3": {
       "model_id": "kia-k3",
@@ -21653,7 +21653,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-kia-k3-2025-articleid-xqf1zec",
-      "fetched_at": "2026-12-14T17:30:07.790363+07:00"
+      "fetched_at": "2026-12-21T08:50:13.599302+07:00"
     },
     "kia-seltos": {
       "model_id": "kia-seltos",
@@ -22756,7 +22756,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-kia-seltos-2025-articleid-7c3eo0y",
-      "fetched_at": "2026-12-14T17:30:10.470362+07:00"
+      "fetched_at": "2026-12-21T08:50:16.036813+07:00"
     },
     "kia-sonet": {
       "model_id": "kia-sonet",
@@ -23335,7 +23335,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/kia-sonet-2024-de-tiep-tuc-xung-vuong-voi-ngoai-hinh-moi-va-trang-bi-chua-tung-co-trong-phan-khuc-articleid-x6ysft4",
-      "fetched_at": "2026-12-14T17:30:14.124656+07:00"
+      "fetched_at": "2026-12-21T08:50:19.728308+07:00"
     },
     "kia-sportage": {
       "model_id": "kia-sportage",
@@ -24564,7 +24564,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/kia-sportage%202025-articleid-siwtaj5",
-      "fetched_at": "2026-12-14T17:30:15.644934+07:00"
+      "fetched_at": "2026-12-21T08:50:21.489696+07:00"
     },
     "lexus-es": {
       "model_id": "lexus-es",
@@ -25401,7 +25401,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-lexus-es-2021-moi-nhat-tai-viet-nam-articleid-gzqeld9",
-      "fetched_at": "2026-12-14T17:30:17.981153+07:00"
+      "fetched_at": "2026-12-21T08:50:23.318984+07:00"
     },
     "lexus-lx": {
       "model_id": "lexus-lx",
@@ -26525,7 +26525,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/lexus-lx-600-articleid-v80ef0k",
-      "fetched_at": "2026-12-14T17:30:20.996763+07:00"
+      "fetched_at": "2026-12-21T08:50:26.835137+07:00"
     },
     "lexus-nx": {
       "model_id": "lexus-nx",
@@ -27467,7 +27467,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/lexus-nx-2022-articleid-t9nb1lc",
-      "fetched_at": "2026-12-14T17:30:23.173596+07:00"
+      "fetched_at": "2026-12-21T08:50:29.187421+07:00"
     },
     "lexus-rx": {
       "model_id": "lexus-rx",
@@ -28074,7 +28074,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-lexus-rx-350-2025-articleid-cv00wnm",
-      "fetched_at": "2026-12-14T17:30:25.505342+07:00"
+      "fetched_at": "2026-12-21T08:50:31.893070+07:00"
     },
     "mazda-2": {
       "model_id": "mazda-2",
@@ -28860,7 +28860,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-2-2025-articleid-w60uodg",
-      "fetched_at": "2026-12-14T17:30:27.917732+07:00"
+      "fetched_at": "2026-12-21T08:50:33.506849+07:00"
     },
     "mazda-3": {
       "model_id": "mazda-3",
@@ -30091,7 +30091,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-3-2025-articleid-027vmbp",
-      "fetched_at": "2026-12-14T17:30:30.422657+07:00"
+      "fetched_at": "2026-12-21T08:50:35.990475+07:00"
     },
     "mazda-6": {
       "model_id": "mazda-6",
@@ -31291,7 +31291,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-6-2025-articleid-19z5bdc",
-      "fetched_at": "2026-12-14T17:30:33.544257+07:00"
+      "fetched_at": "2026-12-21T08:50:38.949225+07:00"
     },
     "mazda-cx-3": {
       "model_id": "mazda-cx-3",
@@ -32135,7 +32135,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/mazda-cx-30-2025-articleid-1nk7tne",
-      "fetched_at": "2026-12-14T17:30:35.427680+07:00"
+      "fetched_at": "2026-12-21T08:50:40.983401+07:00"
     },
     "mazda-cx-30": {
       "model_id": "mazda-cx-30",
@@ -32983,7 +32983,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/mazda-cx-30-2025-articleid-1nk7tne",
-      "fetched_at": "2026-12-14T17:30:37.922262+07:00"
+      "fetched_at": "2026-12-21T08:50:43.490811+07:00"
     },
     "mazda-cx-5": {
       "model_id": "mazda-cx-5",
@@ -34482,7 +34482,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mazda-cx-5-2025-articleid-95gjbb2",
-      "fetched_at": "2026-12-14T17:30:40.478082+07:00"
+      "fetched_at": "2026-12-21T08:50:45.995896+07:00"
     },
     "mazda-cx-8": {
       "model_id": "mazda-cx-8",
@@ -35252,7 +35252,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/mazda-CX-8-2025-articleid-5dqkw5l",
-      "fetched_at": "2026-12-14T17:30:42.918004+07:00"
+      "fetched_at": "2026-12-21T08:50:48.483875+07:00"
     },
     "mg-4": {
       "model_id": "mg-4",
@@ -36075,7 +36075,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg4-ev-2024-tai-viet-nam-articleid-py1c5fh",
-      "fetched_at": "2026-12-14T17:30:46.016152+07:00"
+      "fetched_at": "2026-12-21T08:50:51.801221+07:00"
     },
     "mg-5": {
       "model_id": "mg-5",
@@ -36896,7 +36896,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg5-2025-articleid-q2xiso5",
-      "fetched_at": "2026-12-14T17:30:47.978971+07:00"
+      "fetched_at": "2026-12-21T08:50:53.495887+07:00"
     },
     "mg-hs": {
       "model_id": "mg-hs",
@@ -37653,7 +37653,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mg-hs-2025-articleid-1cmcrdd",
-      "fetched_at": "2026-12-14T17:30:50.420406+07:00"
+      "fetched_at": "2026-12-21T08:50:56.550243+07:00"
     },
     "mg-zs": {
       "model_id": "mg-zs",
@@ -38368,7 +38368,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/mg-zs-2025-suv-co-b-gia-hang-a-se-co-gi-articleid-su00mhx",
-      "fetched_at": "2026-12-14T17:30:54.088100+07:00"
+      "fetched_at": "2026-12-21T08:50:59.238195+07:00"
     },
     "mitsubishi-destinator": {
       "model_id": "mitsubishi-destinator",
@@ -38738,7 +38738,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-destinator-2025-tai-viet-nam-articleid-f23yo6v",
-      "fetched_at": "2026-12-14T17:30:55.419506+07:00"
+      "fetched_at": "2026-12-21T08:51:01.465050+07:00"
     },
     "mitsubishi-pajero-sport": {
       "model_id": "mitsubishi-pajero-sport",
@@ -39560,7 +39560,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-pajero-sport-2020-moi-nhat-viet-nam-articleid-ef3l154",
-      "fetched_at": "2026-12-14T17:30:58.517442+07:00"
+      "fetched_at": "2026-12-21T08:51:03.903553+07:00"
     },
     "mitsubishi-xforce": {
       "model_id": "mitsubishi-xforce",
@@ -40158,7 +40158,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/mitsubishi-xforce-2026-them-loat-nang-cap-dang-tien-articleid-5h9vl9z",
-      "fetched_at": "2026-12-14T17:31:01.383479+07:00"
+      "fetched_at": "2026-12-21T08:51:06.913298+07:00"
     },
     "mitsubishi-xpander": {
       "model_id": "mitsubishi-xpander",
@@ -40167,8 +40167,7 @@
         {
           "name": "Xpander AT Premium",
           "variant_ids": [
-            "mitsubishi-xpander-at-premium-my26",
-            "mitsubishi-xpander-at-premium-my27"
+            "mitsubishi-xpander-at-premium-my26"
           ]
         },
         {
@@ -40797,7 +40796,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-mitsubishi-xpander-tai-viet-nam-articleid-xk0delz",
-      "fetched_at": "2026-12-14T17:31:03.034400+07:00"
+      "fetched_at": "2026-12-21T08:51:08.484390+07:00"
     },
     "nissan-kicks-e-power": {
       "model_id": "nissan-kicks-e-power",
@@ -41609,7 +41608,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/nissan-kicks-2023%20-articleid-g2jpiod",
-      "fetched_at": "2026-12-14T17:31:06.143279+07:00"
+      "fetched_at": "2026-12-21T08:51:11.409936+07:00"
     },
     "peugeot-2008": {
       "model_id": "peugeot-2008",
@@ -42175,7 +42174,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/peugeot-2008-2025-articleid-l9jth4r",
-      "fetched_at": "2026-12-14T17:31:07.786498+07:00"
+      "fetched_at": "2026-12-21T08:51:13.481797+07:00"
     },
     "subaru-brz": {
       "model_id": "subaru-brz",
@@ -42693,7 +42692,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-subaru-brz-2022-vua-ra-mat-articleid-mz6b1uv",
-      "fetched_at": "2026-12-14T17:31:10.293349+07:00"
+      "fetched_at": "2026-12-21T08:51:16.490138+07:00"
     },
     "subaru-crosstrek": {
       "model_id": "subaru-crosstrek",
@@ -43324,7 +43323,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/subaru-crosstrek-2025-articleid-gsgo05p",
-      "fetched_at": "2026-12-14T17:31:12.835045+07:00"
+      "fetched_at": "2026-12-21T08:51:19.262949+07:00"
     },
     "subaru-outback": {
       "model_id": "subaru-outback",
@@ -43985,7 +43984,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-subaru-outback-2023-articleid-9l4w1bu",
-      "fetched_at": "2026-12-14T17:31:16.069324+07:00"
+      "fetched_at": "2026-12-21T08:51:21.458528+07:00"
     },
     "suzuki-ertiga": {
       "model_id": "suzuki-ertiga",
@@ -45110,7 +45109,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/suzuki-ertiga-hybrid-2022-articleid-627eugf",
-      "fetched_at": "2026-12-14T17:31:17.975938+07:00"
+      "fetched_at": "2026-12-21T08:51:23.494726+07:00"
     },
     "suzuki-swift": {
       "model_id": "suzuki-swift",
@@ -45839,7 +45838,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-suzuki-swift-2025-articleid-7tzjs0d",
-      "fetched_at": "2026-12-14T17:31:20.273570+07:00"
+      "fetched_at": "2026-12-21T08:51:25.995648+07:00"
     },
     "toyota-alphard": {
       "model_id": "toyota-alphard",
@@ -46707,7 +46706,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-alphard-articleid-fnn4sc7",
-      "fetched_at": "2026-12-14T17:31:23.560664+07:00"
+      "fetched_at": "2026-12-21T08:51:28.492554+07:00"
     },
     "toyota-avanza-premio": {
       "model_id": "toyota-avanza-premio",
@@ -47580,7 +47579,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-avanza-premio-2025-articleid-63oichj",
-      "fetched_at": "2026-12-14T17:31:26.068683+07:00"
+      "fetched_at": "2026-12-21T08:51:31.529485+07:00"
     },
     "toyota-camry": {
       "model_id": "toyota-camry",
@@ -48655,7 +48654,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-camry-2025-articleid-dx00oqc",
-      "fetched_at": "2026-12-14T17:31:27.924753+07:00"
+      "fetched_at": "2026-12-21T08:51:33.483324+07:00"
     },
     "toyota-corolla-altis": {
       "model_id": "toyota-corolla-altis",
@@ -49221,7 +49220,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-corolla-altis-2025-articleid-hagw88w",
-      "fetched_at": "2026-12-14T17:31:30.475344+07:00"
+      "fetched_at": "2026-12-21T08:51:35.992611+07:00"
     },
     "toyota-corolla-cross": {
       "model_id": "toyota-corolla-cross",
@@ -50159,7 +50158,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-corolla-cross-2025-articleid-yrc821y",
-      "fetched_at": "2026-12-14T17:31:32.976082+07:00"
+      "fetched_at": "2026-12-21T08:51:38.494617+07:00"
     },
     "toyota-fortuner": {
       "model_id": "toyota-fortuner",
@@ -51460,7 +51459,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-fortuner-2025-articleid-ozqxc92",
-      "fetched_at": "2026-12-14T17:31:35.422657+07:00"
+      "fetched_at": "2026-12-21T08:51:41.006445+07:00"
     },
     "toyota-hilux": {
       "model_id": "toyota-hilux",
@@ -52042,7 +52041,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-hilux-2026-articleid-u4f361h",
-      "fetched_at": "2026-12-14T17:31:37.975225+07:00"
+      "fetched_at": "2026-12-21T08:51:43.544713+07:00"
     },
     "toyota-innova-cross": {
       "model_id": "toyota-innova-cross",
@@ -52872,7 +52871,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-innova-cross-articleid-owd3uay",
-      "fetched_at": "2026-12-14T17:31:40.446538+07:00"
+      "fetched_at": "2026-12-21T08:51:46.452405+07:00"
     },
     "toyota-land-cruiser": {
       "model_id": "toyota-land-cruiser",
@@ -53834,7 +53833,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-land-cruiser-2025-articleid-krw40o1",
-      "fetched_at": "2026-12-14T17:31:43.639232+07:00"
+      "fetched_at": "2026-12-21T08:51:48.498810+07:00"
     },
     "toyota-land-cruiser-prado": {
       "model_id": "toyota-land-cruiser-prado",
@@ -54772,7 +54771,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-land-cruiser-prado-2025-articleid-cysaz2z",
-      "fetched_at": "2026-12-14T17:31:45.474905+07:00"
+      "fetched_at": "2026-12-21T08:51:51.818678+07:00"
     },
     "toyota-raize": {
       "model_id": "toyota-raize",
@@ -55258,7 +55257,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-raize-co-du-hap-dan-de-tro-thanh-bom-tan-moi-articleid-ryat8d9",
-      "fetched_at": "2026-12-14T17:31:48.693159+07:00"
+      "fetched_at": "2026-12-21T08:51:53.529360+07:00"
     },
     "toyota-rush": {
       "model_id": "toyota-rush",
@@ -55875,7 +55874,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-rush-2019-kem-gia-lan-banh-moi-nhat-articleid-o2gjwew",
-      "fetched_at": "2026-12-14T17:31:50.477923+07:00"
+      "fetched_at": "2026-12-21T08:51:56.402476+07:00"
     },
     "toyota-veloz-cross": {
       "model_id": "toyota-veloz-cross",
@@ -56739,7 +56738,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/toyota-veloz-cross-articleid-czscwgn",
-      "fetched_at": "2026-12-14T17:31:52.836059+07:00"
+      "fetched_at": "2026-12-21T08:51:58.495774+07:00"
     },
     "toyota-vios": {
       "model_id": "toyota-vios",
@@ -57824,7 +57823,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-vios-2025-articleid-5fyffzt",
-      "fetched_at": "2026-12-14T17:31:55.421390+07:00"
+      "fetched_at": "2026-12-21T08:52:01.134929+07:00"
     },
     "toyota-yaris-cross": {
       "model_id": "toyota-yaris-cross",
@@ -58723,7 +58722,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-toyota-yaris-cross-2025-articleid-xuthjqh",
-      "fetched_at": "2026-12-14T17:31:57.926901+07:00"
+      "fetched_at": "2026-12-21T08:52:03.986441+07:00"
     },
     "vinfast-ec-van": {
       "model_id": "vinfast-ec-van",
@@ -59285,7 +59284,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-ec-van-articleid-iyit002",
-      "fetched_at": "2026-12-14T17:32:00.474743+07:00"
+      "fetched_at": "2026-12-21T08:52:06.018704+07:00"
     },
     "vinfast-herio-green": {
       "model_id": "vinfast-herio-green",
@@ -59686,7 +59685,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-herio-green-2025-articleid-sl2zblw",
-      "fetched_at": "2026-12-14T17:32:02.921464+07:00"
+      "fetched_at": "2026-12-21T08:52:08.312393+07:00"
     },
     "vinfast-limo-green": {
       "model_id": "vinfast-limo-green",
@@ -60216,7 +60215,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-limo-green-2025-articleid-bp63obp",
-      "fetched_at": "2026-12-14T17:32:05.426352+07:00"
+      "fetched_at": "2026-12-21T08:52:11.940084+07:00"
     },
     "vinfast-minio-green": {
       "model_id": "vinfast-minio-green",
@@ -60584,7 +60583,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-minio-green-2025-articleid-okvzyqg",
-      "fetched_at": "2026-12-14T17:32:08.631814+07:00"
+      "fetched_at": "2026-12-21T08:52:13.323356+07:00"
     },
     "vinfast-vf-mpv7": {
       "model_id": "vinfast-vf-mpv7",
@@ -61006,7 +61005,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-mpv-7-2026-articleid-i6h7i4k",
-      "fetched_at": "2026-12-14T17:32:10.422687+07:00"
+      "fetched_at": "2026-12-21T08:52:15.997379+07:00"
     },
     "vinfast-vf-wild": {
       "model_id": "vinfast-vf-wild",
@@ -61856,7 +61855,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-wild-2026-articleid-cnoynqq",
-      "fetched_at": "2026-12-14T17:32:12.755234+07:00"
+      "fetched_at": "2026-12-21T08:52:18.485007+07:00"
     },
     "vinfast-vf3": {
       "model_id": "vinfast-vf3",
@@ -62660,7 +62659,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinFast-vf-3-articleid-armts8e",
-      "fetched_at": "2026-12-14T17:32:16.469342+07:00"
+      "fetched_at": "2026-12-21T08:52:21.934993+07:00"
     },
     "vinfast-vf5": {
       "model_id": "vinfast-vf5",
@@ -63054,7 +63053,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf-5-2025-articleid-hqplij5",
-      "fetched_at": "2026-12-14T17:32:17.751306+07:00"
+      "fetched_at": "2026-12-21T08:52:23.493541+07:00"
     },
     "vinfast-vf6": {
       "model_id": "vinfast-vf6",
@@ -64468,7 +64467,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf6-articleid-7o05j8e",
-      "fetched_at": "2026-12-14T17:32:21.336865+07:00"
+      "fetched_at": "2026-12-21T08:52:26.925603+07:00"
     },
     "vinfast-vf7": {
       "model_id": "vinfast-vf7",
@@ -65446,7 +65445,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf7-2025-articleid-floxu8g",
-      "fetched_at": "2026-12-14T17:32:22.934991+07:00"
+      "fetched_at": "2026-12-21T08:52:28.497475+07:00"
     },
     "vinfast-vf8": {
       "model_id": "vinfast-vf8",
@@ -65948,7 +65947,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/vinfast-vf-8-2026-articleid-ixag3lq",
-      "fetched_at": "2026-12-14T17:32:25.430547+07:00"
+      "fetched_at": "2026-12-21T08:52:31.011254+07:00"
     },
     "vinfast-vf9": {
       "model_id": "vinfast-vf9",
@@ -66877,7 +66876,7 @@
       "verified": false,
       "note": null,
       "source_url": "https://oto.com.vn/thong-so-ky-thuat/xe-vinfast-vf9-2025-articleid-0p3z42p",
-      "fetched_at": "2026-12-14T17:32:27.932114+07:00"
+      "fetched_at": "2026-12-21T08:52:33.495755+07:00"
     }
   }
 }
